@@ -1,40 +1,44 @@
 {
   "videosPerChannel": [
     {
-      "channel": "Louis Rossmann",
-      "count": 16
+      "channel": "MS NOW",
+      "count": 6
     },
     {
       "channel": "Associated Press",
       "count": 11
     },
     {
+      "channel": "The Hill",
+      "count": 1
+    },
+    {
       "channel": "Reuters",
-      "count": 6
+      "count": 5
+    },
+    {
+      "channel": "Post Disclosure World",
+      "count": 16
+    },
+    {
+      "channel": "Real Stories",
+      "count": 47
+    },
+    {
+      "channel": "History",
+      "count": 51
+    },
+    {
+      "channel": "Louis Rossmann",
+      "count": 17
     },
     {
       "channel": "The Interview",
       "count": 9
     },
     {
-      "channel": "MS NOW",
-      "count": 7
-    },
-    {
       "channel": "PBS NewsHour",
-      "count": 6
-    },
-    {
-      "channel": "The Hill",
-      "count": 1
-    },
-    {
-      "channel": "Real Stories",
-      "count": 46
-    },
-    {
-      "channel": "History",
-      "count": 50
+      "count": 3
     },
     {
       "channel": "Area 52",
@@ -46,7 +50,7 @@
     },
     {
       "channel": "NOVA",
-      "count": 25
+      "count": 24
     },
     {
       "channel": "The Daily Show",
@@ -59,10 +63,6 @@
     {
       "channel": "The Rest Is Science",
       "count": 4
-    },
-    {
-      "channel": "Post Disclosure World",
-      "count": 15
     },
     {
       "channel": "Disclosure Team",
@@ -115,8 +115,8 @@
   ],
   "keywordFrequency": [
     {
-      "keyword": "Louis Rossmann",
-      "count": 15
+      "keyword": "MS NOW",
+      "count": 7
     },
     {
       "keyword": "Associated Press",
@@ -124,7 +124,23 @@
     },
     {
       "keyword": "Reuters",
-      "count": 5
+      "count": 4
+    },
+    {
+      "keyword": "UFO, AI",
+      "count": 1
+    },
+    {
+      "keyword": "Real Stories",
+      "count": 45
+    },
+    {
+      "keyword": "UFO",
+      "count": 52
+    },
+    {
+      "keyword": "Louis Rossmann",
+      "count": 16
     },
     {
       "keyword": "Reuters, AI",
@@ -135,32 +151,20 @@
       "count": 9
     },
     {
-      "keyword": "MS NOW",
-      "count": 7
-    },
-    {
       "keyword": "PBS NewsHour, AI",
       "count": 1
     },
     {
       "keyword": "PBS NewsHour",
-      "count": 4
+      "count": 1
     },
     {
       "keyword": "PBS NewsHour, MS NOW",
       "count": 1
     },
     {
-      "keyword": "AI",
-      "count": 16
-    },
-    {
-      "keyword": "Real Stories",
-      "count": 44
-    },
-    {
       "keyword": "NOVA",
-      "count": 44
+      "count": 43
     },
     {
       "keyword": "UFO, USO",
@@ -175,16 +179,16 @@
       "count": 3
     },
     {
+      "keyword": "AI",
+      "count": 15
+    },
+    {
       "keyword": "The Rest Is Science, AI",
       "count": 1
     },
     {
       "keyword": "Grusch, UFO",
       "count": 2
-    },
-    {
-      "keyword": "UFO",
-      "count": 51
     },
     {
       "keyword": "Corbell, anomalous, George Knapp, UAP, whistleblower",
@@ -298,11 +302,11 @@
   "dailySummary": [
     {
       "date": "2026-11-28",
-      "videos": 21
+      "videos": 33
     },
     {
       "date": "2026-11-27",
-      "videos": 20
+      "videos": 7
     },
     {
       "date": "2026-11-26",
@@ -537,18 +541,14 @@
       "videos": 2
     },
     {
-      "date": "2026-09-29",
-      "videos": 1
-    },
-    {
       "date": "2026-08-15",
       "videos": 1
     }
   ],
   "topKeywordsWeek": [
     {
-      "keyword": "Louis Rossmann",
-      "matches": 6
+      "keyword": "MS NOW",
+      "matches": 7
     },
     {
       "keyword": "Associated Press",
@@ -556,7 +556,23 @@
     },
     {
       "keyword": "Reuters",
-      "matches": 5
+      "matches": 4
+    },
+    {
+      "keyword": "UFO, AI",
+      "matches": 1
+    },
+    {
+      "keyword": "Real Stories",
+      "matches": 7
+    },
+    {
+      "keyword": "UFO",
+      "matches": 6
+    },
+    {
+      "keyword": "Louis Rossmann",
+      "matches": 7
     },
     {
       "keyword": "Reuters, AI",
@@ -567,28 +583,16 @@
       "matches": 1
     },
     {
-      "keyword": "MS NOW",
-      "matches": 7
-    },
-    {
       "keyword": "PBS NewsHour, AI",
       "matches": 1
     },
     {
       "keyword": "PBS NewsHour",
-      "matches": 4
+      "matches": 1
     },
     {
       "keyword": "PBS NewsHour, MS NOW",
       "matches": 1
-    },
-    {
-      "keyword": "AI",
-      "matches": 4
-    },
-    {
-      "keyword": "Real Stories",
-      "matches": 6
     },
     {
       "keyword": "NOVA",
@@ -607,16 +611,16 @@
       "matches": 3
     },
     {
+      "keyword": "AI",
+      "matches": 3
+    },
+    {
       "keyword": "The Rest Is Science, AI",
       "matches": 1
     },
     {
       "keyword": "Grusch, UFO",
       "matches": 1
-    },
-    {
-      "keyword": "UFO",
-      "matches": 5
     },
     {
       "keyword": "Corbell, anomalous, George Knapp, UAP, whistleblower",
@@ -636,305 +640,305 @@
       "title": "Black Friday Sales Bring Out the Worst in Humanity | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "8ahMVU2Rndw",
-      "viewsPerHour": 19797,
-      "views": 659077,
-      "ageHours": 33.3
+      "viewsPerHour": 19089,
+      "views": 673983,
+      "ageHours": 35.3
+    },
+    {
+      "title": "Patients sue after smart knee implants installed without consent that collect & transfer data",
+      "channel": "Louis Rossmann",
+      "videoId": "5NJKTolHAfM",
+      "viewsPerHour": 12123,
+      "views": 81066,
+      "ageHours": 6.7
     },
     {
       "title": "PBS News Hour full episode, Nov. 27, 2026",
       "channel": "PBS NewsHour",
       "videoId": "ulzFd0XvWGQ",
-      "viewsPerHour": 12450,
+      "viewsPerHour": 11443,
       "views": 285025,
-      "ageHours": 22.9
+      "ageHours": 24.9
     },
     {
       "title": "He Designed a SECRET Museum for the Government - Allan Lavigne | ep. 108",
       "channel": "Area 52",
       "videoId": "bBRAdazkG7Q",
-      "viewsPerHour": 8121,
-      "views": 245987,
-      "ageHours": 30.3
+      "viewsPerHour": 7795,
+      "views": 251819,
+      "ageHours": 32.3
     },
     {
       "title": "TRUMP IN A BIND: Why Democrats aren't afraid of Trump's veto power",
       "channel": "MS NOW",
       "videoId": "Z463BhtA8F0",
-      "viewsPerHour": 6357,
+      "viewsPerHour": 5675,
       "views": 106605,
-      "ageHours": 16.8
+      "ageHours": 18.8
     },
     {
       "title": "These Stunning Paintings Are Around 37,000 Years Old | NOVA | PBS",
       "channel": "NOVA",
       "videoId": "kss72f5jxGk",
-      "viewsPerHour": 5449,
-      "views": 174563,
-      "ageHours": 32
+      "viewsPerHour": 5484,
+      "views": 186751,
+      "ageHours": 34.1
     },
     {
       "title": "At 51, Pedro Pascal Is Still Making Sense of His Past | The Interview",
       "channel": "The Interview",
       "videoId": "2udmcgt7sKQ",
-      "viewsPerHour": 5222,
-      "views": 49823,
-      "ageHours": 9.5
+      "viewsPerHour": 5199,
+      "views": 60084,
+      "ageHours": 11.6
+    },
+    {
+      "title": "WATCH: Mario, Dora, Spider-Man at Macy's 100th Thanksgiving Day parade",
+      "channel": "Associated Press",
+      "videoId": "7xbkkwN-o3E",
+      "viewsPerHour": 3945,
+      "views": 24358,
+      "ageHours": 6.2
+    },
+    {
+      "title": "An explosion at a school in Afghanistan kills 10 people and wounds 110",
+      "channel": "Associated Press",
+      "videoId": "iA_mtn1fKZo",
+      "viewsPerHour": 3881,
+      "views": 22152,
+      "ageHours": 5.7
+    },
+    {
+      "title": "The TERRIFYING Reason We Need UFO Disclosure NOW",
+      "channel": "Post Disclosure World",
+      "videoId": "iqeTzzGD6Bo",
+      "viewsPerHour": 3116,
+      "views": 16015,
+      "ageHours": 5.1
+    },
+    {
+      "title": "Christopher Columbus' UFO Encounter | Ancient Aliens",
+      "channel": "History",
+      "videoId": "4MKSfqU6AYo",
+      "viewsPerHour": 2279,
+      "views": 14367,
+      "ageHours": 6.3
+    },
+    {
+      "title": "No one buys Trump's Nvidia SPIN | The Briefing with Jen Psaki Weekly Highlights",
+      "channel": "MS NOW",
+      "videoId": "QWncqg0ofQY",
+      "viewsPerHour": 2028,
+      "views": 4689,
+      "ageHours": 2.3
     },
     {
       "title": "Knight's Templar Clues Around The World | The Curse of Oak Island",
       "channel": "History",
       "videoId": "jTf9qfUBWPs",
-      "viewsPerHour": 2108,
-      "views": 59668,
-      "ageHours": 28.3
+      "viewsPerHour": 1990,
+      "views": 60328,
+      "ageHours": 30.3
+    },
+    {
+      "title": "Taiwan's ruling party makes nationwide gains while opposition holds Taipei",
+      "channel": "Reuters",
+      "videoId": "81k42zVH0O4",
+      "viewsPerHour": 1586,
+      "views": 7764,
+      "ageHours": 4.9
+    },
+    {
+      "title": "Big and Proud: Inside Houston America's Fattest City",
+      "channel": "Real Stories",
+      "videoId": "eYVYPvy-4tU",
+      "viewsPerHour": 1300,
+      "views": 8181,
+      "ageHours": 6.3
+    },
+    {
+      "title": "Joe: Trump 'put America's national security AT RISK' | Morning Joe Weekly Highlights",
+      "channel": "MS NOW",
+      "videoId": "3149I63WAx8",
+      "viewsPerHour": 1179,
+      "views": 2728,
+      "ageHours": 2.3
     },
     {
       "title": "Insta360 camera update shoves cloud plan ads into user interface & blocks firmware rollback 🤦‍♂️",
       "channel": "Louis Rossmann",
       "videoId": "g7WQhaodEDI",
-      "viewsPerHour": 1283,
+      "viewsPerHour": 1176,
       "views": 28527,
-      "ageHours": 22.2
+      "ageHours": 24.3
     },
     {
       "title": "Rachel Maddow discusses how the Justice Department has strayed from its mission",
       "channel": "PBS NewsHour",
       "videoId": "OmZfNenqQJU",
-      "viewsPerHour": 1111,
+      "viewsPerHour": 1022,
       "views": 25866,
-      "ageHours": 23.3
+      "ageHours": 25.3
+    },
+    {
+      "title": "Housing is a right': key concern for Madrid renter ahead of election",
+      "channel": "Reuters",
+      "videoId": "voM2CpmetUs",
+      "viewsPerHour": 854,
+      "views": 7964,
+      "ageHours": 9.3
     },
     {
       "title": "STAGGERING': Trump's bizarre fealty to Putin will find no accommodation in new Congress",
       "channel": "MS NOW",
       "videoId": "8eEzsSb2BFI",
-      "viewsPerHour": 758,
+      "viewsPerHour": 684,
       "views": 14021,
-      "ageHours": 18.5
-    },
-    {
-      "title": "PBS News Hour live episode, Nov. 27, 2026",
-      "channel": "PBS NewsHour",
-      "videoId": "eH2YMuE_FAs",
-      "viewsPerHour": 731,
-      "views": 18959,
-      "ageHours": 25.9
+      "ageHours": 20.5
     },
     {
       "title": "What cheap puffer jackets say about China's battered consumers",
       "channel": "Reuters",
       "videoId": "cpZXkV5cQzc",
-      "viewsPerHour": 629,
+      "viewsPerHour": 504,
       "views": 5122,
-      "ageHours": 8.1
-    },
-    {
-      "title": "Trump siding with Russia over Ukraine an ‘EMBARRASSMENT to the country’: Republican Rep.",
-      "channel": "MS NOW",
-      "videoId": "Uqfvqf_snvI",
-      "viewsPerHour": 416,
-      "views": 10484,
-      "ageHours": 25.2
+      "ageHours": 10.2
     },
     {
       "title": "A veteran's Brief But Spectacular take on finding new ways to serve after the military",
       "channel": "PBS NewsHour",
       "videoId": "BDhjWKJ1Q5I",
-      "viewsPerHour": 345,
+      "viewsPerHour": 317,
       "views": 7999,
-      "ageHours": 23.2
+      "ageHours": 25.2
     },
     {
       "title": "Tupac’s Last Night in Vegas: The Details Everyone Missed",
       "channel": "Real Stories",
       "videoId": "46Q-TmkUvqE",
-      "viewsPerHour": 324,
-      "views": 9162,
-      "ageHours": 28.3
+      "viewsPerHour": 309,
+      "views": 9354,
+      "ageHours": 30.3
+    },
+    {
+      "title": "MS NOW journalist STUNS Bill Maher; Jensen Huang RETURNS to NVIDIA: Robby Soave | RISING",
+      "channel": "The Hill",
+      "videoId": "qfhtPeiJ1UI",
+      "viewsPerHour": 211,
+      "views": 910,
+      "ageHours": 4.3
     },
     {
       "title": "Iran's flogging of singer was warning from anxious hardliners, insiders say",
       "channel": "Reuters",
       "videoId": "Xx1EPVsFY80",
-      "viewsPerHour": 257,
+      "viewsPerHour": 205,
       "views": 2013,
-      "ageHours": 7.8
+      "ageHours": 9.8
     },
     {
       "title": "Hegseth high on blue wave veterans' list of Trump military problems to fix",
       "channel": "MS NOW",
       "videoId": "xvGjNjt0THI",
-      "viewsPerHour": 214,
+      "viewsPerHour": 193,
       "views": 3956,
-      "ageHours": 18.5
-    },
-    {
-      "title": "AI-savvy shoppers, migrant deaths cloud Spain's vote and Alaska beer row | Reuters World News",
-      "channel": "Reuters",
-      "videoId": "qzh_tpB5jgY",
-      "viewsPerHour": 156,
-      "views": 1220,
-      "ageHours": 7.8
+      "ageHours": 20.5
     },
     {
       "title": "GTA VI & Car Movies | Bley's Arcade",
       "channel": "Conan O'Brien",
       "videoId": "4FTZ8ChIJjM",
-      "viewsPerHour": 155,
+      "viewsPerHour": 146,
       "views": 5018,
-      "ageHours": 32.3
+      "ageHours": 34.3
+    },
+    {
+      "title": "AI-savvy shoppers, migrant deaths cloud Spain's vote and Alaska beer row | Reuters World News",
+      "channel": "Reuters",
+      "videoId": "qzh_tpB5jgY",
+      "viewsPerHour": 124,
+      "views": 1220,
+      "ageHours": 9.9
+    },
+    {
+      "title": "Thousands march in Tbilisi to mark two years of non-stop protests",
+      "channel": "Associated Press",
+      "videoId": "tR-B5TqAQsA",
+      "viewsPerHour": 116,
+      "views": 369,
+      "ageHours": 3.2
     },
     {
       "title": "Patients sue claiming smart knee implants were installed in their body without consent 😲",
       "channel": "Louis Rossmann",
       "videoId": "R3tHz7rItfM",
-      "viewsPerHour": 137,
+      "viewsPerHour": 102,
       "views": 795,
-      "ageHours": 5.8
-    },
-    {
-      "title": "Ukrainian children return from Russia in an operation mediated by Melania Trump",
-      "channel": "Associated Press",
-      "videoId": "vX6zpjB5YzA",
-      "viewsPerHour": 126,
-      "views": 3461,
-      "ageHours": 27.4
-    },
-    {
-      "title": "Nicolle and Maddow on Trump’s ‘piping hot’ SCANDAL and not waiting for heroes | TBP compilation",
-      "channel": "MS NOW",
-      "videoId": "Ti7_POXpQAY",
-      "viewsPerHour": 110,
-      "views": 2641,
-      "ageHours": 23.9
-    },
-    {
-      "title": "‘Work twice as hard for half as much’: What Dems’ HISTORIC firsts mean under Trump",
-      "channel": "MS NOW",
-      "videoId": "6M9KN70Bnbw",
-      "viewsPerHour": 73,
-      "views": 1849,
-      "ageHours": 25.3
+      "ageHours": 7.8
     },
     {
       "title": "Police and protesters clash in Albania as thousands demand PM Edi Rama’s resignation",
       "channel": "Associated Press",
       "videoId": "AQ1_PxkijcY",
-      "viewsPerHour": 70,
+      "viewsPerHour": 53,
       "views": 440,
-      "ageHours": 6.3
-    },
-    {
-      "title": "LIVE: Bolivian workers protest against government",
-      "channel": "Reuters",
-      "videoId": "jX221tOsA2E",
-      "viewsPerHour": 56,
-      "views": 1323,
-      "ageHours": 23.6
+      "ageHours": 8.3
     },
     {
       "title": "Controlled explosion demolishes part of former German power station, sending dust into the air",
       "channel": "Associated Press",
       "videoId": "Ydm0lIH4ZKk",
-      "viewsPerHour": 49,
+      "viewsPerHour": 37,
       "views": 310,
-      "ageHours": 6.3
-    },
-    {
-      "title": "CA rejects wealth tax, but progressives may TRY AGAIN (Plus: Early 2028 nominee favorites) | RISING",
-      "channel": "The Hill",
-      "videoId": "rv8LAdviu1w",
-      "viewsPerHour": 44,
-      "views": 1191,
-      "ageHours": 27.3
+      "ageHours": 8.3
     },
     {
       "title": "Stuntman Steven Ho Attacks Conan With A Marker | CONAN on TBS",
       "channel": "Conan O'Brien",
       "videoId": "KD211Ui7Hwg",
-      "viewsPerHour": 38,
-      "views": 1174,
-      "ageHours": 31.3
-    },
-    {
-      "title": "Parts of the US clean up, power outages being restored after Thanksgiving storm soaks East Coast",
-      "channel": "Associated Press",
-      "videoId": "LZPdMu17AEk",
       "viewsPerHour": 35,
-      "views": 847,
-      "ageHours": 24.4
-    },
-    {
-      "title": "American consumers face pitfalls with rise of 'buy now, pay later'",
-      "channel": "PBS NewsHour",
-      "videoId": "HsMi0KY3tpA",
-      "viewsPerHour": 25,
-      "views": 606,
-      "ageHours": 23.9
+      "views": 1174,
+      "ageHours": 33.3
     },
     {
       "title": "The world gets into the Christmas spirit",
       "channel": "Associated Press",
       "videoId": "Pj1bTh0ClqA",
-      "viewsPerHour": 15,
+      "viewsPerHour": 14,
       "views": 275,
-      "ageHours": 18
+      "ageHours": 20
     },
     {
       "title": "Taiwan holds elections to choose mayors and other local leaders as China looks on",
       "channel": "Associated Press",
       "videoId": "SM11qr1tptQ",
-      "viewsPerHour": 13,
-      "views": 176,
-      "ageHours": 13.2
-    },
-    {
-      "title": "Protests erupt in Puerto Rico's capital as living standards deteriorate",
-      "channel": "Associated Press",
-      "videoId": "WcE1hr0Ut-o",
       "viewsPerHour": 12,
-      "views": 298,
-      "ageHours": 24.8
+      "views": 176,
+      "ageHours": 15.3
     },
     {
       "title": "Trump destroying the DOJ won't save him from corruption investigations",
       "channel": "MS NOW",
       "videoId": "pc8KVhjYxuw",
-      "viewsPerHour": 12,
+      "viewsPerHour": 11,
       "views": 210,
-      "ageHours": 17.5
+      "ageHours": 19.5
     },
     {
       "title": "How 3D maps might help save forests",
       "channel": "Associated Press",
       "videoId": "zT1axIKr5TM",
-      "viewsPerHour": 11,
+      "viewsPerHour": 10,
       "views": 204,
-      "ageHours": 19.2
+      "ageHours": 21.2
     },
     {
       "title": "Spain's party leaders hold final campaign rallies ahead of national election",
       "channel": "Associated Press",
       "videoId": "M5zwfGjVps8",
-      "viewsPerHour": 9,
+      "viewsPerHour": 8,
       "views": 112,
-      "ageHours": 12.6
-    },
-    {
-      "title": "How online gambling is changing the game and impacting athletes",
-      "channel": "PBS NewsHour",
-      "videoId": "aHB5sU4FdV0",
-      "viewsPerHour": 3,
-      "views": 73,
-      "ageHours": 23.8
-    },
-    {
-      "title": "Bargain hunters beat the sunrise to Black Friday deals",
-      "channel": "Reuters",
-      "videoId": "YkMLnjoLsHg",
-      "viewsPerHour": 2,
-      "views": 54,
-      "ageHours": 24.1
+      "ageHours": 14.7
     },
     {
       "title": "Fashion students show off runway creations made from discarded textiles",
@@ -942,7 +946,7 @@
       "videoId": "3oy9mD1Hr4U",
       "viewsPerHour": 2,
       "views": 34,
-      "ageHours": 17.6
+      "ageHours": 19.6
     },
     {
       "title": "LIVE: Crowds watch the Macy’s Thanksgiving Day Parade 2026",
@@ -950,15 +954,7 @@
       "videoId": "PLzntfFgQWI",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 17.4
-    },
-    {
-      "title": "LIVE: Bolivian workers protest against government",
-      "channel": "Reuters",
-      "videoId": "UjKx31gXXUs",
-      "viewsPerHour": 0,
-      "views": 0,
-      "ageHours": 23.9
+      "ageHours": 19.4
     }
   ]
 }
