@@ -1,20 +1,24 @@
 {
   "videosPerChannel": [
     {
-      "channel": "Associated Press",
-      "count": 8
+      "channel": "Reuters",
+      "count": 6
     },
     {
       "channel": "MS NOW",
       "count": 9
     },
     {
-      "channel": "The Daily Show",
-      "count": 5
+      "channel": "Associated Press",
+      "count": 7
     },
     {
-      "channel": "Reuters",
-      "count": 6
+      "channel": "The Hill",
+      "count": 1
+    },
+    {
+      "channel": "The Daily Show",
+      "count": 5
     },
     {
       "channel": "PBS NewsHour",
@@ -30,11 +34,11 @@
     },
     {
       "channel": "Real Stories",
-      "count": 48
+      "count": 47
     },
     {
       "channel": "Diary of a CEO",
-      "count": 5
+      "count": 4
     },
     {
       "channel": "The Rest Is Science",
@@ -93,10 +97,6 @@
       "count": 1
     },
     {
-      "channel": "Last Week Tonight",
-      "count": 1
-    },
-    {
       "channel": "Inside AI",
       "count": 2
     },
@@ -111,12 +111,28 @@
   ],
   "keywordFrequency": [
     {
-      "keyword": "Associated Press",
-      "count": 8
+      "keyword": "Reuters",
+      "count": 4
+    },
+    {
+      "keyword": "Reuters, AI",
+      "count": 2
     },
     {
       "keyword": "MS NOW",
       "count": 8
+    },
+    {
+      "keyword": "Associated Press",
+      "count": 7
+    },
+    {
+      "keyword": "AI",
+      "count": 16
+    },
+    {
+      "keyword": "MS NOW, testimony",
+      "count": 1
     },
     {
       "keyword": "The Daily Show",
@@ -125,10 +141,6 @@
     {
       "keyword": "The Daily Show, AI",
       "count": 1
-    },
-    {
-      "keyword": "Reuters",
-      "count": 4
     },
     {
       "keyword": "PBS NewsHour",
@@ -147,28 +159,12 @@
       "count": 1
     },
     {
-      "keyword": "Reuters, AI",
-      "count": 1
-    },
-    {
       "keyword": "Louis Rossmann",
       "count": 17
     },
     {
       "keyword": "Real Stories",
-      "count": 46
-    },
-    {
-      "keyword": "Reuters, testimony",
-      "count": 1
-    },
-    {
-      "keyword": "MS NOW, AI",
-      "count": 1
-    },
-    {
-      "keyword": "AI",
-      "count": 16
+      "count": 45
     },
     {
       "keyword": "UFO",
@@ -239,10 +235,6 @@
       "count": 1
     },
     {
-      "keyword": "Last Week Tonight",
-      "count": 1
-    },
-    {
       "keyword": "UAP",
       "count": 3
     },
@@ -306,11 +298,11 @@
   "dailySummary": [
     {
       "date": "2026-12-01",
-      "videos": 13
+      "videos": 22
     },
     {
       "date": "2026-11-30",
-      "videos": 22
+      "videos": 13
     },
     {
       "date": "2026-11-29",
@@ -366,7 +358,7 @@
     },
     {
       "date": "2026-11-16",
-      "videos": 5
+      "videos": 3
     },
     {
       "date": "2026-11-15",
@@ -546,7 +538,7 @@
     },
     {
       "date": "2026-10-02",
-      "videos": 2
+      "videos": 1
     },
     {
       "date": "2026-08-15",
@@ -555,12 +547,28 @@
   ],
   "topKeywordsWeek": [
     {
-      "keyword": "Associated Press",
-      "matches": 8
+      "keyword": "Reuters",
+      "matches": 4
+    },
+    {
+      "keyword": "Reuters, AI",
+      "matches": 2
     },
     {
       "keyword": "MS NOW",
       "matches": 8
+    },
+    {
+      "keyword": "Associated Press",
+      "matches": 7
+    },
+    {
+      "keyword": "AI",
+      "matches": 3
+    },
+    {
+      "keyword": "MS NOW, testimony",
+      "matches": 1
     },
     {
       "keyword": "The Daily Show",
@@ -569,10 +577,6 @@
     {
       "keyword": "The Daily Show, AI",
       "matches": 1
-    },
-    {
-      "keyword": "Reuters",
-      "matches": 4
     },
     {
       "keyword": "PBS NewsHour",
@@ -591,28 +595,12 @@
       "matches": 1
     },
     {
-      "keyword": "Reuters, AI",
-      "matches": 1
-    },
-    {
       "keyword": "Louis Rossmann",
       "matches": 9
     },
     {
       "keyword": "Real Stories",
       "matches": 7
-    },
-    {
-      "keyword": "Reuters, testimony",
-      "matches": 1
-    },
-    {
-      "keyword": "MS NOW, AI",
-      "matches": 1
-    },
-    {
-      "keyword": "AI",
-      "matches": 2
     },
     {
       "keyword": "UFO",
@@ -640,7 +628,7 @@
     },
     {
       "keyword": "Conan O'Brien",
-      "matches": 7
+      "matches": 6
     },
     {
       "keyword": "The Rest Is Science, AI",
@@ -664,313 +652,313 @@
       "title": "Jensen Huang Returns to Nvidia & Jon Stewart Asks Why Our Future Rests on AI CEOs | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "tlDIuljqDvw",
-      "viewsPerHour": 179071,
-      "views": 1303963,
-      "ageHours": 7.3
+      "viewsPerHour": 172118,
+      "views": 1599846,
+      "ageHours": 9.3
     },
     {
       "title": "He Turned Down $200 Million To Warn You: They Hid The 60-Page AI Report! | Nate Soares",
       "channel": "Diary of a CEO",
       "videoId": "RYn8d5hmKgw",
-      "viewsPerHour": 131102,
-      "views": 3578039,
-      "ageHours": 27.3
+      "viewsPerHour": 127113,
+      "views": 3725083,
+      "ageHours": 29.3
     },
     {
       "title": "Ava DuVernay Explains the 14th Amendment’s Relevance Today | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "7Qvt1Rr-hlI",
-      "viewsPerHour": 14273,
-      "views": 96518,
-      "ageHours": 6.8
+      "viewsPerHour": 14290,
+      "views": 125397,
+      "ageHours": 8.8
     },
     {
       "title": "Aphantasia Is Connecting Our Minds",
       "channel": "The Rest Is Science",
       "videoId": "4ZFvlY4wp6E",
-      "viewsPerHour": 10752,
-      "views": 400949,
-      "ageHours": 37.3
+      "viewsPerHour": 10425,
+      "views": 409713,
+      "ageHours": 39.3
     },
     {
       "title": "PBS News Hour full episode, Nov. 30, 2026",
       "channel": "PBS NewsHour",
       "videoId": "BOHllN188lI",
-      "viewsPerHour": 9951,
+      "viewsPerHour": 8377,
       "views": 106633,
-      "ageHours": 10.7
+      "ageHours": 12.7
     },
     {
       "title": "‘JAW-DROPPING’: Trump couldn't care less about his NEW SCANDAL and goes ROGUE when asked about it",
       "channel": "MS NOW",
       "videoId": "fOdDOLd-uwA",
-      "viewsPerHour": 8316,
+      "viewsPerHour": 7180,
       "views": 105783,
-      "ageHours": 12.7
+      "ageHours": 14.7
     },
     {
       "title": "ECU tuning of boat motors leads to DMCA lawsuit: Brunswick sues Elite Marine using S1201",
       "channel": "Louis Rossmann",
       "videoId": "mJbf159J2VE",
-      "viewsPerHour": 2783,
+      "viewsPerHour": 2459,
       "views": 42574,
-      "ageHours": 15.3
-    },
-    {
-      "title": "WATCH: Former Philippines President Duterte goes on trial at the ICC",
-      "channel": "Associated Press",
-      "videoId": "bu_rkz9B0Eo",
-      "viewsPerHour": 2592,
-      "views": 75840,
-      "ageHours": 29.3
-    },
-    {
-      "title": "WATCH LIVE: Senate returns for legislative business after Thanksgiving",
-      "channel": "PBS NewsHour",
-      "videoId": "cJNnQOc4ibM",
-      "viewsPerHour": 2388,
-      "views": 24500,
-      "ageHours": 10.3
+      "ageHours": 17.3
     },
     {
       "title": "Waterway Mysteries: Loch Ness & the Lost City of Atlantis | In Search of Aliens",
       "channel": "History",
       "videoId": "7r02L3Il1V4",
-      "viewsPerHour": 2081,
-      "views": 83881,
-      "ageHours": 40.3
+      "viewsPerHour": 2011,
+      "views": 85090,
+      "ageHours": 42.3
+    },
+    {
+      "title": "WATCH LIVE: Senate returns for legislative business after Thanksgiving",
+      "channel": "PBS NewsHour",
+      "videoId": "cJNnQOc4ibM",
+      "viewsPerHour": 1996,
+      "views": 24500,
+      "ageHours": 12.3
+    },
+    {
+      "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+      "channel": "Associated Press",
+      "videoId": "tOrJyawJ-QI",
+      "viewsPerHour": 1844,
+      "views": 4248,
+      "ageHours": 2.3
+    },
+    {
+      "title": "Too big to fail? Trump sticks by Nvidia's Jensen Huang on eve of Congressional testimony",
+      "channel": "MS NOW",
+      "videoId": "GboNGOA_1R0",
+      "viewsPerHour": 1649,
+      "views": 11189,
+      "ageHours": 6.8
+    },
+    {
+      "title": "Trying to BURY THIS SCANDAL': Jeffries SLAMS GOP over alleged Jensen Huang 'COVER-UP'",
+      "channel": "MS NOW",
+      "videoId": "so3l2ckJCco",
+      "viewsPerHour": 1613,
+      "views": 3514,
+      "ageHours": 2.2
     },
     {
       "title": "Lawrence: Elon Musk will never shed a tear for those who died after USAID cuts",
       "channel": "MS NOW",
       "videoId": "ROHgiV2xGME",
-      "viewsPerHour": 1968,
+      "viewsPerHour": 1518,
       "views": 13368,
-      "ageHours": 6.8
+      "ageHours": 8.8
     },
     {
       "title": "PBS News Hour full episode, Nov. 30, 2026",
       "channel": "PBS NewsHour",
       "videoId": "zfB7yk2uSJY",
-      "viewsPerHour": 1499,
+      "viewsPerHour": 1297,
       "views": 19388,
-      "ageHours": 12.9
+      "ageHours": 14.9
     },
     {
       "title": "Trump and GOP's cruelest policies ALREADY being upended by Dems after MONUMENTAL blue tsunami",
       "channel": "MS NOW",
       "videoId": "4aejbuChDcA",
-      "viewsPerHour": 1425,
+      "viewsPerHour": 1227,
       "views": 17784,
-      "ageHours": 12.5
+      "ageHours": 14.5
     },
     {
       "title": "Southern California residents brace for expected torrential rainfall and flooding",
       "channel": "Associated Press",
       "videoId": "3v3T435XV7M",
-      "viewsPerHour": 1383,
+      "viewsPerHour": 1126,
       "views": 12171,
-      "ageHours": 8.8
+      "ageHours": 10.8
     },
     {
       "title": "Big BACKFIRING Bill: Trump's time delay scheme fails, paints ugly contrast with blue wave plans ",
       "channel": "MS NOW",
       "videoId": "sltpyQfKZ-M",
-      "viewsPerHour": 1282,
+      "viewsPerHour": 959,
       "views": 7648,
-      "ageHours": 6
+      "ageHours": 8
     },
     {
       "title": "Do I avoid negative coverage of things in my new home state? Texas, NY, and my biases.",
       "channel": "Louis Rossmann",
       "videoId": "51585wk9lnA",
-      "viewsPerHour": 967,
+      "viewsPerHour": 920,
       "views": 38245,
-      "ageHours": 39.5
+      "ageHours": 41.6
+    },
+    {
+      "title": "It is incredibly popular': Rep. Pramila Jayapal sees a path forward for Medicare for All",
+      "channel": "MS NOW",
+      "videoId": "HqQ5HT3C7I4",
+      "viewsPerHour": 907,
+      "views": 6597,
+      "ageHours": 7.3
     },
     {
       "title": "UFO Disclosure Is About to Change EVERYTHING",
       "channel": "Post Disclosure World",
       "videoId": "UIcasCm_z6Y",
-      "viewsPerHour": 827,
-      "views": 29408,
-      "ageHours": 35.6
+      "viewsPerHour": 788,
+      "views": 29592,
+      "ageHours": 37.6
     },
     {
       "title": "Top AI CEO Makes an INSANE 2027 Prediction",
       "channel": "Post Disclosure World",
       "videoId": "Z_SK9pdYHS0",
-      "viewsPerHour": 816,
-      "views": 8637,
-      "ageHours": 10.6
+      "viewsPerHour": 766,
+      "views": 9656,
+      "ageHours": 12.6
     },
     {
       "title": "Retrospective celebrates art and influence of Isamu Noguchi",
       "channel": "PBS NewsHour",
       "videoId": "V8QWkthVecM",
-      "viewsPerHour": 773,
+      "viewsPerHour": 656,
       "views": 8667,
-      "ageHours": 11.2
+      "ageHours": 13.2
     },
     {
       "title": "The Punisher on trial: How Philippines' Duterte ended up at the ICC",
       "channel": "Reuters",
       "videoId": "01RwBET3lkg",
-      "viewsPerHour": 506,
+      "viewsPerHour": 421,
       "views": 4992,
-      "ageHours": 9.9
+      "ageHours": 11.9
     },
     {
       "title": "Inside Taiji: Ren Yabuki Exposes Dolphin Hunts, Mercury Meat, and $80,000 Exports",
       "channel": "Real Stories",
       "videoId": "qt3zF5jeIaI",
-      "viewsPerHour": 383,
-      "views": 6614,
-      "ageHours": 17.3
+      "viewsPerHour": 352,
+      "views": 6802,
+      "ageHours": 19.3
+    },
+    {
+      "title": "Ex-Philippine leader Duterte’s opening statements",
+      "channel": "Reuters",
+      "videoId": "rtKSQ2El2cc",
+      "viewsPerHour": 329,
+      "views": 606,
+      "ageHours": 1.8
     },
     {
       "title": "Wolf's Message: A Final Poem Predicts the Future and Proves Life After Death",
       "channel": "Real Stories",
       "videoId": "-YmfHOg1FSo",
-      "viewsPerHour": 293,
+      "viewsPerHour": 279,
       "views": 11823,
-      "ageHours": 40.3
+      "ageHours": 42.3
     },
     {
-      "title": "Nvidia CEO Jensen Huang to face bipartisan scrutiny at Congressional hearings this week",
-      "channel": "MS NOW",
-      "videoId": "GmtuL6fVliU",
-      "viewsPerHour": 249,
-      "views": 6104,
-      "ageHours": 24.5
+      "title": "WATCH: Former Philippine President Duterte’s trial continues at the ICC",
+      "channel": "Associated Press",
+      "videoId": "-0Pv7zyCh_E",
+      "viewsPerHour": 270,
+      "views": 746,
+      "ageHours": 2.8
+    },
+    {
+      "title": "Fort Hood killer’s execution put on hold | Reuters World News",
+      "channel": "Reuters",
+      "videoId": "-Mve-wmlTVI",
+      "viewsPerHour": 268,
+      "views": 524,
+      "ageHours": 2
     },
     {
       "title": "Spain’s rightward shift a reaction to insiders who 'can’t deliver': Veteran diplomat",
       "channel": "MS NOW",
       "videoId": "fzdaXtqSeT0",
-      "viewsPerHour": 231,
+      "viewsPerHour": 200,
       "views": 2951,
-      "ageHours": 12.8
+      "ageHours": 14.8
     },
     {
       "title": "Powerful earthquake hits southern Mexico",
       "channel": "Reuters",
       "videoId": "NVnIUKf0As8",
-      "viewsPerHour": 219,
+      "viewsPerHour": 189,
       "views": 2785,
-      "ageHours": 12.7
+      "ageHours": 14.7
     },
     {
       "title": "Joyce Chisale on inspiring girls in Malawi: ‘They were seeing their dream’",
       "channel": "MS NOW",
       "videoId": "FXnRcdyxsEc",
-      "viewsPerHour": 126,
+      "viewsPerHour": 96,
       "views": 818,
-      "ageHours": 6.5
+      "ageHours": 8.5
     },
     {
-      "title": "Trump’s ‘SI’ decree goes AGAINST free speech promises | MS NOW Highlights",
-      "channel": "MS NOW",
-      "videoId": "0vIWS_uDI-A",
-      "viewsPerHour": 114,
-      "views": 2772,
-      "ageHours": 24.3
-    },
-    {
-      "title": "ICC trial of ex-Philippines president Duterte for alleged death squads",
+      "title": "LIVE: NATO's Rutte speaks ahead of foreign ministers meeting",
       "channel": "Reuters",
-      "videoId": "mA1_vdZ8lUY",
-      "viewsPerHour": 101,
-      "views": 2619,
-      "ageHours": 25.8
-    },
-    {
-      "title": "WHAT ARE WE DOING??': Fmr. CIA officer on Starlink, Musk's power and national security",
-      "channel": "MS NOW",
-      "videoId": "FpMAteRmg18",
-      "viewsPerHour": 88,
-      "views": 2093,
-      "ageHours": 23.7
-    },
-    {
-      "title": "LIVE: Rally outside ICC during ex-Philippines president Duterte’s trial",
-      "channel": "Reuters",
-      "videoId": "GNefzFjio2k",
-      "viewsPerHour": 68,
-      "views": 1783,
-      "ageHours": 26.1
-    },
-    {
-      "title": "Health clinic attacked as deaths top 6,000 in Congo’s Ebola outbreak",
-      "channel": "Associated Press",
-      "videoId": "H1dbbxOTUCE",
-      "viewsPerHour": 62,
-      "views": 1701,
-      "ageHours": 27.3
+      "videoId": "2qBDhZ0VVeU",
+      "viewsPerHour": 58,
+      "views": 97,
+      "ageHours": 1.7
     },
     {
       "title": "Animals search for Christmas treats on the eve of Advent at a UK zoo",
       "channel": "Associated Press",
       "videoId": "kD7-zSGumZA",
-      "viewsPerHour": 54,
+      "viewsPerHour": 47,
       "views": 718,
-      "ageHours": 13.4
-    },
-    {
-      "title": "New Orleans honors first responders who saved passengers after a tanker hit a river cruise boat",
-      "channel": "Associated Press",
-      "videoId": "6FOFXBpHXN0",
-      "viewsPerHour": 46,
-      "views": 331,
-      "ageHours": 7.2
+      "ageHours": 15.4
     },
     {
       "title": "Hakeem Jeffries accuses House Republicans for trying to 'bury' the Nvidia scandal",
       "channel": "Associated Press",
       "videoId": "3N_CF7f67FM",
-      "viewsPerHour": 45,
+      "viewsPerHour": 39,
       "views": 564,
-      "ageHours": 12.6
+      "ageHours": 14.6
     },
     {
       "title": "Nvidia CEO testimony and shutdown fight highlight busy week for Congress",
       "channel": "PBS NewsHour",
       "videoId": "OGonzlq9GAM",
-      "viewsPerHour": 43,
+      "viewsPerHour": 36,
       "views": 506,
-      "ageHours": 11.9
+      "ageHours": 13.9
     },
     {
-      "title": "What’s next for Spain’s Conservatives after Prime Minister Sánchez was toppled",
+      "title": "New Orleans honors first responders who saved passengers after a tanker hit a river cruise boat",
       "channel": "Associated Press",
-      "videoId": "F8idIBcs3c8",
-      "viewsPerHour": 41,
-      "views": 984,
-      "ageHours": 23.9
+      "videoId": "6FOFXBpHXN0",
+      "viewsPerHour": 36,
+      "views": 331,
+      "ageHours": 9.2
+    },
+    {
+      "title": "Powerful earthquakes rock Pacific Rim, Jensen Huang set to testify publicly - The Hill | NEWSNATION",
+      "channel": "The Hill",
+      "videoId": "vIeEBZJ0mRU",
+      "viewsPerHour": 32,
+      "views": 106,
+      "ageHours": 3.3
     },
     {
       "title": "Spain election puts far-right near power, Duterte trial begins, AI hacks surge | Reuters World News",
       "channel": "Reuters",
       "videoId": "U2CBaLyuaaw",
-      "viewsPerHour": 37,
+      "viewsPerHour": 31,
       "views": 438,
-      "ageHours": 11.9
+      "ageHours": 13.9
     },
     {
       "title": "Van Hollen on Huang, economic risks from AI, his case to lead Democrats",
       "channel": "PBS NewsHour",
       "videoId": "cE1y-oZsVBA",
-      "viewsPerHour": 14,
+      "viewsPerHour": 12,
       "views": 169,
-      "ageHours": 11.7
-    },
-    {
-      "title": "From Black Friday to payrolls: What's next for US markets? | Morning Bid",
-      "channel": "Reuters",
-      "videoId": "zJIpEB5mnMU",
-      "viewsPerHour": 5,
-      "views": 109,
-      "ageHours": 23.9
+      "ageHours": 13.7
     },
     {
       "title": "LIVE: View from the border as Estonia closes crossings with Russia",
@@ -978,7 +966,7 @@
       "videoId": "lx4UBLNNhtM",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 5.9
+      "ageHours": 8
     }
   ]
 }
