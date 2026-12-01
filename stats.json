@@ -608,7 +608,7 @@
     },
     {
       "keyword": "UFO",
-      "matches": 5
+      "matches": 4
     },
     {
       "keyword": "The Rest Is Science",
@@ -633,10 +633,6 @@
     {
       "keyword": "Grusch, UFO",
       "matches": 1
-    },
-    {
-      "keyword": "Corbell, anomalous, George Knapp, UAP, whistleblower",
-      "matches": 1
     }
   ],
   "mostViral48h": [
@@ -644,441 +640,433 @@
       "title": "Jensen Huang Returns to Nvidia & Jon Stewart Asks Why Our Future Rests on AI CEOs | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "tlDIuljqDvw",
-      "viewsPerHour": 177416,
-      "views": 2711514,
-      "ageHours": 15.3
+      "viewsPerHour": 178716,
+      "views": 3090104,
+      "ageHours": 17.3
     },
     {
       "title": "He Turned Down $200 Million To Warn You: They Hid The 60-Page AI Report! | Nate Soares",
       "channel": "Diary of a CEO",
       "videoId": "RYn8d5hmKgw",
-      "viewsPerHour": 117924,
-      "views": 4161959,
-      "ageHours": 35.3
+      "viewsPerHour": 117322,
+      "views": 4376212,
+      "ageHours": 37.3
     },
     {
       "title": "Ava DuVernay Explains the 14th Amendment’s Relevance Today | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "7Qvt1Rr-hlI",
-      "viewsPerHour": 16839,
-      "views": 248608,
-      "ageHours": 14.8
+      "viewsPerHour": 17967,
+      "views": 301326,
+      "ageHours": 16.8
     },
     {
       "title": "Aphantasia Is Connecting Our Minds",
       "channel": "The Rest Is Science",
       "videoId": "4ZFvlY4wp6E",
-      "viewsPerHour": 9542,
-      "views": 432177,
-      "ageHours": 45.3
-    },
-    {
-      "title": "PBS News Hour full episode, Nov. 30, 2026",
-      "channel": "PBS NewsHour",
-      "videoId": "BOHllN188lI",
-      "viewsPerHour": 5697,
-      "views": 106633,
-      "ageHours": 18.7
-    },
-    {
-      "title": "‘JAW-DROPPING’: Trump couldn't care less about his NEW SCANDAL and goes ROGUE when asked about it",
-      "channel": "MS NOW",
-      "videoId": "fOdDOLd-uwA",
-      "viewsPerHour": 5105,
-      "views": 105783,
-      "ageHours": 20.7
-    },
-    {
-      "title": "LIVE: Chuck Schumer speaks after being reelected as Senate Democratic leader",
-      "channel": "Associated Press",
-      "videoId": "QKM6MTBjHRM",
-      "viewsPerHour": 4254,
-      "views": 39663,
-      "ageHours": 9.3
-    },
-    {
-      "title": "INSTANT FACT CHECK: Peter debunks Trump’s claims about DC crime and immigration",
-      "channel": "MS NOW",
-      "videoId": "5EHgRvBakOY",
-      "viewsPerHour": 4156,
-      "views": 9166,
-      "ageHours": 2.2
+      "viewsPerHour": 9439,
+      "views": 446425,
+      "ageHours": 47.3
     },
     {
       "title": "They X-Rayed the Mona Lisa. It Revealed a Secret | NOVA | PBS",
       "channel": "NOVA",
       "videoId": "k2gyxIXD1dI",
-      "viewsPerHour": 3114,
-      "views": 12587,
-      "ageHours": 4
+      "viewsPerHour": 8323,
+      "views": 50349,
+      "ageHours": 6
     },
     {
-      "title": "LIVE: Sen. Chuck Schumer speaks after Senate Dems elect him next majority leader",
+      "title": "PBS News Hour full episode, Nov. 30, 2026",
+      "channel": "PBS NewsHour",
+      "videoId": "BOHllN188lI",
+      "viewsPerHour": 5145,
+      "views": 106633,
+      "ageHours": 20.7
+    },
+    {
+      "title": "‘JAW-DROPPING’: Trump couldn't care less about his NEW SCANDAL and goes ROGUE when asked about it",
       "channel": "MS NOW",
-      "videoId": "oXAA3VL3YZs",
-      "viewsPerHour": 2255,
-      "views": 5933,
-      "ageHours": 2.6
+      "videoId": "fOdDOLd-uwA",
+      "viewsPerHour": 4654,
+      "views": 105783,
+      "ageHours": 22.7
+    },
+    {
+      "title": "LIVE: Chuck Schumer speaks after being reelected as Senate Democratic leader",
+      "channel": "Associated Press",
+      "videoId": "QKM6MTBjHRM",
+      "viewsPerHour": 3500,
+      "views": 39663,
+      "ageHours": 11.3
+    },
+    {
+      "title": "INSTANT FACT CHECK: Peter debunks Trump’s claims about DC crime and immigration",
+      "channel": "MS NOW",
+      "videoId": "5EHgRvBakOY",
+      "viewsPerHour": 2176,
+      "views": 9166,
+      "ageHours": 4.2
     },
     {
       "title": "ECU tuning of boat motors leads to DMCA lawsuit: Brunswick sues Elite Marine using S1201",
       "channel": "Louis Rossmann",
       "videoId": "mJbf159J2VE",
-      "viewsPerHour": 1827,
+      "viewsPerHour": 1682,
       "views": 42574,
-      "ageHours": 23.3
+      "ageHours": 25.3
+    },
+    {
+      "title": "LIVE: Sen. Chuck Schumer speaks after Senate Dems elect him next majority leader",
+      "channel": "MS NOW",
+      "videoId": "oXAA3VL3YZs",
+      "viewsPerHour": 1279,
+      "views": 5933,
+      "ageHours": 4.6
     },
     {
       "title": "Conan Roasts Aaron Bleyaert For His \"Tasty Slime\" Obsession | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "5KJPOseccsg",
-      "viewsPerHour": 1678,
+      "viewsPerHour": 1272,
       "views": 10560,
-      "ageHours": 6.3
+      "ageHours": 8.3
     },
     {
       "title": "WATCH LIVE: Senate returns for legislative business after Thanksgiving",
       "channel": "PBS NewsHour",
       "videoId": "cJNnQOc4ibM",
-      "viewsPerHour": 1342,
+      "viewsPerHour": 1209,
       "views": 24500,
-      "ageHours": 18.3
-    },
-    {
-      "title": "PBS News Hour full episode, Nov. 30, 2026",
-      "channel": "PBS NewsHour",
-      "videoId": "zfB7yk2uSJY",
-      "viewsPerHour": 926,
-      "views": 19388,
-      "ageHours": 20.9
-    },
-    {
-      "title": "Lawrence: Elon Musk will never shed a tear for those who died after USAID cuts",
-      "channel": "MS NOW",
-      "videoId": "ROHgiV2xGME",
-      "viewsPerHour": 904,
-      "views": 13368,
-      "ageHours": 14.8
-    },
-    {
-      "title": "Too big to fail? Trump sticks by Nvidia's Jensen Huang on eve of Congressional testimony",
-      "channel": "MS NOW",
-      "videoId": "GboNGOA_1R0",
-      "viewsPerHour": 876,
-      "views": 11189,
-      "ageHours": 12.8
-    },
-    {
-      "title": "Trump and GOP's cruelest policies ALREADY being upended by Dems after MONUMENTAL blue tsunami",
-      "channel": "MS NOW",
-      "videoId": "4aejbuChDcA",
-      "viewsPerHour": 868,
-      "views": 17784,
-      "ageHours": 20.5
-    },
-    {
-      "title": "WATCH LIVE: FAA administrator testifies on national ground stop, new air traffic control system",
-      "channel": "PBS NewsHour",
-      "videoId": "_HKbCOSXPhc",
-      "viewsPerHour": 855,
-      "views": 4329,
-      "ageHours": 5.1
-    },
-    {
-      "title": "Do I avoid negative coverage of things in my new home state? Texas, NY, and my biases.",
-      "channel": "Louis Rossmann",
-      "videoId": "51585wk9lnA",
-      "viewsPerHour": 804,
-      "views": 38245,
-      "ageHours": 47.6
-    },
-    {
-      "title": "Southern California residents brace for expected torrential rainfall and flooding",
-      "channel": "Associated Press",
-      "videoId": "3v3T435XV7M",
-      "viewsPerHour": 724,
-      "views": 12171,
-      "ageHours": 16.8
-    },
-    {
-      "title": "UFO Disclosure Is About to Change EVERYTHING",
-      "channel": "Post Disclosure World",
-      "videoId": "UIcasCm_z6Y",
-      "viewsPerHour": 689,
-      "views": 30008,
-      "ageHours": 43.6
-    },
-    {
-      "title": "LIVE: FAA official testifies after nationwide ground stop",
-      "channel": "MS NOW",
-      "videoId": "A-1a2jLQlGg",
-      "viewsPerHour": 686,
-      "views": 12773,
-      "ageHours": 18.6
-    },
-    {
-      "title": "Top AI CEO Makes an INSANE 2027 Prediction",
-      "channel": "Post Disclosure World",
-      "videoId": "Z_SK9pdYHS0",
-      "viewsPerHour": 660,
-      "views": 12272,
-      "ageHours": 18.6
-    },
-    {
-      "title": "Big BACKFIRING Bill: Trump's time delay scheme fails, paints ugly contrast with blue wave plans ",
-      "channel": "MS NOW",
-      "videoId": "sltpyQfKZ-M",
-      "viewsPerHour": 548,
-      "views": 7648,
-      "ageHours": 14
-    },
-    {
-      "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
-      "channel": "Associated Press",
-      "videoId": "tOrJyawJ-QI",
-      "viewsPerHour": 512,
-      "views": 4248,
-      "ageHours": 8.3
-    },
-    {
-      "title": "It is incredibly popular': Rep. Pramila Jayapal sees a path forward for Medicare for All",
-      "channel": "MS NOW",
-      "videoId": "HqQ5HT3C7I4",
-      "viewsPerHour": 497,
-      "views": 6597,
-      "ageHours": 13.3
-    },
-    {
-      "title": "Retrospective celebrates art and influence of Isamu Noguchi",
-      "channel": "PBS NewsHour",
-      "videoId": "V8QWkthVecM",
-      "viewsPerHour": 451,
-      "views": 8667,
-      "ageHours": 19.2
-    },
-    {
-      "title": "Trying to BURY THIS SCANDAL': Jeffries SLAMS GOP over alleged Jensen Huang 'COVER-UP'",
-      "channel": "MS NOW",
-      "videoId": "so3l2ckJCco",
-      "viewsPerHour": 430,
-      "views": 3514,
-      "ageHours": 8.2
-    },
-    {
-      "title": "Estonia installs barbed wire and barriers as it closes its border with Russia",
-      "channel": "Associated Press",
-      "videoId": "l8Oo-9-I86M",
-      "viewsPerHour": 361,
-      "views": 786,
-      "ageHours": 2.2
-    },
-    {
-      "title": "Inside Taiji: Ren Yabuki Exposes Dolphin Hunts, Mercury Meat, and $80,000 Exports",
-      "channel": "Real Stories",
-      "videoId": "qt3zF5jeIaI",
-      "viewsPerHour": 289,
-      "views": 7308,
-      "ageHours": 25.3
-    },
-    {
-      "title": "The Punisher on trial: How Philippines' Duterte ended up at the ICC",
-      "channel": "Reuters",
-      "videoId": "01RwBET3lkg",
-      "viewsPerHour": 280,
-      "views": 4992,
-      "ageHours": 17.9
+      "ageHours": 20.3
     },
     {
       "title": "Inside Beirut's Port Blast: The Largest Non-nuclear Explosion in History As It Happened",
       "channel": "Real Stories",
       "videoId": "ESjZDqglfCw",
-      "viewsPerHour": 268,
-      "views": 481,
-      "ageHours": 1.8
+      "viewsPerHour": 1022,
+      "views": 3882,
+      "ageHours": 3.8
+    },
+    {
+      "title": "PBS News Hour full episode, Nov. 30, 2026",
+      "channel": "PBS NewsHour",
+      "videoId": "zfB7yk2uSJY",
+      "viewsPerHour": 845,
+      "views": 19388,
+      "ageHours": 22.9
+    },
+    {
+      "title": "Lawrence: Elon Musk will never shed a tear for those who died after USAID cuts",
+      "channel": "MS NOW",
+      "videoId": "ROHgiV2xGME",
+      "viewsPerHour": 796,
+      "views": 13368,
+      "ageHours": 16.8
+    },
+    {
+      "title": "Trump and GOP's cruelest policies ALREADY being upended by Dems after MONUMENTAL blue tsunami",
+      "channel": "MS NOW",
+      "videoId": "4aejbuChDcA",
+      "viewsPerHour": 791,
+      "views": 17784,
+      "ageHours": 22.5
+    },
+    {
+      "title": "Too big to fail? Trump sticks by Nvidia's Jensen Huang on eve of Congressional testimony",
+      "channel": "MS NOW",
+      "videoId": "GboNGOA_1R0",
+      "viewsPerHour": 757,
+      "views": 11189,
+      "ageHours": 14.8
+    },
+    {
+      "title": "UFO Disclosure Is About to Change EVERYTHING",
+      "channel": "Post Disclosure World",
+      "videoId": "UIcasCm_z6Y",
+      "viewsPerHour": 665,
+      "views": 30295,
+      "ageHours": 45.6
+    },
+    {
+      "title": "Southern California residents brace for expected torrential rainfall and flooding",
+      "channel": "Associated Press",
+      "videoId": "3v3T435XV7M",
+      "viewsPerHour": 647,
+      "views": 12171,
+      "ageHours": 18.8
+    },
+    {
+      "title": "Top AI CEO Makes an INSANE 2027 Prediction",
+      "channel": "Post Disclosure World",
+      "videoId": "Z_SK9pdYHS0",
+      "viewsPerHour": 636,
+      "views": 13097,
+      "ageHours": 20.6
+    },
+    {
+      "title": "LIVE: FAA official testifies after nationwide ground stop",
+      "channel": "MS NOW",
+      "videoId": "A-1a2jLQlGg",
+      "viewsPerHour": 619,
+      "views": 12773,
+      "ageHours": 20.6
+    },
+    {
+      "title": "WATCH LIVE: FAA administrator testifies on national ground stop, new air traffic control system",
+      "channel": "PBS NewsHour",
+      "videoId": "_HKbCOSXPhc",
+      "viewsPerHour": 612,
+      "views": 4329,
+      "ageHours": 7.1
+    },
+    {
+      "title": "Big BACKFIRING Bill: Trump's time delay scheme fails, paints ugly contrast with blue wave plans ",
+      "channel": "MS NOW",
+      "videoId": "sltpyQfKZ-M",
+      "viewsPerHour": 479,
+      "views": 7648,
+      "ageHours": 16
+    },
+    {
+      "title": "It is incredibly popular': Rep. Pramila Jayapal sees a path forward for Medicare for All",
+      "channel": "MS NOW",
+      "videoId": "HqQ5HT3C7I4",
+      "viewsPerHour": 432,
+      "views": 6597,
+      "ageHours": 15.3
+    },
+    {
+      "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+      "channel": "Associated Press",
+      "videoId": "tOrJyawJ-QI",
+      "viewsPerHour": 412,
+      "views": 4248,
+      "ageHours": 10.3
+    },
+    {
+      "title": "Retrospective celebrates art and influence of Isamu Noguchi",
+      "channel": "PBS NewsHour",
+      "videoId": "V8QWkthVecM",
+      "viewsPerHour": 409,
+      "views": 8667,
+      "ageHours": 21.2
+    },
+    {
+      "title": "Trying to BURY THIS SCANDAL': Jeffries SLAMS GOP over alleged Jensen Huang 'COVER-UP'",
+      "channel": "MS NOW",
+      "videoId": "so3l2ckJCco",
+      "viewsPerHour": 345,
+      "views": 3514,
+      "ageHours": 10.2
+    },
+    {
+      "title": "Inside Taiji: Ren Yabuki Exposes Dolphin Hunts, Mercury Meat, and $80,000 Exports",
+      "channel": "Real Stories",
+      "videoId": "qt3zF5jeIaI",
+      "viewsPerHour": 275,
+      "views": 7508,
+      "ageHours": 27.3
+    },
+    {
+      "title": "The Punisher on trial: How Philippines' Duterte ended up at the ICC",
+      "channel": "Reuters",
+      "videoId": "01RwBET3lkg",
+      "viewsPerHour": 251,
+      "views": 4992,
+      "ageHours": 19.9
+    },
+    {
+      "title": "Estonia installs barbed wire and barriers as it closes its border with Russia",
+      "channel": "Associated Press",
+      "videoId": "l8Oo-9-I86M",
+      "viewsPerHour": 188,
+      "views": 786,
+      "ageHours": 4.2
     },
     {
       "title": "Adam Driver On His Scrapped Kylo Ren Film | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "HbCDQETLZMo",
-      "viewsPerHour": 218,
+      "viewsPerHour": 136,
       "views": 720,
-      "ageHours": 3.3
-    },
-    {
-      "title": "WATCH LIVE: RFK Jr. and Dr. Oz talk address health care coverage affordability at federal summit",
-      "channel": "PBS NewsHour",
-      "videoId": "VzTilTz6Eb0",
-      "viewsPerHour": 200,
-      "views": 692,
-      "ageHours": 3.5
-    },
-    {
-      "title": "LIVE: Nvidia stock price ahead of CEO Jensen Huang’s congressional hearings",
-      "channel": "Associated Press",
-      "videoId": "qhWGicTyiUg",
-      "viewsPerHour": 172,
-      "views": 1032,
-      "ageHours": 6
+      "ageHours": 5.3
     },
     {
       "title": "Spain’s rightward shift a reaction to insiders who 'can’t deliver': Veteran diplomat",
       "channel": "MS NOW",
       "videoId": "fzdaXtqSeT0",
-      "viewsPerHour": 142,
+      "viewsPerHour": 130,
       "views": 2951,
-      "ageHours": 20.8
+      "ageHours": 22.8
+    },
+    {
+      "title": "LIVE: Nvidia stock price ahead of CEO Jensen Huang’s congressional hearings",
+      "channel": "Associated Press",
+      "videoId": "qhWGicTyiUg",
+      "viewsPerHour": 129,
+      "views": 1032,
+      "ageHours": 8
+    },
+    {
+      "title": "WATCH LIVE: RFK Jr. and Dr. Oz talk address health care coverage affordability at federal summit",
+      "channel": "PBS NewsHour",
+      "videoId": "VzTilTz6Eb0",
+      "viewsPerHour": 127,
+      "views": 692,
+      "ageHours": 5.5
     },
     {
       "title": "Powerful earthquake hits southern Mexico",
       "channel": "Reuters",
       "videoId": "NVnIUKf0As8",
-      "viewsPerHour": 135,
+      "viewsPerHour": 123,
       "views": 2785,
-      "ageHours": 20.7
+      "ageHours": 22.7
     },
     {
       "title": "The Rachel Maddow Show - Nov. 30 | Audio Only",
       "channel": "MS NOW",
       "videoId": "gBdXv-X-3_E",
-      "viewsPerHour": 124,
+      "viewsPerHour": 73,
       "views": 354,
-      "ageHours": 2.8
-    },
-    {
-      "title": "LIVE: Fires break out as Hezbollah supporters rally in Beirut",
-      "channel": "Reuters",
-      "videoId": "0ULWNjD93eU",
-      "viewsPerHour": 95,
-      "views": 183,
-      "ageHours": 1.9
-    },
-    {
-      "title": "WATCH LIVE: House considers energy and permitting reform bill",
-      "channel": "PBS NewsHour",
-      "videoId": "Qjrq18FuNQQ",
-      "viewsPerHour": 90,
-      "views": 363,
-      "ageHours": 4
+      "ageHours": 4.9
     },
     {
       "title": "WATCH: Former Philippine President Duterte’s trial continues at the ICC",
       "channel": "Associated Press",
       "videoId": "-0Pv7zyCh_E",
-      "viewsPerHour": 85,
+      "viewsPerHour": 69,
       "views": 746,
-      "ageHours": 8.8
+      "ageHours": 10.8
     },
     {
       "title": "Ex-Philippine leader Duterte’s opening statements",
       "channel": "Reuters",
       "videoId": "rtKSQ2El2cc",
-      "viewsPerHour": 77,
+      "viewsPerHour": 62,
       "views": 606,
-      "ageHours": 7.8
+      "ageHours": 9.8
+    },
+    {
+      "title": "WATCH LIVE: House considers energy and permitting reform bill",
+      "channel": "PBS NewsHour",
+      "videoId": "Qjrq18FuNQQ",
+      "viewsPerHour": 60,
+      "views": 363,
+      "ageHours": 6
     },
     {
       "title": "Fort Hood killer’s execution put on hold | Reuters World News",
       "channel": "Reuters",
       "videoId": "-Mve-wmlTVI",
-      "viewsPerHour": 66,
+      "viewsPerHour": 53,
       "views": 524,
-      "ageHours": 7.9
+      "ageHours": 10
     },
     {
       "title": "Joyce Chisale on inspiring girls in Malawi: ‘They were seeing their dream’",
       "channel": "MS NOW",
       "videoId": "FXnRcdyxsEc",
-      "viewsPerHour": 56,
+      "viewsPerHour": 50,
       "views": 818,
-      "ageHours": 14.5
+      "ageHours": 16.5
+    },
+    {
+      "title": "LIVE: Fires break out as Hezbollah supporters rally in Beirut",
+      "channel": "Reuters",
+      "videoId": "0ULWNjD93eU",
+      "viewsPerHour": 47,
+      "views": 183,
+      "ageHours": 3.9
     },
     {
       "title": "Animals search for Christmas treats on the eve of Advent at a UK zoo",
       "channel": "Associated Press",
       "videoId": "kD7-zSGumZA",
-      "viewsPerHour": 34,
+      "viewsPerHour": 31,
       "views": 718,
-      "ageHours": 21.4
+      "ageHours": 23.4
     },
     {
       "title": "Hakeem Jeffries accuses House Republicans for trying to 'bury' the Nvidia scandal",
       "channel": "Associated Press",
       "videoId": "3N_CF7f67FM",
-      "viewsPerHour": 27,
+      "viewsPerHour": 25,
       "views": 564,
-      "ageHours": 20.6
+      "ageHours": 22.6
     },
     {
       "title": "Nvidia CEO testimony and shutdown fight highlight busy week for Congress",
       "channel": "PBS NewsHour",
       "videoId": "OGonzlq9GAM",
-      "viewsPerHour": 25,
+      "viewsPerHour": 23,
       "views": 506,
-      "ageHours": 19.9
+      "ageHours": 21.9
     },
     {
       "title": "Spain election puts far-right near power, Duterte trial begins, AI hacks surge | Reuters World News",
       "channel": "Reuters",
       "videoId": "U2CBaLyuaaw",
-      "viewsPerHour": 22,
+      "viewsPerHour": 20,
       "views": 438,
-      "ageHours": 19.9
+      "ageHours": 21.9
     },
     {
       "title": "New Orleans honors first responders who saved passengers after a tanker hit a river cruise boat",
       "channel": "Associated Press",
       "videoId": "6FOFXBpHXN0",
-      "viewsPerHour": 22,
+      "viewsPerHour": 19,
       "views": 331,
-      "ageHours": 15.2
+      "ageHours": 17.2
     },
     {
       "title": "LIVE: RFK Jr., Dr. Oz lead healthcare summit",
       "channel": "Reuters",
       "videoId": "m7kN1rNrsgE",
-      "viewsPerHour": 20,
+      "viewsPerHour": 12,
       "views": 60,
-      "ageHours": 3
+      "ageHours": 5
     },
     {
       "title": "WATCH LIVE: Senate convenes after Schumer reelected as Democratic leader",
       "channel": "PBS NewsHour",
       "videoId": "g0V6pIRaWdk",
-      "viewsPerHour": 17,
+      "viewsPerHour": 10,
       "views": 48,
-      "ageHours": 2.8
+      "ageHours": 4.8
     },
     {
       "title": "LIVE: NATO's Rutte speaks ahead of foreign ministers meeting",
       "channel": "Reuters",
       "videoId": "2qBDhZ0VVeU",
-      "viewsPerHour": 13,
+      "viewsPerHour": 10,
       "views": 97,
-      "ageHours": 7.7
+      "ageHours": 9.7
     },
     {
       "title": "Powerful earthquakes rock Pacific Rim, Jensen Huang set to testify publicly - The Hill | NEWSNATION",
       "channel": "The Hill",
       "videoId": "vIeEBZJ0mRU",
-      "viewsPerHour": 11,
+      "viewsPerHour": 9,
       "views": 106,
-      "ageHours": 9.3
+      "ageHours": 11.3
     },
     {
       "title": "Van Hollen on Huang, economic risks from AI, his case to lead Democrats",
       "channel": "PBS NewsHour",
       "videoId": "cE1y-oZsVBA",
-      "viewsPerHour": 9,
+      "viewsPerHour": 8,
       "views": 169,
-      "ageHours": 19.7
+      "ageHours": 21.7
     },
     {
       "title": "LIVE: UK’s defense minister Streeting speaks at investment summit",
       "channel": "Reuters",
       "videoId": "1ve4GtdvKD0",
-      "viewsPerHour": 2,
+      "viewsPerHour": 1,
       "views": 4,
-      "ageHours": 2.5
+      "ageHours": 4.5
     },
     {
       "title": "LIVE: UK’s defense minister Streeting speaks at investment summit",
@@ -1086,7 +1074,7 @@
       "videoId": "9fF3Dk_OMIQ",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 2
+      "ageHours": 4
     },
     {
       "title": "LIVE: View from the border as Estonia closes crossings with Russia",
@@ -1094,7 +1082,7 @@
       "videoId": "lx4UBLNNhtM",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 13.9
+      "ageHours": 15.9
     }
   ]
 }
