@@ -1,28 +1,32 @@
 {
   "videosPerChannel": [
     {
-      "channel": "Associated Press",
-      "count": 8
+      "channel": "PBS NewsHour",
+      "count": 7
     },
     {
       "channel": "MS NOW",
       "count": 10
     },
     {
-      "channel": "Reuters",
-      "count": 8
+      "channel": "Associated Press",
+      "count": 7
     },
     {
-      "channel": "The Daily Show",
-      "count": 7
+      "channel": "Reuters",
+      "count": 6
     },
     {
       "channel": "Louis Rossmann",
       "count": 19
     },
     {
-      "channel": "PBS NewsHour",
-      "count": 8
+      "channel": "Conan O'Brien",
+      "count": 12
+    },
+    {
+      "channel": "The Daily Show",
+      "count": 6
     },
     {
       "channel": "Post Disclosure World",
@@ -34,11 +38,7 @@
     },
     {
       "channel": "Real Stories",
-      "count": 48
-    },
-    {
-      "channel": "Conan O'Brien",
-      "count": 10
+      "count": 47
     },
     {
       "channel": "NOVA",
@@ -54,7 +54,7 @@
     },
     {
       "channel": "The Interview",
-      "count": 9
+      "count": 8
     },
     {
       "channel": "Area 52",
@@ -107,48 +107,52 @@
   ],
   "keywordFrequency": [
     {
-      "keyword": "Associated Press",
-      "count": 8
-    },
-    {
-      "keyword": "MS NOW",
-      "count": 10
-    },
-    {
-      "keyword": "Reuters, testimony",
-      "count": 1
-    },
-    {
-      "keyword": "Reuters",
+      "keyword": "PBS NewsHour",
       "count": 7
     },
     {
-      "keyword": "The Daily Show",
-      "count": 6
+      "keyword": "MS NOW",
+      "count": 9
     },
     {
-      "keyword": "Louis Rossmann, AI",
+      "keyword": "MS NOW, testimony",
       "count": 1
     },
     {
-      "keyword": "PBS NewsHour",
-      "count": 8
+      "keyword": "Associated Press",
+      "count": 7
     },
     {
-      "keyword": "UFO",
-      "count": 53
+      "keyword": "Reuters",
+      "count": 5
     },
     {
       "keyword": "Louis Rossmann",
       "count": 17
     },
     {
-      "keyword": "Real Stories",
-      "count": 46
+      "keyword": "Conan O'Brien",
+      "count": 12
     },
     {
-      "keyword": "Conan O'Brien",
-      "count": 10
+      "keyword": "The Daily Show",
+      "count": 5
+    },
+    {
+      "keyword": "Reuters, testimony",
+      "count": 1
+    },
+    {
+      "keyword": "Louis Rossmann, AI",
+      "count": 1
+    },
+    {
+      "keyword": "UFO",
+      "count": 53
+    },
+    {
+      "keyword": "Real Stories",
+      "count": 45
     },
     {
       "keyword": "NOVA",
@@ -176,7 +180,7 @@
     },
     {
       "keyword": "The Interview",
-      "count": 9
+      "count": 8
     },
     {
       "keyword": "UFO, USO",
@@ -286,11 +290,11 @@
   "dailySummary": [
     {
       "date": "2026-12-02",
-      "videos": 16
+      "videos": 29
     },
     {
       "date": "2026-12-01",
-      "videos": 32
+      "videos": 19
     },
     {
       "date": "2026-11-30",
@@ -314,7 +318,7 @@
     },
     {
       "date": "2026-11-25",
-      "videos": 7
+      "videos": 5
     },
     {
       "date": "2026-11-24",
@@ -346,7 +350,7 @@
     },
     {
       "date": "2026-11-17",
-      "videos": 7
+      "videos": 6
     },
     {
       "date": "2026-11-16",
@@ -526,7 +530,7 @@
     },
     {
       "date": "2026-10-03",
-      "videos": 3
+      "videos": 1
     },
     {
       "date": "2026-08-15",
@@ -535,52 +539,56 @@
   ],
   "topKeywordsWeek": [
     {
-      "keyword": "Associated Press",
-      "matches": 8
+      "keyword": "PBS NewsHour",
+      "matches": 7
     },
     {
       "keyword": "MS NOW",
+      "matches": 9
+    },
+    {
+      "keyword": "MS NOW, testimony",
+      "matches": 1
+    },
+    {
+      "keyword": "Associated Press",
+      "matches": 7
+    },
+    {
+      "keyword": "Reuters",
+      "matches": 5
+    },
+    {
+      "keyword": "Louis Rossmann",
       "matches": 10
+    },
+    {
+      "keyword": "Conan O'Brien",
+      "matches": 7
+    },
+    {
+      "keyword": "The Daily Show",
+      "matches": 5
     },
     {
       "keyword": "Reuters, testimony",
       "matches": 1
     },
     {
-      "keyword": "Reuters",
-      "matches": 7
-    },
-    {
-      "keyword": "The Daily Show",
-      "matches": 4
-    },
-    {
       "keyword": "Louis Rossmann, AI",
       "matches": 1
-    },
-    {
-      "keyword": "PBS NewsHour",
-      "matches": 8
     },
     {
       "keyword": "UFO",
       "matches": 6
     },
     {
-      "keyword": "Louis Rossmann",
-      "matches": 9
-    },
-    {
       "keyword": "Real Stories",
       "matches": 6
     },
     {
-      "keyword": "Conan O'Brien",
-      "matches": 5
-    },
-    {
       "keyword": "NOVA",
-      "matches": 5
+      "matches": 4
     },
     {
       "keyword": "The Daily Show, AI",
@@ -620,345 +628,361 @@
       "title": "Senate Dems Stick with Schumer, Knicks Blow Off Trump & Don Jr. Gets a Boo-Boo | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "UUDSGKEiwsA",
-      "viewsPerHour": 142727,
-      "views": 2040984,
-      "ageHours": 14.3
+      "viewsPerHour": 133736,
+      "views": 2181179,
+      "ageHours": 16.3
     },
     {
       "title": "Jensen Huang Returns to Nvidia & Jon Stewart Asks Why Our Future Rests on AI CEOs | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "tlDIuljqDvw",
-      "viewsPerHour": 127093,
-      "views": 4738901,
-      "ageHours": 37.3
+      "viewsPerHour": 123058,
+      "views": 4835739,
+      "ageHours": 39.3
+    },
+    {
+      "title": "Ko$ta Doing Business: A Very Merry Biz-Mas Cash-tacular! | The Daily Show",
+      "channel": "The Daily Show",
+      "videoId": "bPDAorhq9fY",
+      "viewsPerHour": 45158,
+      "views": 313429,
+      "ageHours": 6.9
     },
     {
       "title": "Ava DuVernay Explains the 14th Amendment’s Relevance Today | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "7Qvt1Rr-hlI",
-      "viewsPerHour": 15360,
-      "views": 564731,
-      "ageHours": 36.8
+      "viewsPerHour": 14823,
+      "views": 574778,
+      "ageHours": 38.8
     },
     {
       "title": "They X-Rayed the Mona Lisa. It Revealed a Secret | NOVA | PBS",
       "channel": "NOVA",
       "videoId": "k2gyxIXD1dI",
       "viewsPerHour": 13073,
-      "views": 340486,
-      "ageHours": 26
+      "views": 366764,
+      "ageHours": 28.1
+    },
+    {
+      "title": "LIVE: Sean Duffy testifies on the nationwide ground stop",
+      "channel": "Associated Press",
+      "videoId": "hvJLRiFMNmY",
+      "viewsPerHour": 7354,
+      "views": 15965,
+      "ageHours": 2.2
     },
     {
       "title": "Carrie Coon on Dancing to Freedom in “The Liberation” | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "KnbVfcAqM4I",
-      "viewsPerHour": 6212,
-      "views": 79541,
-      "ageHours": 12.8
+      "viewsPerHour": 6011,
+      "views": 89043,
+      "ageHours": 14.8
     },
     {
       "title": "Investigator For The DIA Reveals Secrets | The Secret of Skinwalker Ranch",
       "channel": "History",
       "videoId": "ltN5ka27ReQ",
-      "viewsPerHour": 4516,
-      "views": 100685,
-      "ageHours": 22.3
+      "viewsPerHour": 4388,
+      "views": 106664,
+      "ageHours": 24.3
     },
     {
       "title": "New UFO Report Drops MASSIVE BOMBSHELL",
       "channel": "Post Disclosure World",
       "videoId": "jMw7lVHwtIs",
-      "viewsPerHour": 3771,
-      "views": 66063,
-      "ageHours": 17.5
+      "viewsPerHour": 3591,
+      "views": 70142,
+      "ageHours": 19.5
     },
     {
       "title": "Rocket Experiment Takes a Bizarre Turn | The Secret of Skinwalker Ranch (S2, E9) | Full Episode",
       "channel": "History",
       "videoId": "lRvTrZH6434",
-      "viewsPerHour": 3723,
-      "views": 68142,
-      "ageHours": 18.3
+      "viewsPerHour": 3483,
+      "views": 70761,
+      "ageHours": 20.3
+    },
+    {
+      "title": "Gourley Invites Conan Over To Build Figurines | Conan O'Brien Needs A Friend",
+      "channel": "Conan O'Brien",
+      "videoId": "JSUAjQ3vxZw",
+      "viewsPerHour": 3480,
+      "views": 21944,
+      "ageHours": 6.3
     },
     {
       "title": "LIVE: House votes on second Epstein Files Transparency bill",
       "channel": "MS NOW",
       "videoId": "P6q7HQsWdF4",
-      "viewsPerHour": 2367,
+      "viewsPerHour": 2131,
       "views": 43068,
-      "ageHours": 18.2
+      "ageHours": 20.2
+    },
+    {
+      "title": "Chris Wallace: ‘Donald Trump is a LAME DUCK’",
+      "channel": "MS NOW",
+      "videoId": "CBSChi5Nwz4",
+      "viewsPerHour": 1302,
+      "views": 2442,
+      "ageHours": 1.9
     },
     {
       "title": "News Wrap: Powerful storm brings flash floods to Southern California",
       "channel": "PBS NewsHour",
       "videoId": "-o4HQK86XUE",
-      "viewsPerHour": 1298,
+      "viewsPerHour": 1157,
       "views": 21509,
-      "ageHours": 16.6
+      "ageHours": 18.6
+    },
+    {
+      "title": "WATCH LIVE: House meets for legislative business after Stop Insider Trading Act stalls",
+      "channel": "PBS NewsHour",
+      "videoId": "gxa9vXn_5nc",
+      "viewsPerHour": 911,
+      "views": 4226,
+      "ageHours": 4.6
     },
     {
       "title": "PBS News Hour live episode, Dec. 1, 2026",
       "channel": "PBS NewsHour",
       "videoId": "eOw4q2ztm9I",
-      "viewsPerHour": 997,
+      "viewsPerHour": 903,
       "views": 19327,
-      "ageHours": 19.4
-    },
-    {
-      "title": "ZAP Hosting moves lifetime servers to monthly subscription - that aint what \"LIFETIME\" means 🤦‍♂️",
-      "channel": "Louis Rossmann",
-      "videoId": "b_5pQHj2QxA",
-      "viewsPerHour": 966,
-      "views": 19611,
-      "ageHours": 20.3
+      "ageHours": 21.4
     },
     {
       "title": "ECU tuning of boat motors leads to DMCA lawsuit: Brunswick sues Elite Marine using S1201",
       "channel": "Louis Rossmann",
       "videoId": "mJbf159J2VE",
-      "viewsPerHour": 940,
+      "viewsPerHour": 900,
       "views": 42574,
-      "ageHours": 45.3
+      "ageHours": 47.3
+    },
+    {
+      "title": "‘Makes absolutely no sense to me’: Fmr. NTSB official reacts to Duffy’s explanation for ground stop",
+      "channel": "MS NOW",
+      "videoId": "CKEc4WAr7f8",
+      "viewsPerHour": 897,
+      "views": 1753,
+      "ageHours": 2
+    },
+    {
+      "title": "ZAP Hosting moves lifetime servers to monthly subscription - that aint what \"LIFETIME\" means 🤦‍♂️",
+      "channel": "Louis Rossmann",
+      "videoId": "b_5pQHj2QxA",
+      "viewsPerHour": 879,
+      "views": 19611,
+      "ageHours": 22.3
+    },
+    {
+      "title": "RMA friction is a scam: EKWB tells buyers to remount failed watercooler & stress CPU 🫪",
+      "channel": "Louis Rossmann",
+      "videoId": "3SAS3Q1QCSo",
+      "viewsPerHour": 783,
+      "views": 1785,
+      "ageHours": 2.3
+    },
+    {
+      "title": "WATCH LIVE: Senate meets to consider judicial nominees",
+      "channel": "PBS NewsHour",
+      "videoId": "gaeUUZ1tZx4",
+      "viewsPerHour": 699,
+      "views": 2895,
+      "ageHours": 4.1
+    },
+    {
+      "title": "Former Fox News Star: This is “TROUBLING” about Trump",
+      "channel": "MS NOW",
+      "videoId": "Ch7yclV4_yQ",
+      "viewsPerHour": 589,
+      "views": 1145,
+      "ageHours": 1.9
     },
     {
       "title": "‘We haven’t seen JUSTICE yet’: WATCH full floor debate on Epstein Files Transparency Act II",
       "channel": "MS NOW",
       "videoId": "E3LIK1RU6-s",
-      "viewsPerHour": 609,
+      "viewsPerHour": 526,
       "views": 7747,
-      "ageHours": 12.7
+      "ageHours": 14.7
     },
     {
       "title": "Inside Beirut's Port Blast: The Largest Non-nuclear Explosion in History As It Happened",
       "channel": "Real Stories",
       "videoId": "ESjZDqglfCw",
-      "viewsPerHour": 526,
-      "views": 12520,
-      "ageHours": 23.8
+      "viewsPerHour": 509,
+      "views": 13129,
+      "ageHours": 25.8
     },
     {
       "title": "Estonia puts up anti-tank barriers and barbed wire as it closes its border with Russia",
       "channel": "Associated Press",
       "videoId": "Xn3CLsCf1es",
-      "viewsPerHour": 520,
+      "viewsPerHour": 449,
       "views": 6653,
-      "ageHours": 12.8
+      "ageHours": 14.8
     },
     {
       "title": "Surfers ride the waves in flooded streets of San Diego after California storm",
       "channel": "Associated Press",
       "videoId": "9zUk5cJDNrY",
-      "viewsPerHour": 511,
+      "viewsPerHour": 444,
       "views": 6798,
-      "ageHours": 13.3
+      "ageHours": 15.3
     },
     {
       "title": "‘Corruption writ large’: Trump investors are paying the price as his ventures fail",
       "channel": "MS NOW",
       "videoId": "0QSGlrHbTVI",
-      "viewsPerHour": 494,
+      "viewsPerHour": 425,
       "views": 6070,
-      "ageHours": 12.3
+      "ageHours": 14.3
     },
     {
       "title": "Top AI CEO Makes an INSANE 2027 Prediction",
       "channel": "Post Disclosure World",
       "videoId": "Z_SK9pdYHS0",
-      "viewsPerHour": 429,
-      "views": 17432,
-      "ageHours": 40.6
+      "viewsPerHour": 421,
+      "views": 17936,
+      "ageHours": 42.6
     },
     {
-      "title": "Krishnamoorthi: GOP treatment of Huang reveals 'billionaire capture of government'",
-      "channel": "MS NOW",
-      "videoId": "bWS6wE4GPpo",
-      "viewsPerHour": 392,
-      "views": 2313,
-      "ageHours": 5.9
-    },
-    {
-      "title": "INSTANT FACT CHECK: Peter debunks Trump’s claims about DC crime and immigration",
-      "channel": "MS NOW",
-      "videoId": "5EHgRvBakOY",
-      "viewsPerHour": 379,
-      "views": 9166,
-      "ageHours": 24.2
+      "title": "Conan Gives Olivia Colman Permission To Swear On The Podcast | Conan O'Brien Needs A Friend",
+      "channel": "Conan O'Brien",
+      "videoId": "Hh2MWiA9ZF8",
+      "viewsPerHour": 355,
+      "views": 1174,
+      "ageHours": 3.3
     },
     {
       "title": "Conan Roasts Aaron Bleyaert For His \"Tasty Slime\" Obsession | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "5KJPOseccsg",
-      "viewsPerHour": 373,
+      "viewsPerHour": 348,
       "views": 10560,
-      "ageHours": 28.3
+      "ageHours": 30.3
+    },
+    {
+      "title": "Krishnamoorthi: GOP treatment of Huang reveals 'billionaire capture of government'",
+      "channel": "MS NOW",
+      "videoId": "bWS6wE4GPpo",
+      "viewsPerHour": 292,
+      "views": 2313,
+      "ageHours": 7.9
     },
     {
       "title": "Toxic Trump taint spoils Vance's 2028 outsider schtick",
       "channel": "MS NOW",
       "videoId": "vcIQYenBdiM",
-      "viewsPerHour": 335,
+      "viewsPerHour": 287,
       "views": 4043,
-      "ageHours": 12.1
+      "ageHours": 14.1
     },
     {
       "title": "Austin residents sign up by noon Wednesday to oppose LiveView's AI park cameras: item 24",
       "channel": "Louis Rossmann",
       "videoId": "0UfUljr_5Ok",
-      "viewsPerHour": 301,
+      "viewsPerHour": 262,
       "views": 4091,
-      "ageHours": 13.6
-    },
-    {
-      "title": "LIVE: Sen. Chuck Schumer speaks after Senate Dems elect him next majority leader",
-      "channel": "MS NOW",
-      "videoId": "oXAA3VL3YZs",
-      "viewsPerHour": 241,
-      "views": 5933,
-      "ageHours": 24.6
+      "ageHours": 15.6
     },
     {
       "title": "LIVE: Reuters NEXT New York",
       "channel": "Reuters",
       "videoId": "xE7aue8DRyY",
-      "viewsPerHour": 201,
+      "viewsPerHour": 181,
       "views": 3599,
-      "ageHours": 17.9
+      "ageHours": 19.9
     },
     {
-      "title": "Inside Taiji: Ren Yabuki Exposes Dolphin Hunts, Mercury Meat, and $80,000 Exports",
-      "channel": "Real Stories",
-      "videoId": "qt3zF5jeIaI",
-      "viewsPerHour": 172,
-      "views": 8115,
-      "ageHours": 47.3
-    },
-    {
-      "title": "WATCH LIVE: FAA administrator testifies on national ground stop, new air traffic control system",
-      "channel": "PBS NewsHour",
-      "videoId": "_HKbCOSXPhc",
-      "viewsPerHour": 160,
-      "views": 4329,
-      "ageHours": 27.1
-    },
-    {
-      "title": "\"It's not abstract\": How government corruption hurts the American consumer",
-      "channel": "MS NOW",
-      "videoId": "xPwLWdgz-DE",
-      "viewsPerHour": 119,
-      "views": 699,
-      "ageHours": 5.9
+      "title": "LIVE: Transportation Secretary Sean Duffy testifies before Senate committee",
+      "channel": "Reuters",
+      "videoId": "Cam9aF8rhBk",
+      "viewsPerHour": 133,
+      "views": 516,
+      "ageHours": 3.9
     },
     {
       "title": "BREAKING: Warren Buffett Dead at 96",
       "channel": "MS NOW",
       "videoId": "IlxUAJYHf5Q",
-      "viewsPerHour": 116,
+      "viewsPerHour": 104,
       "views": 2038,
-      "ageHours": 17.6
+      "ageHours": 19.6
+    },
+    {
+      "title": "\"It's not abstract\": How government corruption hurts the American consumer",
+      "channel": "MS NOW",
+      "videoId": "xPwLWdgz-DE",
+      "viewsPerHour": 89,
+      "views": 699,
+      "ageHours": 7.9
     },
     {
       "title": "Michael Caine remembered as 'a true legend' with 'incredible presence'",
       "channel": "Associated Press",
       "videoId": "ooelQCXPPP8",
-      "viewsPerHour": 82,
+      "viewsPerHour": 71,
       "views": 1126,
-      "ageHours": 13.8
+      "ageHours": 15.8
     },
     {
       "title": "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope",
       "channel": "Associated Press",
       "videoId": "TZlviUhdYms",
-      "viewsPerHour": 47,
+      "viewsPerHour": 35,
       "views": 275,
-      "ageHours": 5.8
-    },
-    {
-      "title": "LIVE: Nvidia stock price ahead of CEO Jensen Huang’s congressional hearings",
-      "channel": "Associated Press",
-      "videoId": "qhWGicTyiUg",
-      "viewsPerHour": 37,
-      "views": 1032,
-      "ageHours": 28
+      "ageHours": 7.8
     },
     {
       "title": "Palestinian Americans in West Bank describe violence and threats from Israeli settlers",
       "channel": "PBS NewsHour",
       "videoId": "efU14GNhqhQ",
-      "viewsPerHour": 36,
+      "viewsPerHour": 32,
       "views": 637,
-      "ageHours": 17.7
-    },
-    {
-      "title": "Estonia installs barbed wire and barriers as it closes its border with Russia",
-      "channel": "Associated Press",
-      "videoId": "l8Oo-9-I86M",
-      "viewsPerHour": 33,
-      "views": 786,
-      "ageHours": 24.2
+      "ageHours": 19.7
     },
     {
       "title": "Adam Driver On His Scrapped Kylo Ren Film | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "HbCDQETLZMo",
-      "viewsPerHour": 28,
+      "viewsPerHour": 26,
       "views": 720,
-      "ageHours": 25.3
-    },
-    {
-      "title": "WATCH LIVE: RFK Jr. and Dr. Oz talk address health care coverage affordability at federal summit",
-      "channel": "PBS NewsHour",
-      "videoId": "VzTilTz6Eb0",
-      "viewsPerHour": 27,
-      "views": 692,
-      "ageHours": 25.5
-    },
-    {
-      "title": "Warren Buffet dies aged 96 | Reuters World News",
-      "channel": "Reuters",
-      "videoId": "Pi2gfJbZVA8",
-      "viewsPerHour": 24,
-      "views": 144,
-      "ageHours": 5.9
+      "ageHours": 27.3
     },
     {
       "title": "John Thune says he wants to know if Jensen Huang violated any laws",
       "channel": "Associated Press",
       "videoId": "bC5y7b5IZag",
-      "viewsPerHour": 22,
+      "viewsPerHour": 20,
       "views": 409,
-      "ageHours": 18.5
+      "ageHours": 20.5
+    },
+    {
+      "title": "Warren Buffet dies aged 96 | Reuters World News",
+      "channel": "Reuters",
+      "videoId": "Pi2gfJbZVA8",
+      "viewsPerHour": 18,
+      "views": 144,
+      "ageHours": 7.9
+    },
+    {
+      "title": "We lost an American giant': Kraft Heinz CEO on Warren Buffett",
+      "channel": "Reuters",
+      "videoId": "oqEbfngMQrk",
+      "viewsPerHour": 14,
+      "views": 32,
+      "ageHours": 2.2
     },
     {
       "title": "LIVE: NATO foreign ministers meet in Brussels",
       "channel": "Reuters",
       "videoId": "xE8dYA3E7LA",
-      "viewsPerHour": 18,
+      "viewsPerHour": 14,
       "views": 111,
-      "ageHours": 6.1
-    },
-    {
-      "title": "The Rachel Maddow Show - Nov. 30 | Audio Only",
-      "channel": "MS NOW",
-      "videoId": "gBdXv-X-3_E",
-      "viewsPerHour": 14,
-      "views": 354,
-      "ageHours": 24.8
-    },
-    {
-      "title": "WATCH LIVE: House considers energy and permitting reform bill",
-      "channel": "PBS NewsHour",
-      "videoId": "Qjrq18FuNQQ",
-      "viewsPerHour": 14,
-      "views": 363,
-      "ageHours": 26
-    },
-    {
-      "title": "LIVE: Fires break out as Hezbollah supporters rally in Beirut",
-      "channel": "Reuters",
-      "videoId": "0ULWNjD93eU",
-      "viewsPerHour": 8,
-      "views": 183,
-      "ageHours": 23.9
+      "ageHours": 8.1
     },
     {
       "title": "Women celebrate with Modi after a bill passes to reserve more seats for women",
@@ -966,7 +990,7 @@
       "videoId": "pOBkeGH2Ve0",
       "viewsPerHour": 4,
       "views": 76,
-      "ageHours": 18.1
+      "ageHours": 20.1
     },
     {
       "title": "Oscar-winning actor Michael Caine dies at 93",
@@ -974,23 +998,7 @@
       "videoId": "TQcH7Lq4aM0",
       "viewsPerHour": 3,
       "views": 36,
-      "ageHours": 11.9
-    },
-    {
-      "title": "LIVE: RFK Jr., Dr. Oz lead healthcare summit",
-      "channel": "Reuters",
-      "videoId": "m7kN1rNrsgE",
-      "viewsPerHour": 2,
-      "views": 60,
-      "ageHours": 25
-    },
-    {
-      "title": "WATCH LIVE: Senate convenes after Schumer reelected as Democratic leader",
-      "channel": "PBS NewsHour",
-      "videoId": "g0V6pIRaWdk",
-      "viewsPerHour": 2,
-      "views": 48,
-      "ageHours": 24.8
+      "ageHours": 13.9
     },
     {
       "title": "What's in the bill aimed at overhauling U.S. energy development",
@@ -998,23 +1006,15 @@
       "videoId": "0Up6gYEWbs4",
       "viewsPerHour": 0,
       "views": 4,
-      "ageHours": 17.5
+      "ageHours": 19.5
     },
     {
-      "title": "LIVE: UK’s defense minister Streeting speaks at investment summit",
-      "channel": "Reuters",
-      "videoId": "1ve4GtdvKD0",
-      "viewsPerHour": 0,
-      "views": 4,
-      "ageHours": 24.5
-    },
-    {
-      "title": "LIVE: UK’s defense minister Streeting speaks at investment summit",
-      "channel": "Reuters",
-      "videoId": "9fF3Dk_OMIQ",
+      "title": "WATCH LIVE: U.S. Capitol lights up this year’s Christmas trree",
+      "channel": "PBS NewsHour",
+      "videoId": "5jPGoKqQ14o",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 24
+      "ageHours": 1.6
     }
   ]
 }
