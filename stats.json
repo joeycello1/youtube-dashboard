@@ -1,20 +1,28 @@
 {
   "videosPerChannel": [
     {
-      "channel": "PBS NewsHour",
-      "count": 6
-    },
-    {
       "channel": "MS NOW",
-      "count": 9
-    },
-    {
-      "channel": "Reuters",
-      "count": 7
+      "count": 10
     },
     {
       "channel": "Associated Press",
       "count": 9
+    },
+    {
+      "channel": "The Daily Show",
+      "count": 11
+    },
+    {
+      "channel": "PBS NewsHour",
+      "count": 7
+    },
+    {
+      "channel": "Post Disclosure World",
+      "count": 19
+    },
+    {
+      "channel": "Reuters",
+      "count": 5
     },
     {
       "channel": "History",
@@ -34,7 +42,7 @@
     },
     {
       "channel": "The Hill",
-      "count": 3
+      "count": 2
     },
     {
       "channel": "Theories of Everything",
@@ -45,20 +53,12 @@
       "count": 5
     },
     {
-      "channel": "The Daily Show",
-      "count": 9
-    },
-    {
       "channel": "The Rest Is Science",
-      "count": 5
+      "count": 4
     },
     {
       "channel": "Louis Rossmann",
       "count": 16
-    },
-    {
-      "channel": "Post Disclosure World",
-      "count": 18
     },
     {
       "channel": "The Interview",
@@ -111,28 +111,32 @@
   ],
   "keywordFrequency": [
     {
-      "keyword": "PBS NewsHour, AI",
-      "count": 1
-    },
-    {
-      "keyword": "PBS NewsHour",
-      "count": 4
-    },
-    {
       "keyword": "MS NOW",
-      "count": 9
-    },
-    {
-      "keyword": "Reuters",
-      "count": 4
+      "count": 10
     },
     {
       "keyword": "Associated Press",
       "count": 9
     },
     {
+      "keyword": "The Daily Show",
+      "count": 9
+    },
+    {
+      "keyword": "PBS NewsHour, AI",
+      "count": 2
+    },
+    {
       "keyword": "UFO",
-      "count": 53
+      "count": 54
+    },
+    {
+      "keyword": "PBS NewsHour",
+      "count": 5
+    },
+    {
+      "keyword": "Reuters",
+      "count": 2
     },
     {
       "keyword": "Real Stories",
@@ -156,7 +160,7 @@
     },
     {
       "keyword": "AI",
-      "count": 17
+      "count": 16
     },
     {
       "keyword": "Reuters, AI",
@@ -167,15 +171,7 @@
       "count": 2
     },
     {
-      "keyword": "The Daily Show",
-      "count": 7
-    },
-    {
       "keyword": "The Daily Show, testimony",
-      "count": 1
-    },
-    {
-      "keyword": "PBS NewsHour, testimony",
       "count": 1
     },
     {
@@ -196,7 +192,7 @@
     },
     {
       "keyword": "The Rest Is Science",
-      "count": 3
+      "count": 2
     },
     {
       "keyword": "UFO, AI",
@@ -309,8 +305,12 @@
   ],
   "dailySummary": [
     {
+      "date": "2026-12-04",
+      "videos": 11
+    },
+    {
       "date": "2026-12-03",
-      "videos": 45
+      "videos": 36
     },
     {
       "date": "2026-12-02",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-11-19",
-      "videos": 9
+      "videos": 8
     },
     {
       "date": "2026-11-18",
@@ -555,28 +555,32 @@
   ],
   "topKeywordsWeek": [
     {
-      "keyword": "PBS NewsHour, AI",
-      "matches": 1
-    },
-    {
-      "keyword": "PBS NewsHour",
-      "matches": 4
-    },
-    {
       "keyword": "MS NOW",
-      "matches": 9
-    },
-    {
-      "keyword": "Reuters",
-      "matches": 4
+      "matches": 10
     },
     {
       "keyword": "Associated Press",
       "matches": 9
     },
     {
+      "keyword": "The Daily Show",
+      "matches": 9
+    },
+    {
+      "keyword": "PBS NewsHour, AI",
+      "matches": 2
+    },
+    {
       "keyword": "UFO",
-      "matches": 7
+      "matches": 8
+    },
+    {
+      "keyword": "PBS NewsHour",
+      "matches": 5
+    },
+    {
+      "keyword": "Reuters",
+      "matches": 2
     },
     {
       "keyword": "Real Stories",
@@ -600,7 +604,7 @@
     },
     {
       "keyword": "AI",
-      "matches": 4
+      "matches": 3
     },
     {
       "keyword": "Reuters, AI",
@@ -611,15 +615,7 @@
       "matches": 2
     },
     {
-      "keyword": "The Daily Show",
-      "matches": 7
-    },
-    {
       "keyword": "The Daily Show, testimony",
-      "matches": 1
-    },
-    {
-      "keyword": "PBS NewsHour, testimony",
       "matches": 1
     },
     {
@@ -660,353 +656,377 @@
       "title": "Congress Grills Jensen Huang for 12 Hours & John Wayne’s Name Stripped from Airport | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "cHkVk4y0kR8",
-      "viewsPerHour": 113505,
-      "views": 2985683,
-      "ageHours": 26.3
+      "viewsPerHour": 110178,
+      "views": 3118661,
+      "ageHours": 28.3
     },
     {
       "title": "He Made 12 Predictions, Most Came True: Prepare For The Great AI Reckoning! | Michael Cembalest",
       "channel": "Diary of a CEO",
       "videoId": "H09zz0PMOIQ",
-      "viewsPerHour": 81028,
-      "views": 1725474,
-      "ageHours": 21.3
+      "viewsPerHour": 80024,
+      "views": 1864237,
+      "ageHours": 23.3
+    },
+    {
+      "title": "Jensen Huang Gets Roasted on Capitol Hill & Nvidia Needs an HR Department | The Daily Show",
+      "channel": "The Daily Show",
+      "videoId": "0hPeVoH_GKU",
+      "viewsPerHour": 48419,
+      "views": 208043,
+      "ageHours": 4.3
     },
     {
       "title": "Riemann Is Proven. What Does That Mean For The Rest Of Us?",
       "channel": "The Rest Is Science",
       "videoId": "kXMGtFHSnDQ",
-      "viewsPerHour": 22192,
-      "views": 648111,
-      "ageHours": 29.2
+      "viewsPerHour": 21782,
+      "views": 679711,
+      "ageHours": 31.2
     },
     {
       "title": "Ko$ta Doing Business: A Very Merry Biz-Mas Cash-tacular! | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "bPDAorhq9fY",
-      "viewsPerHour": 18509,
-      "views": 757460,
-      "ageHours": 40.9
+      "viewsPerHour": 17901,
+      "views": 768388,
+      "ageHours": 42.9
     },
     {
       "title": "PANIC: Trump throws TANTRUM as GOP and Dems unite against him in surprise move",
       "channel": "MS NOW",
       "videoId": "4ZDAFJsLGzc",
-      "viewsPerHour": 11076,
+      "viewsPerHour": 8374,
       "views": 68694,
-      "ageHours": 6.2
+      "ageHours": 8.2
     },
     {
       "title": "The STRANGEST Anomalies of 2026 | The Secret of Skinwalker Ranch",
       "channel": "History",
       "videoId": "FAW-Dn1giMM",
-      "viewsPerHour": 7677,
-      "views": 71298,
-      "ageHours": 9.3
+      "viewsPerHour": 7610,
+      "views": 85904,
+      "ageHours": 11.3
+    },
+    {
+      "title": "PBS News Hour full episode, Dec. 3, 2026",
+      "channel": "PBS NewsHour",
+      "videoId": "eMrvezMOoX4",
+      "viewsPerHour": 6209,
+      "views": 42867,
+      "ageHours": 6.9
     },
     {
       "title": "Syd Performs \"Callin'\" | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "RTmRWa4ykCY",
-      "viewsPerHour": 3275,
-      "views": 79583,
-      "ageHours": 24.3
+      "viewsPerHour": 3193,
+      "views": 83981,
+      "ageHours": 26.3
     },
     {
-      "title": "Prove the Riemann Hypothesis. Make No Mistakes.",
-      "channel": "Theories of Everything",
-      "videoId": "Vf5GOfMepkc",
-      "viewsPerHour": 3145,
-      "views": 53680,
-      "ageHours": 17.1
+      "title": "Lawrence: There was not one word in defense of Donald Trump by Republicans in Jensen Huang's hearing",
+      "channel": "MS NOW",
+      "videoId": "Dh2J8Vq87rc",
+      "viewsPerHour": 3149,
+      "views": 5578,
+      "ageHours": 1.8
     },
     {
       "title": "Syd on Producing Her Latest Solo Album “Beard” | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "dshvOSFsGWg",
-      "viewsPerHour": 3028,
-      "views": 75091,
-      "ageHours": 24.8
+      "viewsPerHour": 3046,
+      "views": 81633,
+      "ageHours": 26.8
     },
     {
-      "title": "PBS News Hour full episode, Dec. 2, 2026",
-      "channel": "PBS NewsHour",
-      "videoId": "fuU6e8jWpzQ",
-      "viewsPerHour": 2913,
-      "views": 84584,
-      "ageHours": 29
+      "title": "Prove the Riemann Hypothesis. Make No Mistakes.",
+      "channel": "Theories of Everything",
+      "videoId": "Vf5GOfMepkc",
+      "viewsPerHour": 2989,
+      "views": 56997,
+      "ageHours": 19.1
+    },
+    {
+      "title": "Could Trump get his OWN White House just around the corner?",
+      "channel": "MS NOW",
+      "videoId": "EtOZjmTEiKE",
+      "viewsPerHour": 2953,
+      "views": 6179,
+      "ageHours": 2.1
+    },
+    {
+      "title": "No one spared from scrutiny or SUBPOENAS as Nvidia scandal spreads",
+      "channel": "MS NOW",
+      "videoId": "Ca-Q0h6ZooA",
+      "viewsPerHour": 2768,
+      "views": 6121,
+      "ageHours": 2.2
+    },
+    {
+      "title": "Robert Greene Taught Us Power, Seduction, & War. Now He’s Onto the Sublime | The Daily Show",
+      "channel": "The Daily Show",
+      "videoId": "OphVPcseXh8",
+      "viewsPerHour": 2518,
+      "views": 7076,
+      "ageHours": 2.8
     },
     {
       "title": "PBS News Hour live episode, Dec. 3, 2026",
       "channel": "PBS NewsHour",
       "videoId": "-R0PDpndH-4",
-      "viewsPerHour": 2437,
+      "viewsPerHour": 1896,
       "views": 17095,
-      "ageHours": 7
+      "ageHours": 9
     },
     {
       "title": "How Birds Survived the Asteroid Apocalypse | Particles of Thought | Steve Brusatte",
       "channel": "NOVA",
       "videoId": "Y95r-plAsVQ",
-      "viewsPerHour": 1687,
-      "views": 18220,
-      "ageHours": 10.8
+      "viewsPerHour": 1819,
+      "views": 23285,
+      "ageHours": 12.8
+    },
+    {
+      "title": "Jake Barber Makes an INSANE UFO Claim",
+      "channel": "Post Disclosure World",
+      "videoId": "5mqE7UOgofo",
+      "viewsPerHour": 1531,
+      "views": 10783,
+      "ageHours": 7
+    },
+    {
+      "title": "How bringing back sea stars could help restore the Pacific's kelp forests",
+      "channel": "PBS NewsHour",
+      "videoId": "wjbUiLGJcWc",
+      "viewsPerHour": 1246,
+      "views": 9028,
+      "ageHours": 7.2
     },
     {
       "title": "Hunter Biden goes SCORCHED EARTH on Trump and GOP hypocrisy: 'The entire White House is for SALE'",
       "channel": "MS NOW",
       "videoId": "HWvJUM9dNpg",
-      "viewsPerHour": 1221,
+      "viewsPerHour": 907,
       "views": 7073,
-      "ageHours": 5.8
+      "ageHours": 7.8
     },
     {
       "title": "Breaking Down The James Bond News With Conan & The Chill Chums | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "pZBaYvrS6cE",
-      "viewsPerHour": 823,
+      "viewsPerHour": 733,
       "views": 13404,
-      "ageHours": 16.3
+      "ageHours": 18.3
     },
     {
       "title": "The My Lai Massacre - Vietnam War’s Darkest Day Exposed",
       "channel": "Real Stories",
       "videoId": "C2Pt4njGr7s",
-      "viewsPerHour": 628,
-      "views": 6456,
-      "ageHours": 10.3
-    },
-    {
-      "title": "A Brief But Spectacular take on finding resilience in service",
-      "channel": "PBS NewsHour",
-      "videoId": "TH1Um9Uh9Cg",
-      "viewsPerHour": 600,
-      "views": 17513,
-      "ageHours": 29.2
+      "viewsPerHour": 606,
+      "views": 7441,
+      "ageHours": 12.3
     },
     {
       "title": "Gourley Invites Conan Over To Build Figurines | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "JSUAjQ3vxZw",
-      "viewsPerHour": 545,
+      "viewsPerHour": 519,
       "views": 21944,
-      "ageHours": 40.3
+      "ageHours": 42.3
     },
     {
-      "title": "Nvidia scandal gets closer to Trump amid scramble to avoid blame",
-      "channel": "MS NOW",
-      "videoId": "Eg5FzrutnMc",
-      "viewsPerHour": 430,
-      "views": 10495,
-      "ageHours": 24.4
+      "title": "Texas company melds art and medicine to create custom implants for reconstructive surgery",
+      "channel": "PBS NewsHour",
+      "videoId": "eGS5AbTXwLE",
+      "viewsPerHour": 349,
+      "views": 2584,
+      "ageHours": 7.4
     },
     {
       "title": "Warnock: You're a TERRIBLE manager",
       "channel": "MS NOW",
       "videoId": "LTeesllNnjg",
-      "viewsPerHour": 390,
+      "viewsPerHour": 334,
       "views": 4702,
-      "ageHours": 12.1
+      "ageHours": 14.1
     },
     {
       "title": "GOP Sen. Britt GRILLS Huang on whether he believes he can sell chips to China: 'YES or NO?'",
       "channel": "MS NOW",
       "videoId": "MycO3nSuK3s",
-      "viewsPerHour": 314,
+      "viewsPerHour": 268,
       "views": 3704,
-      "ageHours": 11.8
+      "ageHours": 13.8
     },
     {
-      "title": "LIVE: Nvidia general counsel appears before US congress",
-      "channel": "Reuters",
-      "videoId": "lyEg4zgcCv4",
-      "viewsPerHour": 211,
-      "views": 6022,
-      "ageHours": 28.5
+      "title": "Recount begins in Ohio county where results from over 2,500 ballots went uncounted",
+      "channel": "Associated Press",
+      "videoId": "WbS_TxBq9Fc",
+      "viewsPerHour": 185,
+      "views": 611,
+      "ageHours": 3.3
+    },
+    {
+      "title": "Trump lights National Christmas Tree, celebrating a Washington holiday tradition",
+      "channel": "Associated Press",
+      "videoId": "VjM6L7RKj9g",
+      "viewsPerHour": 98,
+      "views": 272,
+      "ageHours": 2.8
     },
     {
       "title": "WATCH LIVE: Senate convenes as Jensen Huang testifies in committee",
       "channel": "PBS NewsHour",
       "videoId": "QZFDZ1fJeU8",
-      "viewsPerHour": 73,
+      "viewsPerHour": 65,
       "views": 1166,
-      "ageHours": 16
+      "ageHours": 18
     },
     {
       "title": "Rubio warns war In Ukraine could soon spread",
       "channel": "MS NOW",
       "videoId": "ie4VZLI3IzM",
-      "viewsPerHour": 62,
+      "viewsPerHour": 55,
       "views": 1106,
-      "ageHours": 17.9
+      "ageHours": 19.9
     },
     {
       "title": "Cobie Smulders Loves A Good Scottish Accent | CONAN on TBS",
       "channel": "Conan O'Brien",
       "videoId": "B8OZM9JmyUg",
-      "viewsPerHour": 60,
+      "viewsPerHour": 52,
       "views": 794,
-      "ageHours": 13.3
+      "ageHours": 15.3
     },
     {
       "title": "RMA friction is a scam: EKWB tells buyers to remount failed watercooler & stress CPU 🫪",
       "channel": "Louis Rossmann",
       "videoId": "3SAS3Q1QCSo",
-      "viewsPerHour": 49,
+      "viewsPerHour": 47,
       "views": 1785,
-      "ageHours": 36.3
+      "ageHours": 38.3
     },
     {
-      "title": "Trump administration proposes new rules for school meals",
+      "title": "Fireman bodycam shows devastation in Kyiv shopping mall hit by fatal Russian attack",
       "channel": "Associated Press",
-      "videoId": "TBY3iTbhbIw",
+      "videoId": "MYgOJdW2t0c",
       "viewsPerHour": 46,
-      "views": 1128,
-      "ageHours": 24.5
+      "views": 83,
+      "ageHours": 1.8
     },
     {
       "title": "I was unfaithful to my wife,' Jensen Huang says in his opening statement",
       "channel": "Associated Press",
       "videoId": "NaBgDORJ7wI",
-      "viewsPerHour": 43,
+      "viewsPerHour": 37,
       "views": 538,
-      "ageHours": 12.5
+      "ageHours": 14.5
     },
     {
       "title": "LIVE: Nvidia CEO Jensen Huang testifies before Senate committee",
       "channel": "The Hill",
       "videoId": "CgU_-7XRKxw",
-      "viewsPerHour": 39,
+      "viewsPerHour": 34,
       "views": 571,
-      "ageHours": 14.7
-    },
-    {
-      "title": "Colorado's Manny Rutinel plans to fight corruption and boost affordability: These are his priorities",
-      "channel": "The Hill",
-      "videoId": "6FqbunN-PB4",
-      "viewsPerHour": 33,
-      "views": 959,
-      "ageHours": 28.8
-    },
-    {
-      "title": "Security cam captures a Russian strike on a mall in Ukraine",
-      "channel": "Associated Press",
-      "videoId": "8cfqdXjqUbM",
-      "viewsPerHour": 33,
-      "views": 208,
-      "ageHours": 6.4
+      "ageHours": 16.7
     },
     {
       "title": "Conan Gives Olivia Colman Permission To Swear On The Podcast | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "Hh2MWiA9ZF8",
-      "viewsPerHour": 31,
+      "viewsPerHour": 30,
       "views": 1174,
-      "ageHours": 37.3
+      "ageHours": 39.3
+    },
+    {
+      "title": "Security cam captures a Russian strike on a mall in Ukraine",
+      "channel": "Associated Press",
+      "videoId": "8cfqdXjqUbM",
+      "viewsPerHour": 25,
+      "views": 208,
+      "ageHours": 8.4
     },
     {
       "title": "LIVE: Nvidia shares fluctuate as CEO Huang testifies before Senate",
       "channel": "Reuters",
       "videoId": "1_Wgo9Ghdqg",
-      "viewsPerHour": 27,
+      "viewsPerHour": 23,
       "views": 342,
-      "ageHours": 12.8
+      "ageHours": 14.8
     },
     {
       "title": "News Wrap: Execution of Fort Hood shooter rescheduled to Saturday",
       "channel": "PBS NewsHour",
       "videoId": "g2F7nSnuw6E",
-      "viewsPerHour": 26,
+      "viewsPerHour": 19,
       "views": 150,
-      "ageHours": 5.8
-    },
-    {
-      "title": "Supreme Court seems split on whether assault weapons bans violate the Second Amendment",
-      "channel": "Associated Press",
-      "videoId": "zV3ZdtKPZCc",
-      "viewsPerHour": 25,
-      "views": 649,
-      "ageHours": 25.8
-    },
-    {
-      "title": "What is ultra-processed food? Washington has a definition",
-      "channel": "Reuters",
-      "videoId": "DYNHhcfAyNY",
-      "viewsPerHour": 24,
-      "views": 592,
-      "ageHours": 24.2
-    },
-    {
-      "title": "LIVE: President Trump, first lady Melania attend National Christmas Tree Lighting ceremony",
-      "channel": "Reuters",
-      "videoId": "Z7DaXULO72E",
-      "viewsPerHour": 23,
-      "views": 132,
-      "ageHours": 5.8
+      "ageHours": 7.8
     },
     {
       "title": "The Last Word with Lawrence O'Donnell - Dec. 2 | Audio Only",
       "channel": "MS NOW",
       "videoId": "XOa9Ix4f-0I",
-      "viewsPerHour": 21,
+      "viewsPerHour": 19,
       "views": 381,
-      "ageHours": 17.9
+      "ageHours": 19.9
+    },
+    {
+      "title": "LIVE: President Trump, first lady Melania attend National Christmas Tree Lighting ceremony",
+      "channel": "Reuters",
+      "videoId": "Z7DaXULO72E",
+      "viewsPerHour": 17,
+      "views": 132,
+      "ageHours": 7.8
     },
     {
       "title": "Tech companies issue warning on AI threats to encryption and cybersecurity",
       "channel": "PBS NewsHour",
       "videoId": "vD2Tn3EYq8Y",
-      "viewsPerHour": 18,
+      "viewsPerHour": 13,
       "views": 103,
-      "ageHours": 5.7
+      "ageHours": 7.7
     },
     {
       "title": "Two years after Assad's fall, crisis-hit Syria still faces economic woes and major challenges",
       "channel": "Associated Press",
       "videoId": "lvMEqQzNpfE",
-      "viewsPerHour": 14,
+      "viewsPerHour": 12,
       "views": 266,
-      "ageHours": 19.3
-    },
-    {
-      "title": "The Girl Who Dared to Dream': K.I.N.D. Fund scholar Joyce Chisale delivers powerful poem",
-      "channel": "MS NOW",
-      "videoId": "bdC10sofp60",
-      "viewsPerHour": 13,
-      "views": 323,
-      "ageHours": 24.3
+      "ageHours": 21.3
     },
     {
       "title": "Warren Buffett remembered for generosity in his hometown of Omaha",
       "channel": "Associated Press",
       "videoId": "cMj3913TD_4",
-      "viewsPerHour": 13,
+      "viewsPerHour": 12,
       "views": 269,
-      "ageHours": 20.3
+      "ageHours": 22.3
     },
     {
       "title": " Fed Judge temporarily halts opening of new ICE detention facility",
       "channel": "MS NOW",
       "videoId": "dngwbZdnWHk",
-      "viewsPerHour": 13,
+      "viewsPerHour": 12,
       "views": 235,
-      "ageHours": 17.9
+      "ageHours": 19.9
     },
     {
       "title": "Many nuns and friars have suffered sexual and spiritual abuse by their superiors, Vatican finds",
       "channel": "Associated Press",
       "videoId": "Z-Np1S1cjds",
-      "viewsPerHour": 12,
+      "viewsPerHour": 10,
       "views": 145,
-      "ageHours": 11.9
+      "ageHours": 13.9
     },
     {
       "title": "Hezbollah protests erupt in Lebanon as explosives case heads to court | Reuters World News",
       "channel": "Reuters",
       "videoId": "VYFr9sb0l88",
-      "viewsPerHour": 8,
+      "viewsPerHour": 7,
       "views": 136,
-      "ageHours": 17.9
+      "ageHours": 19.9
     },
     {
       "title": "Big Tech warns world to adopt advanced encryption as AI advances",
@@ -1014,15 +1034,15 @@
       "videoId": "AwhAr8-SSi0",
       "viewsPerHour": 3,
       "views": 55,
-      "ageHours": 18.1
+      "ageHours": 20.1
     },
     {
       "title": "Senator says Huang has opportunity to be 'hero' or 'villain'",
       "channel": "Reuters",
       "videoId": "9CnOGCkzsJ4",
-      "viewsPerHour": 3,
+      "viewsPerHour": 2,
       "views": 32,
-      "ageHours": 11.7
+      "ageHours": 13.7
     },
     {
       "title": "Sean Duffy doubles down on $50 billion ask, Trump advocates for Jensen Huang - The Hill | NEWSNATION",
@@ -1030,15 +1050,7 @@
       "videoId": "QY8x_meb3yE",
       "viewsPerHour": 2,
       "views": 36,
-      "ageHours": 19.3
-    },
-    {
-      "title": "Heavy rains threaten to worsen Gaza's winter crisis for displaced Palestinians",
-      "channel": "Associated Press",
-      "videoId": "Raw-82seE00",
-      "viewsPerHour": 1,
-      "views": 33,
-      "ageHours": 23.8
+      "ageHours": 21.3
     },
     {
       "title": "Jensen Huang hearing LIVE: Nvidia CEO testifies before the Senate",
@@ -1046,7 +1058,7 @@
       "videoId": "d-jQsrSTNhY",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 20.2
+      "ageHours": 22.2
     }
   ]
 }
