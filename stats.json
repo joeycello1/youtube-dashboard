@@ -5,24 +5,36 @@
       "count": 11
     },
     {
+      "channel": "Reuters",
+      "count": 8
+    },
+    {
+      "channel": "The Daily Show",
+      "count": 12
+    },
+    {
+      "channel": "Nat Geo",
+      "count": 2
+    },
+    {
+      "channel": "The Interview",
+      "count": 9
+    },
+    {
       "channel": "Jeremy Corbell",
       "count": 8
     },
     {
-      "channel": "Reuters",
-      "count": 7
-    },
-    {
       "channel": "MS NOW",
-      "count": 7
+      "count": 5
     },
     {
       "channel": "PBS NewsHour",
-      "count": 7
+      "count": 5
     },
     {
       "channel": "Conan O'Brien",
-      "count": 12
+      "count": 10
     },
     {
       "channel": "History",
@@ -45,10 +57,6 @@
       "count": 6
     },
     {
-      "channel": "The Daily Show",
-      "count": 11
-    },
-    {
       "channel": "Louis Rossmann",
       "count": 15
     },
@@ -58,7 +66,7 @@
     },
     {
       "channel": "Real Stories",
-      "count": 46
+      "count": 45
     },
     {
       "channel": "NOVA",
@@ -77,10 +85,6 @@
       "count": 4
     },
     {
-      "channel": "The Interview",
-      "count": 8
-    },
-    {
       "channel": "Area 52",
       "count": 7
     },
@@ -97,30 +101,42 @@
       "count": 2
     },
     {
-      "channel": "Nat Geo",
-      "count": 1
-    },
-    {
       "channel": "Jonathan Pie",
       "count": 1
     }
   ],
   "keywordFrequency": [
     {
+      "keyword": "Associated Press, AI, artificial intelligence",
+      "count": 1
+    },
+    {
       "keyword": "Associated Press",
-      "count": 11
+      "count": 10
+    },
+    {
+      "keyword": "Reuters",
+      "count": 8
+    },
+    {
+      "keyword": "The Daily Show",
+      "count": 9
+    },
+    {
+      "keyword": "whistleblower",
+      "count": 1
+    },
+    {
+      "keyword": "The Interview",
+      "count": 9
     },
     {
       "keyword": "Corbell, anomalous, George Knapp, UAP, whistleblower",
       "count": 3
     },
     {
-      "keyword": "Reuters",
-      "count": 6
-    },
-    {
       "keyword": "MS NOW",
-      "count": 7
+      "count": 5
     },
     {
       "keyword": "Corbell, testimony, George Knapp, UAP, UFO",
@@ -132,7 +148,7 @@
     },
     {
       "keyword": "PBS NewsHour",
-      "count": 5
+      "count": 3
     },
     {
       "keyword": "PBS NewsHour, AI",
@@ -140,7 +156,7 @@
     },
     {
       "keyword": "Conan O'Brien",
-      "count": 12
+      "count": 10
     },
     {
       "keyword": "NOVA",
@@ -159,10 +175,6 @@
       "count": 55
     },
     {
-      "keyword": "Reuters, AI",
-      "count": 1
-    },
-    {
       "keyword": "UAP",
       "count": 4
     },
@@ -173,10 +185,6 @@
     {
       "keyword": "Louis Rossmann, AI",
       "count": 2
-    },
-    {
-      "keyword": "The Daily Show",
-      "count": 8
     },
     {
       "keyword": "Real Stories",
@@ -205,10 +213,6 @@
     {
       "keyword": "UFO, AI",
       "count": 1
-    },
-    {
-      "keyword": "The Interview",
-      "count": 8
     },
     {
       "keyword": "UFO, USO",
@@ -289,20 +293,16 @@
     {
       "keyword": "Jonathan Pie",
       "count": 1
-    },
-    {
-      "keyword": "Real Stories, testimony",
-      "count": 1
     }
   ],
   "dailySummary": [
     {
       "date": "2026-12-05",
-      "videos": 15
+      "videos": 24
     },
     {
       "date": "2026-12-04",
-      "videos": 30
+      "videos": 21
     },
     {
       "date": "2026-12-03",
@@ -338,7 +338,7 @@
     },
     {
       "date": "2026-11-25",
-      "videos": 5
+      "videos": 3
     },
     {
       "date": "2026-11-24",
@@ -537,30 +537,42 @@
       "videos": 4
     },
     {
-      "date": "2026-10-06",
-      "videos": 1
-    },
-    {
       "date": "2026-08-15",
       "videos": 1
     }
   ],
   "topKeywordsWeek": [
     {
+      "keyword": "Associated Press, AI, artificial intelligence",
+      "matches": 1
+    },
+    {
       "keyword": "Associated Press",
-      "matches": 11
+      "matches": 10
+    },
+    {
+      "keyword": "Reuters",
+      "matches": 8
+    },
+    {
+      "keyword": "The Daily Show",
+      "matches": 9
+    },
+    {
+      "keyword": "whistleblower",
+      "matches": 1
+    },
+    {
+      "keyword": "The Interview",
+      "matches": 1
     },
     {
       "keyword": "Corbell, anomalous, George Knapp, UAP, whistleblower",
       "matches": 1
     },
     {
-      "keyword": "Reuters",
-      "matches": 6
-    },
-    {
       "keyword": "MS NOW",
-      "matches": 7
+      "matches": 5
     },
     {
       "keyword": "Corbell, testimony, George Knapp, UAP, UFO",
@@ -572,7 +584,7 @@
     },
     {
       "keyword": "PBS NewsHour",
-      "matches": 5
+      "matches": 3
     },
     {
       "keyword": "PBS NewsHour, AI",
@@ -596,11 +608,7 @@
     },
     {
       "keyword": "UFO",
-      "matches": 9
-    },
-    {
-      "keyword": "Reuters, AI",
-      "matches": 1
+      "matches": 8
     },
     {
       "keyword": "UAP",
@@ -615,12 +623,8 @@
       "matches": 2
     },
     {
-      "keyword": "The Daily Show",
-      "matches": 8
-    },
-    {
       "keyword": "Real Stories",
-      "matches": 5
+      "matches": 4
     },
     {
       "keyword": "The Daily Show, testimony",
@@ -632,7 +636,7 @@
     },
     {
       "keyword": "Louis Rossmann",
-      "matches": 7
+      "matches": 5
     },
     {
       "keyword": "AI, UFO",
@@ -652,337 +656,313 @@
       "title": "Jensen Huang Gets Roasted on Capitol Hill & Nvidia Needs an HR Department | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "0hPeVoH_GKU",
-      "viewsPerHour": 70015,
-      "views": 2684145,
-      "ageHours": 38.3
+      "viewsPerHour": 69077,
+      "views": 2784886,
+      "ageHours": 40.3
     },
     {
       "title": "New MAGA Rep. Anthony Constantino Is on a Mission to Turn Gays Into Republicans | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "nZN5rNs_W74",
-      "viewsPerHour": 36887,
-      "views": 1068638,
-      "ageHours": 29
+      "viewsPerHour": 36402,
+      "views": 1126608,
+      "ageHours": 30.9
     },
     {
-      "title": "PBS News Hour full episode, Dec. 4, 2026",
-      "channel": "PBS NewsHour",
-      "videoId": "JLH7FSxCaGI",
-      "viewsPerHour": 4639,
-      "views": 78743,
-      "ageHours": 17
+      "title": "Jon Stewart and The News Team on Schumer's Re-Election & Huang's Senate Grilling | The Daily Show",
+      "channel": "The Daily Show",
+      "videoId": "SZBXuCEclp0",
+      "viewsPerHour": 25593,
+      "views": 135828,
+      "ageHours": 5.3
+    },
+    {
+      "title": "Scam City (Full Episode) | Trafficked with Mariana van Zeller | National Geographic",
+      "channel": "Nat Geo",
+      "videoId": "67_w_W125dk",
+      "viewsPerHour": 7040,
+      "views": 37420,
+      "ageHours": 5.3
     },
     {
       "title": "Scans Reveal The Presence of Gold? | The Curse of Oak Island",
       "channel": "History",
       "videoId": "U_wAOpg3AhE",
-      "viewsPerHour": 4635,
-      "views": 103534,
-      "ageHours": 22.3
+      "viewsPerHour": 4522,
+      "views": 109953,
+      "ageHours": 24.3
+    },
+    {
+      "title": "PBS News Hour full episode, Dec. 4, 2026",
+      "channel": "PBS NewsHour",
+      "videoId": "JLH7FSxCaGI",
+      "viewsPerHour": 4155,
+      "views": 78743,
+      "ageHours": 19
     },
     {
       "title": "Robert Greene Taught Us Power, Seduction, & War. Now He’s Onto the Sublime | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "OphVPcseXh8",
-      "viewsPerHour": 4032,
-      "views": 148572,
-      "ageHours": 36.8
+      "viewsPerHour": 3908,
+      "views": 151744,
+      "ageHours": 38.8
     },
     {
       "title": "The STRANGEST Anomalies of 2026 | The Secret of Skinwalker Ranch",
       "channel": "History",
       "videoId": "FAW-Dn1giMM",
-      "viewsPerHour": 3459,
-      "views": 156781,
-      "ageHours": 45.3
+      "viewsPerHour": 3368,
+      "views": 159339,
+      "ageHours": 47.3
+    },
+    {
+      "title": "Cubans react after plane dropped pamphlets over Havana",
+      "channel": "Reuters",
+      "videoId": "kvAJxuqGPIw",
+      "viewsPerHour": 1788,
+      "views": 3534,
+      "ageHours": 2
+    },
+    {
+      "title": "Jesse Eisenberg Wants to Be Good, but Fame Gets in the Way | The Interview",
+      "channel": "The Interview",
+      "videoId": "j1zLYJqFChE",
+      "viewsPerHour": 1747,
+      "views": 9708,
+      "ageHours": 5.6
     },
     {
       "title": "ICE officer shoots a man near a San Antonio strip mall",
       "channel": "Associated Press",
       "videoId": "7bB61vR8Z6g",
-      "viewsPerHour": 1968,
+      "viewsPerHour": 1665,
       "views": 21407,
-      "ageHours": 10.9
-    },
-    {
-      "title": "How Birds Survived the Asteroid Apocalypse | Particles of Thought | Steve Brusatte",
-      "channel": "NOVA",
-      "videoId": "Y95r-plAsVQ",
-      "viewsPerHour": 1075,
-      "views": 50354,
-      "ageHours": 46.8
-    },
-    {
-      "title": "PBS News Hour live episode, Dec. 4, 2026",
-      "channel": "PBS NewsHour",
-      "videoId": "_9_RcyOecXY",
-      "viewsPerHour": 1013,
-      "views": 19184,
-      "ageHours": 18.9
-    },
-    {
-      "title": "Jake Barber Makes an INSANE UFO Claim",
-      "channel": "Post Disclosure World",
-      "videoId": "5mqE7UOgofo",
-      "viewsPerHour": 930,
-      "views": 38216,
-      "ageHours": 41.1
-    },
-    {
-      "title": "Pilot rescued after American F-16 goes down over Strait of Hormuz",
-      "channel": "PBS NewsHour",
-      "videoId": "QaeNed_f3R8",
-      "viewsPerHour": 883,
-      "views": 15116,
-      "ageHours": 17.1
+      "ageHours": 12.9
     },
     {
       "title": "\"The Unreleased Betty Hill Interview\"",
       "channel": "Jeremy Corbell",
       "videoId": "5OhxIiya8Is",
-      "viewsPerHour": 803,
-      "views": 8034,
-      "ageHours": 10
+      "viewsPerHour": 922,
+      "views": 11051,
+      "ageHours": 12
+    },
+    {
+      "title": "PBS News Hour live episode, Dec. 4, 2026",
+      "channel": "PBS NewsHour",
+      "videoId": "_9_RcyOecXY",
+      "viewsPerHour": 917,
+      "views": 19184,
+      "ageHours": 20.9
+    },
+    {
+      "title": "Jake Barber Makes an INSANE UFO Claim",
+      "channel": "Post Disclosure World",
+      "videoId": "5mqE7UOgofo",
+      "viewsPerHour": 915,
+      "views": 39399,
+      "ageHours": 43.1
+    },
+    {
+      "title": "Pilot rescued after American F-16 goes down over Strait of Hormuz",
+      "channel": "PBS NewsHour",
+      "videoId": "QaeNed_f3R8",
+      "viewsPerHour": 792,
+      "views": 15116,
+      "ageHours": 19.1
     },
     {
       "title": "Trump family corruption gets new scrutiny after American voters send midterm message",
       "channel": "MS NOW",
       "videoId": "uRxV5Z5pTOk",
-      "viewsPerHour": 746,
+      "viewsPerHour": 641,
       "views": 9054,
-      "ageHours": 12.1
+      "ageHours": 14.1
+    },
+    {
+      "title": "LIVE: Demonstrators gather outside Fort Hood ahead of firing squad execution",
+      "channel": "Reuters",
+      "videoId": "H9oaOXFIFfo",
+      "viewsPerHour": 640,
+      "views": 1348,
+      "ageHours": 2.1
     },
     {
       "title": "Your garage door opener's maker can now train AI on your videos & turning it off won't stop them",
       "channel": "Louis Rossmann",
       "videoId": "_JnC_ruseTg",
-      "viewsPerHour": 668,
+      "viewsPerHour": 633,
       "views": 23696,
-      "ageHours": 35.5
+      "ageHours": 37.4
     },
     {
       "title": "‘THIS IS ON HIM’: With RFK Jr. at HHS, U.S. can’t contain growing measles crisis, doc says",
       "channel": "MS NOW",
       "videoId": "H79dreryDMM",
-      "viewsPerHour": 453,
+      "viewsPerHour": 392,
       "views": 5743,
-      "ageHours": 12.7
-    },
-    {
-      "title": "Trump's bogus Iran narrative BUSTED in the worst way",
-      "channel": "MS NOW",
-      "videoId": "-zJ1Yz5F5DI",
-      "viewsPerHour": 341,
-      "views": 4112,
-      "ageHours": 12
-    },
-    {
-      "title": "His brand STINKS': Top Republicans JUMP SHIP as Trump grows 'irrelevant'",
-      "channel": "MS NOW",
-      "videoId": "xi4k7XddyV0",
-      "viewsPerHour": 305,
-      "views": 5407,
-      "ageHours": 17.7
-    },
-    {
-      "title": "John Bolton arrives for sentencing for sending classified material to relatives",
-      "channel": "Associated Press",
-      "videoId": "XKTpczFmCIQ",
-      "viewsPerHour": 289,
-      "views": 7431,
-      "ageHours": 25.7
-    },
-    {
-      "title": "The My Lai Massacre - Vietnam War’s Darkest Day Exposed",
-      "channel": "Real Stories",
-      "videoId": "C2Pt4njGr7s",
-      "viewsPerHour": 288,
-      "views": 13326,
-      "ageHours": 46.3
-    },
-    {
-      "title": "California issues SUBPOENA to Nvidia over alleged chip diversion to China",
-      "channel": "MS NOW",
-      "videoId": "NoGHgo3CoaU",
-      "viewsPerHour": 268,
-      "views": 6399,
-      "ageHours": 23.9
-    },
-    {
-      "title": "AI Solved the Riemann Hypothesis. What's Next?",
-      "channel": "Chris Lehto",
-      "videoId": "QmUbcX6FaZo",
-      "viewsPerHour": 264,
-      "views": 6042,
-      "ageHours": 22.9
-    },
-    {
-      "title": "John Bolton is sentenced to 6 months in prison for sharing classified info",
-      "channel": "Associated Press",
-      "videoId": "BhM4EP2QIAs",
-      "viewsPerHour": 262,
-      "views": 4840,
-      "ageHours": 18.5
-    },
-    {
-      "title": "From wreck to riches? Shipwreck sparks Cuban treasure hunt",
-      "channel": "Reuters",
-      "videoId": "yGIsWWIYEzg",
-      "viewsPerHour": 207,
-      "views": 3369,
-      "ageHours": 16.3
-    },
-    {
-      "title": "Week in Review: UFO Updates, JFK Files & Government Secrets",
-      "channel": "Inside The Black Vault",
-      "videoId": "gqxNZx3Qlew",
-      "viewsPerHour": 191,
-      "views": 4580,
-      "ageHours": 23.9
-    },
-    {
-      "title": "Airstrikes every day': life inside Eastern Myanmar",
-      "channel": "Reuters",
-      "videoId": "gVcrvgpXsRU",
-      "viewsPerHour": 165,
-      "views": 1868,
-      "ageHours": 11.3
-    },
-    {
-      "title": "A video of a drone bombing offers a glimpse into modern criminal warfare in Mexico",
-      "channel": "Associated Press",
-      "videoId": "QwB6HsVbaJQ",
-      "viewsPerHour": 160,
-      "views": 2228,
-      "ageHours": 14
-    },
-    {
-      "title": "Today In History 1205",
-      "channel": "Associated Press",
-      "videoId": "6HQ_yj_Ws4s",
-      "viewsPerHour": 141,
-      "views": 1285,
-      "ageHours": 9.1
-    },
-    {
-      "title": "Unity v. unanimity: Inside Hakeem Jeffries' plan for Dems amid 'cult-like' moves from Trump's GOP",
-      "channel": "MS NOW",
-      "videoId": "LvsMucPmgJU",
-      "viewsPerHour": 140,
-      "views": 2698,
-      "ageHours": 19.3
-    },
-    {
-      "title": "WATCH: Trump says Jensen Huang’s future is up to Congress, but he doesn’t ‘want to lose’ him",
-      "channel": "PBS NewsHour",
-      "videoId": "N_KLu__Zmu0",
-      "viewsPerHour": 74,
-      "views": 1822,
-      "ageHours": 24.6
-    },
-    {
-      "title": "Trump admin is ‘SO OUT OF STEP’ with the public on Nvidia scandal: Fmr. State Dept. official",
-      "channel": "MS NOW",
-      "videoId": "L6wUd3n_XkA",
-      "viewsPerHour": 61,
-      "views": 1434,
-      "ageHours": 23.7
+      "ageHours": 14.7
     },
     {
       "title": "BETTY HILL: The ALIEN ABDUCTION Testimony Recording You Haven't Heard",
       "channel": "Jeremy Corbell",
       "videoId": "zaxPIkfX9As",
-      "viewsPerHour": 55,
-      "views": 810,
-      "ageHours": 14.7
+      "viewsPerHour": 374,
+      "views": 6237,
+      "ageHours": 16.7
+    },
+    {
+      "title": "Trump's bogus Iran narrative BUSTED in the worst way",
+      "channel": "MS NOW",
+      "videoId": "-zJ1Yz5F5DI",
+      "viewsPerHour": 293,
+      "views": 4112,
+      "ageHours": 14
+    },
+    {
+      "title": "AI Solved the Riemann Hypothesis. What's Next?",
+      "channel": "Chris Lehto",
+      "videoId": "QmUbcX6FaZo",
+      "viewsPerHour": 288,
+      "views": 7163,
+      "ageHours": 24.8
+    },
+    {
+      "title": "His brand STINKS': Top Republicans JUMP SHIP as Trump grows 'irrelevant'",
+      "channel": "MS NOW",
+      "videoId": "xi4k7XddyV0",
+      "viewsPerHour": 274,
+      "views": 5407,
+      "ageHours": 19.7
+    },
+    {
+      "title": "John Bolton is sentenced to 6 months in prison for sharing classified info",
+      "channel": "Associated Press",
+      "videoId": "BhM4EP2QIAs",
+      "viewsPerHour": 237,
+      "views": 4840,
+      "ageHours": 20.5
+    },
+    {
+      "title": "Victim's daughter says Fort Hood shooter's execution won't bring father back",
+      "channel": "Reuters",
+      "videoId": "qpDg5CkmRpQ",
+      "viewsPerHour": 187,
+      "views": 388,
+      "ageHours": 2.1
+    },
+    {
+      "title": "From wreck to riches? Shipwreck sparks Cuban treasure hunt",
+      "channel": "Reuters",
+      "videoId": "yGIsWWIYEzg",
+      "viewsPerHour": 185,
+      "views": 3369,
+      "ageHours": 18.3
+    },
+    {
+      "title": "Week in Review: UFO Updates, JFK Files & Government Secrets",
+      "channel": "Inside The Black Vault",
+      "videoId": "gqxNZx3Qlew",
+      "viewsPerHour": 179,
+      "views": 4636,
+      "ageHours": 25.9
+    },
+    {
+      "title": "Airstrikes every day': life inside Eastern Myanmar",
+      "channel": "Reuters",
+      "videoId": "gVcrvgpXsRU",
+      "viewsPerHour": 140,
+      "views": 1868,
+      "ageHours": 13.3
+    },
+    {
+      "title": "A video of a drone bombing offers a glimpse into modern criminal warfare in Mexico",
+      "channel": "Associated Press",
+      "videoId": "QwB6HsVbaJQ",
+      "viewsPerHour": 140,
+      "views": 2228,
+      "ageHours": 15.9
+    },
+    {
+      "title": "Unity v. unanimity: Inside Hakeem Jeffries' plan for Dems amid 'cult-like' moves from Trump's GOP",
+      "channel": "MS NOW",
+      "videoId": "LvsMucPmgJU",
+      "viewsPerHour": 127,
+      "views": 2698,
+      "ageHours": 21.3
+    },
+    {
+      "title": "Today In History 1205",
+      "channel": "Associated Press",
+      "videoId": "6HQ_yj_Ws4s",
+      "viewsPerHour": 116,
+      "views": 1285,
+      "ageHours": 11.1
+    },
+    {
+      "title": "British spy chief issues warnings over Russia and AI at Doha Forum",
+      "channel": "Associated Press",
+      "videoId": "TDyGcatfrbs",
+      "viewsPerHour": 100,
+      "views": 166,
+      "ageHours": 1.7
     },
     {
       "title": "Tis The Season for Holiday Movies | Bley's Arcade",
       "channel": "Conan O'Brien",
       "videoId": "fqu0lK5aizk",
-      "viewsPerHour": 49,
+      "viewsPerHour": 44,
       "views": 945,
-      "ageHours": 19.3
-    },
-    {
-      "title": "LIVE: Trump speaks at the inauguration of a new TSMC chip plant in Phoenix",
-      "channel": "Associated Press",
-      "videoId": "1wjlJqF8XK0",
-      "viewsPerHour": 33,
-      "views": 889,
-      "ageHours": 26.8
+      "ageHours": 21.3
     },
     {
       "title": "LIVE: Trump addresses Reagan National Defense Forum",
       "channel": "Reuters",
       "videoId": "XFwzwbgtO5o",
-      "viewsPerHour": 27,
+      "viewsPerHour": 25,
       "views": 505,
-      "ageHours": 18.4
-    },
-    {
-      "title": "LIVE: NASDAQ opens lower as Nvidia, OpenAI fuel fresh AI jitters",
-      "channel": "Reuters",
-      "videoId": "O-HwBBhpeHw",
-      "viewsPerHour": 27,
-      "views": 690,
-      "ageHours": 25.1
+      "ageHours": 20.3
     },
     {
       "title": "Massive fire breaks out at warehouse in St. Louis, Missouri",
       "channel": "Associated Press",
       "videoId": "oFd6VHl3z14",
-      "viewsPerHour": 27,
+      "viewsPerHour": 23,
       "views": 323,
-      "ageHours": 12.2
-    },
-    {
-      "title": "LIVE: View of Havana as unusual low-flying jet spotted over city",
-      "channel": "Reuters",
-      "videoId": "YDWDkaWHbBQ",
-      "viewsPerHour": 24,
-      "views": 605,
-      "ageHours": 25.6
+      "ageHours": 14.2
     },
     {
       "title": "How I Got a UAP Task Force Challenge Coin",
       "channel": "Disclosure Team",
       "videoId": "6S7aCAOwYwA",
-      "viewsPerHour": 22,
+      "viewsPerHour": 21,
       "views": 605,
-      "ageHours": 27.1
+      "ageHours": 29.1
     },
     {
       "title": "Election board in Ohio county with missing votes certifies updated results in state legislative race",
       "channel": "Associated Press",
       "videoId": "3VqQBe39kN8",
-      "viewsPerHour": 21,
+      "viewsPerHour": 18,
       "views": 260,
-      "ageHours": 12.4
+      "ageHours": 14.4
     },
     {
       "title": "Hezbollah supporters block roads and clash with Lebanon forces over a weapons case",
       "channel": "Associated Press",
       "videoId": "hNQg6HizYfo",
-      "viewsPerHour": 14,
+      "viewsPerHour": 12,
       "views": 261,
-      "ageHours": 19.1
+      "ageHours": 21.1
     },
     {
       "title": "Why the U.S. wants to keep advanced AI chips out of China's hands",
       "channel": "PBS NewsHour",
       "videoId": "8cUZRkNxOHU",
-      "viewsPerHour": 10,
+      "viewsPerHour": 9,
       "views": 172,
-      "ageHours": 17.9
-    },
-    {
-      "title": "British royals in 2026: Prince Harry and Meghan return to the UK and Catherine reveals documentary",
-      "channel": "Associated Press",
-      "videoId": "KV9CYK5COPU",
-      "viewsPerHour": 10,
-      "views": 228,
-      "ageHours": 23.8
+      "ageHours": 19.9
     },
     {
       "title": "Brad Pitt returns as Cliff Booth, a character he says is a lot like him",
@@ -990,15 +970,15 @@
       "videoId": "TG3-B-zw1V8",
       "viewsPerHour": 7,
       "views": 136,
-      "ageHours": 18.3
+      "ageHours": 20.3
     },
     {
       "title": "Gaza's suffering deepens as heavy rains flood tent camps",
       "channel": "PBS NewsHour",
       "videoId": "R_5KHjzalVk",
-      "viewsPerHour": 4,
+      "viewsPerHour": 3,
       "views": 68,
-      "ageHours": 17.8
+      "ageHours": 19.8
     },
     {
       "title": "Trump breaks ground on TSMC's Arizona expansion",
@@ -1006,15 +986,31 @@
       "videoId": "bVn-h9IqLE4",
       "viewsPerHour": 3,
       "views": 51,
-      "ageHours": 18.2
+      "ageHours": 20.1
     },
     {
       "title": "A night out before the Pearl Harbor attack 85 years ago may have saved an Army private's life",
       "channel": "Associated Press",
       "videoId": "aSys9zREs68",
-      "viewsPerHour": 2,
+      "viewsPerHour": 1,
       "views": 11,
-      "ageHours": 5.8
+      "ageHours": 7.8
+    },
+    {
+      "title": "LIVE: Protests ahead of Fort Hood execution",
+      "channel": "Associated Press",
+      "videoId": "5ucfI-3Rj4c",
+      "viewsPerHour": 0,
+      "views": 0,
+      "ageHours": 2
+    },
+    {
+      "title": "LIVE: Witness statements following execution of Fort Hood shooter Nidal Hasan",
+      "channel": "Associated Press",
+      "videoId": "4SQtXuzLoMI",
+      "viewsPerHour": 0,
+      "views": 0,
+      "ageHours": 2
     },
     {
       "title": "[MEMBERS LIVESTREAM] Inside Springfield: Q&A with More Perfect Union Producers",
@@ -1022,15 +1018,7 @@
       "videoId": "9tl09x70BNI",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 23.2
-    },
-    {
-      "title": "WATCH LIVE: Trump defends his foreign policy legacy at Reagan National Defense Forum",
-      "channel": "PBS NewsHour",
-      "videoId": "x0-KX0k0SCk",
-      "viewsPerHour": 0,
-      "views": 0,
-      "ageHours": 25.8
+      "ageHours": 25.2
     }
   ]
 }
