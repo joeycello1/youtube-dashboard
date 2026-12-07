@@ -1,6 +1,14 @@
 {
   "videosPerChannel": [
     {
+      "channel": "Associated Press",
+      "count": 10
+    },
+    {
+      "channel": "PBS NewsHour",
+      "count": 2
+    },
+    {
       "channel": "Reuters",
       "count": 9
     },
@@ -9,16 +17,24 @@
       "count": 7
     },
     {
-      "channel": "Associated Press",
-      "count": 10
+      "channel": "Post Disclosure World",
+      "count": 22
+    },
+    {
+      "channel": "Conan O'Brien",
+      "count": 8
+    },
+    {
+      "channel": "Louis Rossmann",
+      "count": 17
+    },
+    {
+      "channel": "Theories of Everything",
+      "count": 3
     },
     {
       "channel": "Diary of a CEO",
       "count": 5
-    },
-    {
-      "channel": "Post Disclosure World",
-      "count": 21
     },
     {
       "channel": "The Rest Is Science",
@@ -30,19 +46,11 @@
     },
     {
       "channel": "History",
-      "count": 49
+      "count": 48
     },
     {
       "channel": "Real Stories",
-      "count": 46
-    },
-    {
-      "channel": "PBS NewsHour",
-      "count": 1
-    },
-    {
-      "channel": "Louis Rossmann",
-      "count": 15
+      "count": 45
     },
     {
       "channel": "The Daily Show",
@@ -61,16 +69,12 @@
       "count": 8
     },
     {
-      "channel": "Conan O'Brien",
-      "count": 9
-    },
-    {
       "channel": "Chris Lehto",
       "count": 13
     },
     {
       "channel": "More Perfect Union",
-      "count": 23
+      "count": 22
     },
     {
       "channel": "Inside The Black Vault",
@@ -87,10 +91,6 @@
     {
       "channel": "NOVA",
       "count": 23
-    },
-    {
-      "channel": "Theories of Everything",
-      "count": 2
     },
     {
       "channel": "Project Unity",
@@ -111,24 +111,40 @@
   ],
   "keywordFrequency": [
     {
-      "keyword": "Reuters, AI",
-      "count": 1
+      "keyword": "Associated Press",
+      "count": 10
     },
     {
-      "keyword": "MS NOW",
-      "count": 6
+      "keyword": "PBS NewsHour",
+      "count": 2
     },
     {
       "keyword": "Reuters",
       "count": 9
     },
     {
-      "keyword": "Associated Press",
-      "count": 10
+      "keyword": "MS NOW",
+      "count": 7
+    },
+    {
+      "keyword": "UFO",
+      "count": 54
+    },
+    {
+      "keyword": "Conan O'Brien",
+      "count": 8
+    },
+    {
+      "keyword": "Louis Rossmann",
+      "count": 14
     },
     {
       "keyword": "AI",
-      "count": 19
+      "count": 20
+    },
+    {
+      "keyword": "Reuters, AI",
+      "count": 1
     },
     {
       "keyword": "UFO, anomalous",
@@ -140,23 +156,11 @@
     },
     {
       "keyword": "Real Stories",
-      "count": 45
-    },
-    {
-      "keyword": "MS NOW, testimony",
-      "count": 1
-    },
-    {
-      "keyword": "PBS NewsHour",
-      "count": 1
+      "count": 44
     },
     {
       "keyword": "Louis Rossmann, AI",
       "count": 3
-    },
-    {
-      "keyword": "UFO",
-      "count": 54
     },
     {
       "keyword": "The Daily Show",
@@ -177,10 +181,6 @@
     {
       "keyword": "Corbell, testimony, George Knapp, UAP, UFO",
       "count": 1
-    },
-    {
-      "keyword": "Conan O'Brien",
-      "count": 9
     },
     {
       "keyword": "NOVA",
@@ -205,10 +205,6 @@
     {
       "keyword": "The Rest Is Science, AI",
       "count": 2
-    },
-    {
-      "keyword": "Louis Rossmann",
-      "count": 12
     },
     {
       "keyword": "AI, UFO",
@@ -272,7 +268,7 @@
     },
     {
       "keyword": "More Perfect Union, AI",
-      "count": 5
+      "count": 4
     },
     {
       "keyword": "UFO, UAP, whistleblower",
@@ -298,11 +294,11 @@
   "dailySummary": [
     {
       "date": "2026-12-07",
-      "videos": 14
+      "videos": 29
     },
     {
       "date": "2026-12-06",
-      "videos": 19
+      "videos": 10
     },
     {
       "date": "2026-12-05",
@@ -338,7 +334,7 @@
     },
     {
       "date": "2026-11-27",
-      "videos": 6
+      "videos": 4
     },
     {
       "date": "2026-11-26",
@@ -538,7 +534,7 @@
     },
     {
       "date": "2026-10-08",
-      "videos": 4
+      "videos": 1
     },
     {
       "date": "2026-08-15",
@@ -547,24 +543,40 @@
   ],
   "topKeywordsWeek": [
     {
-      "keyword": "Reuters, AI",
-      "matches": 1
+      "keyword": "Associated Press",
+      "matches": 10
     },
     {
-      "keyword": "MS NOW",
-      "matches": 6
+      "keyword": "PBS NewsHour",
+      "matches": 2
     },
     {
       "keyword": "Reuters",
       "matches": 9
     },
     {
-      "keyword": "Associated Press",
-      "matches": 10
+      "keyword": "MS NOW",
+      "matches": 7
+    },
+    {
+      "keyword": "UFO",
+      "matches": 9
+    },
+    {
+      "keyword": "Conan O'Brien",
+      "matches": 8
+    },
+    {
+      "keyword": "Louis Rossmann",
+      "matches": 5
     },
     {
       "keyword": "AI",
-      "matches": 5
+      "matches": 6
+    },
+    {
+      "keyword": "Reuters, AI",
+      "matches": 1
     },
     {
       "keyword": "UFO, anomalous",
@@ -576,23 +588,11 @@
     },
     {
       "keyword": "Real Stories",
-      "matches": 5
-    },
-    {
-      "keyword": "MS NOW, testimony",
-      "matches": 1
-    },
-    {
-      "keyword": "PBS NewsHour",
-      "matches": 1
+      "matches": 4
     },
     {
       "keyword": "Louis Rossmann, AI",
       "matches": 3
-    },
-    {
-      "keyword": "UFO",
-      "matches": 8
     },
     {
       "keyword": "The Daily Show",
@@ -613,10 +613,6 @@
     {
       "keyword": "Corbell, testimony, George Knapp, UAP, UFO",
       "matches": 1
-    },
-    {
-      "keyword": "Conan O'Brien",
-      "matches": 7
     },
     {
       "keyword": "NOVA",
@@ -643,10 +639,6 @@
       "matches": 1
     },
     {
-      "keyword": "Louis Rossmann",
-      "matches": 3
-    },
-    {
       "keyword": "AI, UFO",
       "matches": 1
     }
@@ -656,289 +648,329 @@
       "title": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Future! | Dr Tina Seelig",
       "channel": "Diary of a CEO",
       "videoId": "9UfsMYCzwuQ",
-      "viewsPerHour": 60482,
-      "views": 562633,
-      "ageHours": 9.3
+      "viewsPerHour": 62155,
+      "views": 702229,
+      "ageHours": 11.3
+    },
+    {
+      "title": "LIVE: Supreme Court considers whether parents can challenge law intended to help transgender youth",
+      "channel": "Associated Press",
+      "videoId": "X9pb84976MA",
+      "viewsPerHour": 14791,
+      "views": 28603,
+      "ageHours": 1.9
     },
     {
       "title": "The Mystery of Snowflakes and How They Begin",
       "channel": "The Rest Is Science",
       "videoId": "zr-etnSqgUI",
-      "viewsPerHour": 12114,
-      "views": 233879,
-      "ageHours": 19.3
+      "viewsPerHour": 11658,
+      "views": 248334,
+      "ageHours": 21.3
     },
     {
       "title": "Lawrence: NOT ONE WORD in defense of Trump by GOP in Huang hearing | The Last Word Weekly Highlights",
       "channel": "MS NOW",
       "videoId": "R00tMg5lIiQ",
-      "viewsPerHour": 5604,
+      "viewsPerHour": 4993,
       "views": 91391,
-      "ageHours": 16.3
+      "ageHours": 18.3
+    },
+    {
+      "title": "Netanyahu on the OUTS? Israel’s opposition leader announces he’s ready to form a new government",
+      "channel": "MS NOW",
+      "videoId": "uy4c3rNXKhM",
+      "viewsPerHour": 4780,
+      "views": 11271,
+      "ageHours": 2.4
+    },
+    {
+      "title": "LISTEN LIVE: Supreme Court considers parental rights to challenge gender-affirming care for minors",
+      "channel": "PBS NewsHour",
+      "videoId": "ljLW6FGjdh8",
+      "viewsPerHour": 4673,
+      "views": 8994,
+      "ageHours": 1.9
+    },
+    {
+      "title": "Timothy Olyphant Live From The SiriusXM Garage (Full Episode) | Conan O'Brien Needs A Friend",
+      "channel": "Conan O'Brien",
+      "videoId": "h3amNfnSC-I",
+      "viewsPerHour": 4036,
+      "views": 17342,
+      "ageHours": 4.3
     },
     {
       "title": "Nvidia scandal gets CLOSER to Trump | The Briefing with Jen Psaki Weekly Highlights",
       "channel": "MS NOW",
       "videoId": "rvocl2KjU30",
-      "viewsPerHour": 4354,
+      "viewsPerHour": 3904,
       "views": 75358,
-      "ageHours": 17.3
+      "ageHours": 19.3
+    },
+    {
+      "title": "If This Detector Clicks, It Will Make Physics History",
+      "channel": "Theories of Everything",
+      "videoId": "mZRdWVEwwCk",
+      "viewsPerHour": 3850,
+      "views": 25173,
+      "ageHours": 6.5
     },
     {
       "title": "Trump DEFENDS war and economy in DEFIANT, RAMBLING speech",
       "channel": "MS NOW",
       "videoId": "w1BN3lxofTc",
-      "viewsPerHour": 3927,
+      "viewsPerHour": 3013,
       "views": 25826,
-      "ageHours": 6.6
+      "ageHours": 8.6
     },
     {
-      "title": "LIVE: China's Zhuhai Airshow 2026 begins",
-      "channel": "Associated Press",
-      "videoId": "kY4P2HQA89E",
-      "viewsPerHour": 2832,
-      "views": 35349,
-      "ageHours": 12.5
+      "title": "the best movie ever made",
+      "channel": "Louis Rossmann",
+      "videoId": "2PURjojKybA",
+      "viewsPerHour": 2807,
+      "views": 13469,
+      "ageHours": 4.8
     },
     {
       "title": "Jay Stratton Drops a Truly BIZARRE Revelation",
       "channel": "Post Disclosure World",
       "videoId": "2W-3ThLklEQ",
-      "viewsPerHour": 2793,
-      "views": 124184,
-      "ageHours": 44.5
+      "viewsPerHour": 2719,
+      "views": 126333,
+      "ageHours": 46.5
     },
     {
       "title": "Jay Stratton Drops MASSIVE UFO BOMBSHELL",
       "channel": "Post Disclosure World",
       "videoId": "qd-P2BkDIog",
-      "viewsPerHour": 2763,
-      "views": 43219,
-      "ageHours": 15.6
+      "viewsPerHour": 2498,
+      "views": 44062,
+      "ageHours": 17.6
+    },
+    {
+      "title": "LIVE: China's Zhuhai Airshow 2026 begins",
+      "channel": "Associated Press",
+      "videoId": "kY4P2HQA89E",
+      "viewsPerHour": 2441,
+      "views": 35349,
+      "ageHours": 14.5
+    },
+    {
+      "title": "Sony dream machine",
+      "channel": "Louis Rossmann",
+      "videoId": "O7Tk7OsN4bY",
+      "viewsPerHour": 1844,
+      "views": 9779,
+      "ageHours": 5.3
     },
     {
       "title": "Could AI Finally Solve the Bigfoot Mystery? *Marathon* | The Proof Is Out There",
       "channel": "History",
       "videoId": "iF_nmXXgQkc",
-      "viewsPerHour": 1846,
-      "views": 39326,
-      "ageHours": 21.3
+      "viewsPerHour": 1758,
+      "views": 40943,
+      "ageHours": 23.3
+    },
+    {
+      "title": "LIVE: Lighting of the Vatican Christmas tree",
+      "channel": "Associated Press",
+      "videoId": "zC8gsPy9OXs",
+      "viewsPerHour": 1661,
+      "views": 2540,
+      "ageHours": 1.5
     },
     {
       "title": "Fort Hood shooter executed: Witnesses recount historic US military execution",
       "channel": "The Hill",
       "videoId": "5S5V84ZiCso",
-      "viewsPerHour": 993,
+      "viewsPerHour": 904,
       "views": 20158,
-      "ageHours": 20.3
+      "ageHours": 22.3
+    },
+    {
+      "title": "Kerry Kennedy blasts Trump’s focus on Kennedy Center remodel: Americans are suffering!",
+      "channel": "MS NOW",
+      "videoId": "06yQV9DT0cc",
+      "viewsPerHour": 792,
+      "views": 1851,
+      "ageHours": 2.3
     },
     {
       "title": "US stock markets launch overnight trading",
       "channel": "Associated Press",
       "videoId": "Zzk6nshcJe0",
-      "viewsPerHour": 650,
+      "viewsPerHour": 535,
       "views": 6045,
-      "ageHours": 9.3
-    },
-    {
-      "title": "Ready, aim, fire': Reuters reporter describes seeing Fort Hood execution",
-      "channel": "Reuters",
-      "videoId": "37XGBP4y9f4",
-      "viewsPerHour": 569,
-      "views": 15614,
-      "ageHours": 27.5
+      "ageHours": 11.3
     },
     {
       "title": "Rebel Rabbis: Meet The Anti-Zionist Jews Against Israel",
       "channel": "Real Stories",
       "videoId": "P12tpnsuSA0",
-      "viewsPerHour": 552,
-      "views": 12860,
-      "ageHours": 23.3
+      "viewsPerHour": 525,
+      "views": 13272,
+      "ageHours": 25.3
     },
     {
       "title": "Schumer will RETIRE in 2028 | MS NOW Highlights",
       "channel": "MS NOW",
       "videoId": "Y5g2iGGu-LI",
-      "viewsPerHour": 547,
+      "viewsPerHour": 416,
       "views": 3448,
-      "ageHours": 6.3
+      "ageHours": 8.3
     },
     {
       "title": "Musk MELTS DOWN over report of his USAID cuts | All In with Chris Hayes Weekly Highlights",
       "channel": "MS NOW",
       "videoId": "--2vAtGmQW4",
-      "viewsPerHour": 438,
+      "viewsPerHour": 395,
       "views": 8012,
-      "ageHours": 18.3
-    },
-    {
-      "title": "Fort Hood shooter executed by firing squad, Reuters witness describes scene | Reuters World News",
-      "channel": "Reuters",
-      "videoId": "GggMuTg9RHU",
-      "viewsPerHour": 401,
-      "views": 10541,
-      "ageHours": 26.3
+      "ageHours": 20.3
     },
     {
       "title": "A tornado injures at least 25 people in Arkansas",
       "channel": "Associated Press",
       "videoId": "LbXWoov4zwM",
-      "viewsPerHour": 399,
+      "viewsPerHour": 365,
       "views": 8607,
-      "ageHours": 21.6
+      "ageHours": 23.6
+    },
+    {
+      "title": "LIVE: 85th anniversary of Japan's surprise attack at Pearl Harbor",
+      "channel": "Associated Press",
+      "videoId": "hbB0pZfE2uQ",
+      "viewsPerHour": 312,
+      "views": 1116,
+      "ageHours": 3.6
     },
     {
       "title": "Israel's Gadi Eisenkot says he's formed a new government for parliament approval",
       "channel": "Associated Press",
       "videoId": "yhNJl0IvEbk",
-      "viewsPerHour": 341,
+      "viewsPerHour": 308,
       "views": 6398,
-      "ageHours": 18.8
-    },
-    {
-      "title": "Reuters eyewitness calls Fort Hood execution a 'surreal experience'",
-      "channel": "Reuters",
-      "videoId": "Qd6QKu9k5lg",
-      "viewsPerHour": 332,
-      "views": 8852,
-      "ageHours": 26.7
+      "ageHours": 20.8
     },
     {
       "title": "LIVE: Nobel Prize winners speak ahead of the awards ceremony in Sweden",
       "channel": "Associated Press",
       "videoId": "QvvoHZfo5oI",
-      "viewsPerHour": 303,
+      "viewsPerHour": 237,
       "views": 2170,
-      "ageHours": 7.2
+      "ageHours": 9.1
     },
     {
       "title": "US Senate Democratic leader Chuck Schumer to retire in 2028",
       "channel": "Reuters",
       "videoId": "NMG6tXHNFcQ",
-      "viewsPerHour": 239,
+      "viewsPerHour": 219,
       "views": 5364,
-      "ageHours": 22.5
+      "ageHours": 24.4
     },
     {
       "title": "Round-the-clock trading debuts, bringing headaches and opportunities",
       "channel": "Reuters",
       "videoId": "SxElIoxiJrQ",
-      "viewsPerHour": 230,
+      "viewsPerHour": 210,
       "views": 4822,
-      "ageHours": 21
+      "ageHours": 23
     },
     {
-      "title": "From Sea to Studio: Training in Isadora Duncan with Lori Belalove",
-      "channel": "Real Stories",
-      "videoId": "ema8k1Jxjl8",
-      "viewsPerHour": 187,
-      "views": 8863,
-      "ageHours": 47.3
-    },
-    {
-      "title": "What did they promise him?’: Senator questions motive behind push for Nvidia CEO reinstatement",
-      "channel": "MS NOW",
-      "videoId": "7riTDWKlSqQ",
-      "viewsPerHour": 127,
-      "views": 3080,
-      "ageHours": 24.3
+      "title": "LIVE: SpaceX Falcon 9 rocket launch",
+      "channel": "Reuters",
+      "videoId": "OkPX-jBoGb8",
+      "viewsPerHour": 160,
+      "views": 578,
+      "ageHours": 3.6
     },
     {
       "title": "Deadly Balochistan attack involved a massive car bomb says Pakistan",
       "channel": "Reuters",
       "videoId": "GSpG3w4boVw",
-      "viewsPerHour": 125,
+      "viewsPerHour": 115,
       "views": 2810,
-      "ageHours": 22.5
-    },
-    {
-      "title": "Alice Huang was a ‘useful idiot’ OR clearly had ties to Chinese intelligence: Top Dem confirms",
-      "channel": "MS NOW",
-      "videoId": "EpczTApHFiw",
-      "viewsPerHour": 120,
-      "views": 2887,
-      "ageHours": 24.1
+      "ageHours": 24.5
     },
     {
       "title": "Austin loses surveillance fight to AI company after 16 months",
       "channel": "Louis Rossmann",
       "videoId": "Jw_BJjcMp3o",
-      "viewsPerHour": 111,
+      "viewsPerHour": 106,
       "views": 4713,
-      "ageHours": 42.6
+      "ageHours": 44.6
     },
     {
-      "title": "WATCH: Senate Democratic leader Chuck Schumer says he won’t seek reelection in 2028",
-      "channel": "PBS NewsHour",
-      "videoId": "YSDeb7cxXZc",
-      "viewsPerHour": 72,
-      "views": 1780,
-      "ageHours": 24.7
+      "title": "Burnham, Zelenskiy play ping-pong with prosthetic users",
+      "channel": "Reuters",
+      "videoId": "QxXWY9CQKvU",
+      "viewsPerHour": 95,
+      "views": 185,
+      "ageHours": 1.9
+    },
+    {
+      "title": "LIVE: Vatican Christmas tree is lit up",
+      "channel": "Reuters",
+      "videoId": "stfEDoAWNlo",
+      "viewsPerHour": 78,
+      "views": 228,
+      "ageHours": 2.9
     },
     {
       "title": "Fresh off Senate leadership win, Schumer says he will retire in 2028",
       "channel": "Reuters",
       "videoId": "LWwCpDAqPYg",
-      "viewsPerHour": 71,
+      "viewsPerHour": 61,
       "views": 878,
-      "ageHours": 12.3
+      "ageHours": 14.3
     },
     {
       "title": "Colombia races to counter a surge in drone bomb attacks by armed groups",
       "channel": "Associated Press",
       "videoId": "aywCheLLoI0",
-      "viewsPerHour": 44,
+      "viewsPerHour": 35,
       "views": 338,
-      "ageHours": 7.8
+      "ageHours": 9.8
     },
     {
       "title": "LIVE: Zelenskiy attends Crimea Platform summit in London",
       "channel": "Reuters",
       "videoId": "bvP2y84j9b0",
-      "viewsPerHour": 34,
+      "viewsPerHour": 26,
       "views": 232,
-      "ageHours": 6.9
+      "ageHours": 8.9
     },
     {
       "title": "Hezbollah supporters block roads and clash with security forces in Beirut",
       "channel": "Associated Press",
       "videoId": "51IJ9_e1xcA",
-      "viewsPerHour": 22,
+      "viewsPerHour": 19,
       "views": 272,
-      "ageHours": 12.5
-    },
-    {
-      "title": "Zelenskyy arrives in UK for talks on strengthening ties",
-      "channel": "Associated Press",
-      "videoId": "uNS7aGqzaaA",
-      "viewsPerHour": 9,
-      "views": 226,
-      "ageHours": 25.1
+      "ageHours": 14.5
     },
     {
       "title": "US NSA weighing restrictions on AI-powered cryptography work",
       "channel": "Reuters",
       "videoId": "blOIAhL9LI8",
-      "viewsPerHour": 7,
+      "viewsPerHour": 6,
       "views": 44,
-      "ageHours": 5.9
+      "ageHours": 7.9
     },
     {
-      "title": "Mourners gather for funeral of Hamas military wing head Nafiz Sobaih",
-      "channel": "Associated Press",
-      "videoId": "zV2lzN0NNMU",
-      "viewsPerHour": 5,
-      "views": 131,
-      "ageHours": 23.9
+      "title": "UFO Disclosure IS Coming | Christopher Sharp",
+      "channel": "Post Disclosure World",
+      "videoId": "rFWsrp1tm1k",
+      "viewsPerHour": 0,
+      "views": 0,
+      "ageHours": 2.4
     },
     {
-      "title": "Iranian FM says Tehran wants to 'end this war permanently' at Doha Forum",
-      "channel": "Associated Press",
-      "videoId": "nYb4G4Iu00o",
-      "viewsPerHour": 2,
-      "views": 48,
-      "ageHours": 23.8
+      "title": "WATCH LIVE: Senate expected to vote on confirmation of more than 100 Trump nominees",
+      "channel": "PBS NewsHour",
+      "videoId": "wqjIHa3Dh5Q",
+      "viewsPerHour": 0,
+      "views": 0,
+      "ageHours": 3.1
     }
   ]
 }
