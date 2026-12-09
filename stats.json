@@ -2,11 +2,11 @@
   "videosPerChannel": [
     {
       "channel": "PBS NewsHour",
-      "count": 8
+      "count": 6
     },
     {
       "channel": "Associated Press",
-      "count": 11
+      "count": 9
     },
     {
       "channel": "History",
@@ -14,7 +14,7 @@
     },
     {
       "channel": "MS NOW",
-      "count": 8
+      "count": 6
     },
     {
       "channel": "Reuters",
@@ -42,7 +42,7 @@
     },
     {
       "channel": "The Daily Show",
-      "count": 13
+      "count": 11
     },
     {
       "channel": "Post Disclosure World",
@@ -108,11 +108,11 @@
   "keywordFrequency": [
     {
       "keyword": "PBS NewsHour",
-      "count": 8
+      "count": 6
     },
     {
       "keyword": "Associated Press",
-      "count": 11
+      "count": 9
     },
     {
       "keyword": "UFO",
@@ -120,7 +120,7 @@
     },
     {
       "keyword": "MS NOW",
-      "count": 6
+      "count": 4
     },
     {
       "keyword": "Reuters",
@@ -160,7 +160,7 @@
     },
     {
       "keyword": "The Daily Show",
-      "count": 9
+      "count": 7
     },
     {
       "keyword": "AI",
@@ -290,7 +290,7 @@
   "dailySummary": [
     {
       "date": "2026-12-08",
-      "videos": 44
+      "videos": 38
     },
     {
       "date": "2026-12-07",
@@ -314,7 +314,7 @@
     },
     {
       "date": "2026-12-02",
-      "videos": 7
+      "videos": 5
     },
     {
       "date": "2026-12-01",
@@ -536,11 +536,11 @@
   "topKeywordsWeek": [
     {
       "keyword": "PBS NewsHour",
-      "matches": 8
+      "matches": 6
     },
     {
       "keyword": "Associated Press",
-      "matches": 11
+      "matches": 9
     },
     {
       "keyword": "UFO",
@@ -548,7 +548,7 @@
     },
     {
       "keyword": "MS NOW",
-      "matches": 6
+      "matches": 4
     },
     {
       "keyword": "Reuters",
@@ -640,385 +640,337 @@
       "title": "Jon Stewart on Jensen Huang's Evasive Testimony & Chuck Schumer’s Teary Farewell | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "Nrv88V8p9XQ",
-      "viewsPerHour": 195673,
+      "viewsPerHour": 181314,
       "views": 4946341,
-      "ageHours": 25.3
+      "ageHours": 27.3
     },
     {
       "title": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Future! | Dr Tina Seelig",
       "channel": "Diary of a CEO",
       "videoId": "9UfsMYCzwuQ",
-      "viewsPerHour": 38884,
+      "viewsPerHour": 37238,
       "views": 1760866,
-      "ageHours": 45.3
+      "ageHours": 47.3
     },
     {
       "title": "Meredith Whittaker on Privacy & Challenging the Inevitability of AI | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "YUJCuBx9g94",
-      "viewsPerHour": 26171,
+      "viewsPerHour": 24216,
       "views": 649124,
-      "ageHours": 24.8
+      "ageHours": 26.8
     },
     {
       "title": "Jared Kushner Promised To Fix The VA. Now Veterans Are Dying.",
       "channel": "More Perfect Union",
       "videoId": "8dyCQvourQ4",
-      "viewsPerHour": 12133,
+      "viewsPerHour": 10339,
       "views": 140041,
-      "ageHours": 11.5
+      "ageHours": 13.5
     },
     {
       "title": "Why Is This Massive Glacier Moving So Fast? | NOVA | PBS",
       "channel": "NOVA",
       "videoId": "FX2CdKsZk2s",
-      "viewsPerHour": 9309,
+      "viewsPerHour": 7875,
       "views": 102307,
-      "ageHours": 11
+      "ageHours": 13
     },
     {
       "title": "EXPLOSIVE Experiments Reveal Phenomenon | The Secret of Skinwalker Ranch",
       "channel": "History",
       "videoId": "M0Mvb8CqP1s",
-      "viewsPerHour": 8596,
+      "viewsPerHour": 7195,
       "views": 88415,
-      "ageHours": 10.3
-    },
-    {
-      "title": "Something Unseen Stalks The Ranch | The Secret of Skinwalker Ranch (S2, E10) | Full Episode",
-      "channel": "History",
-      "videoId": "_8fEeXdG5wI",
-      "viewsPerHour": 6356,
-      "views": 39943,
-      "ageHours": 6.3
+      "ageHours": 12.3
     },
     {
       "title": "LIVE: Anti-government protests in Albania",
       "channel": "Associated Press",
       "videoId": "_u_68sHDfv8",
-      "viewsPerHour": 5757,
+      "viewsPerHour": 4930,
       "views": 68707,
-      "ageHours": 11.9
+      "ageHours": 13.9
     },
     {
-      "title": "PBS News Hour full episode, Dec. 7, 2026",
-      "channel": "PBS NewsHour",
-      "videoId": "haSgOe5_kB8",
-      "viewsPerHour": 4524,
-      "views": 131657,
-      "ageHours": 29.1
+      "title": "Something Unseen Stalks The Ranch | The Secret of Skinwalker Ranch (S2, E10) | Full Episode",
+      "channel": "History",
+      "videoId": "_8fEeXdG5wI",
+      "viewsPerHour": 4821,
+      "views": 39943,
+      "ageHours": 8.3
     },
     {
       "title": "Desi Lydic & Grace Kuhlenschmidt Celebrate 30 F**king Years of TDS in the Field | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "sFe3Ws1Jhys",
-      "viewsPerHour": 4070,
+      "viewsPerHour": 3792,
       "views": 111020,
-      "ageHours": 27.3
+      "ageHours": 29.3
     },
     {
       "title": "IDIOTIC!': REACTION to Trump, Hegseth threatening to PULL Ukraine aid",
       "channel": "MS NOW",
       "videoId": "7KEh0183p10",
-      "viewsPerHour": 3308,
+      "viewsPerHour": 2869,
       "views": 43301,
-      "ageHours": 13.1
+      "ageHours": 15.1
     },
     {
       "title": "Flock camera destroyed: grand jury refused to indict. Wow...",
       "channel": "Louis Rossmann",
       "videoId": "kNX-ygoAZMs",
-      "viewsPerHour": 2950,
+      "viewsPerHour": 2358,
       "views": 23531,
-      "ageHours": 8
+      "ageHours": 10
     },
     {
       "title": "LIVE: Supreme Court weighs proof-of-citizenship rules for Arizona voter registration",
       "channel": "Associated Press",
       "videoId": "ajEaCLTU0bA",
-      "viewsPerHour": 2495,
+      "viewsPerHour": 2137,
       "views": 29759,
-      "ageHours": 11.9
+      "ageHours": 13.9
     },
     {
       "title": "PBS News Hour live episode, Dec. 8, 2026",
       "channel": "PBS NewsHour",
       "videoId": "rWKciXxK-Fw",
-      "viewsPerHour": 2404,
+      "viewsPerHour": 1892,
       "views": 17784,
-      "ageHours": 7.4
+      "ageHours": 9.4
     },
     {
       "title": "If This Detector Clicks, It Will Make Physics History",
       "channel": "Theories of Everything",
       "videoId": "mZRdWVEwwCk",
-      "viewsPerHour": 1426,
+      "viewsPerHour": 1359,
       "views": 57801,
-      "ageHours": 40.5
+      "ageHours": 42.5
     },
     {
       "title": "The Rachel Maddow Show - Dec. 7 | Audio Only",
       "channel": "MS NOW",
       "videoId": "VrQ49_I28jg",
-      "viewsPerHour": 1179,
+      "viewsPerHour": 1082,
       "views": 26269,
-      "ageHours": 22.3
+      "ageHours": 24.3
     },
     {
       "title": "Transcript of Nvidia's general counsel testimony raises NEW Huang questions",
       "channel": "MS NOW",
       "videoId": "zqcMGaX583c",
-      "viewsPerHour": 1070,
+      "viewsPerHour": 928,
       "views": 13991,
-      "ageHours": 13.1
+      "ageHours": 15.1
     },
     {
       "title": "UFO Disclosure IS Coming | Christopher Sharp",
       "channel": "Post Disclosure World",
       "videoId": "rFWsrp1tm1k",
-      "viewsPerHour": 864,
+      "viewsPerHour": 819,
       "views": 31427,
-      "ageHours": 36.4
+      "ageHours": 38.4
     },
     {
       "title": "LIVE: Nobel physics prize winner Francis Halzen gives a lecture in Stockholm",
       "channel": "Associated Press",
       "videoId": "ffpe_Afjzzk",
-      "viewsPerHour": 851,
+      "viewsPerHour": 771,
       "views": 16515,
-      "ageHours": 19.4
+      "ageHours": 21.4
     },
     {
       "title": "Epstein Files Transparency Acts: Timeline of MAJOR events | MS NOW Re:View",
       "channel": "MS NOW",
       "videoId": "lz3p8MNwSw0",
-      "viewsPerHour": 780,
+      "viewsPerHour": 603,
       "views": 5311,
-      "ageHours": 6.8
+      "ageHours": 8.8
     },
     {
       "title": "The Attack on Pearl Harbor: America's Darkest Morning",
       "channel": "Real Stories",
       "videoId": "dZYMpG5E0oQ",
-      "viewsPerHour": 677,
+      "viewsPerHour": 567,
       "views": 6966,
-      "ageHours": 10.3
-    },
-    {
-      "title": "JD Vance defends using $300M from a TikTok settlement for Trump’s projects",
-      "channel": "Associated Press",
-      "videoId": "ONW-gHKxG58",
-      "viewsPerHour": 649,
-      "views": 18892,
-      "ageHours": 29.1
+      "ageHours": 12.3
     },
     {
       "title": "Nvidia lawyer transcript CONTRADICTS Jensen Huang testimony",
       "channel": "MS NOW",
       "videoId": "RdHh2XmD3ls",
-      "viewsPerHour": 592,
+      "viewsPerHour": 533,
       "views": 10809,
-      "ageHours": 18.3
-    },
-    {
-      "title": "The Night Light: Doris Miller",
-      "channel": "MS NOW",
-      "videoId": "vVeYOiBJhSs",
-      "viewsPerHour": 460,
-      "views": 10632,
-      "ageHours": 23.1
+      "ageHours": 20.3
     },
     {
       "title": "Timothy Olyphant Live From The SiriusXM Garage (Full Episode) | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "h3amNfnSC-I",
-      "viewsPerHour": 453,
+      "viewsPerHour": 430,
       "views": 17342,
-      "ageHours": 38.3
+      "ageHours": 40.3
+    },
+    {
+      "title": "The Night Light: Doris Miller",
+      "channel": "MS NOW",
+      "videoId": "vVeYOiBJhSs",
+      "viewsPerHour": 424,
+      "views": 10632,
+      "ageHours": 25.1
     },
     {
       "title": "Zooey Deschanel | The Three Questions with Andy Richter",
       "channel": "Conan O'Brien",
       "videoId": "hhjW4PhSxOk",
-      "viewsPerHour": 405,
+      "viewsPerHour": 355,
       "views": 5781,
-      "ageHours": 14.3
-    },
-    {
-      "title": "WATCH LIVE: Senate meets as lawmakers scramble to avoid government shutdown",
-      "channel": "PBS NewsHour",
-      "videoId": "eH0UrL2z19w",
-      "viewsPerHour": 370,
-      "views": 5300,
-      "ageHours": 14.3
-    },
-    {
-      "title": "Lawrence: Navy reveals 14 suicides, 124 attempts ",
-      "channel": "MS NOW",
-      "videoId": "oSU4X_IlPvo",
-      "viewsPerHour": 351,
-      "views": 8469,
-      "ageHours": 24.1
+      "ageHours": 16.3
     },
     {
       "title": "the best movie ever made",
       "channel": "Louis Rossmann",
       "videoId": "2PURjojKybA",
-      "viewsPerHour": 347,
+      "viewsPerHour": 330,
       "views": 13469,
-      "ageHours": 38.8
+      "ageHours": 40.8
     },
     {
-      "title": "How Joplin rebuilt stronger and safer after devastating tornado",
+      "title": "WATCH LIVE: Senate meets as lawmakers scramble to avoid government shutdown",
       "channel": "PBS NewsHour",
-      "videoId": "XijS5YRRdNY",
-      "viewsPerHour": 286,
-      "views": 8350,
-      "ageHours": 29.2
+      "videoId": "eH0UrL2z19w",
+      "viewsPerHour": 324,
+      "views": 5300,
+      "ageHours": 16.3
     },
     {
       "title": "Sony dream machine",
       "channel": "Louis Rossmann",
       "videoId": "O7Tk7OsN4bY",
-      "viewsPerHour": 249,
+      "viewsPerHour": 237,
       "views": 9779,
-      "ageHours": 39.3
+      "ageHours": 41.3
     },
     {
       "title": "LIVE: Officials give an update on cartel drug-trafficking probe",
       "channel": "Reuters",
       "videoId": "vK-HHnenlho",
-      "viewsPerHour": 194,
+      "viewsPerHour": 151,
       "views": 1361,
-      "ageHours": 7
-    },
-    {
-      "title": "Trump says Kennedy Center renderings were conceptual after a judge approved renovations",
-      "channel": "Associated Press",
-      "videoId": "EjnR8PI1cfA",
-      "viewsPerHour": 175,
-      "views": 4468,
-      "ageHours": 25.5
+      "ageHours": 9
     },
     {
       "title": "LIVE: Mamdani attends a ‘Tax the Rich’ rally in New York",
       "channel": "Associated Press",
       "videoId": "4oYmxrQERM8",
-      "viewsPerHour": 167,
+      "viewsPerHour": 126,
       "views": 1012,
-      "ageHours": 6.1
+      "ageHours": 8.1
     },
     {
       "title": "WATCH LIVE: Democratic senators discuss Iran war funding as government shutdown deadline looms",
       "channel": "PBS NewsHour",
       "videoId": "SOdTrBaFAhI",
-      "viewsPerHour": 142,
+      "viewsPerHour": 122,
       "views": 1675,
-      "ageHours": 11.8
+      "ageHours": 13.8
     },
     {
       "title": "Chuck Schumer says AOC would 'make a great senator'",
       "channel": "Associated Press",
       "videoId": "CVOuaQp9S9g",
-      "viewsPerHour": 121,
+      "viewsPerHour": 94,
       "views": 832,
-      "ageHours": 6.9
+      "ageHours": 8.9
     },
     {
       "title": "WATCH LIVE: House convenes after Trump threatens to cut Ukraine aid if Congress can’t avert shutdown",
       "channel": "PBS NewsHour",
       "videoId": "gnq-A3-Fgxo",
-      "viewsPerHour": 93,
+      "viewsPerHour": 80,
       "views": 1211,
-      "ageHours": 13.1
+      "ageHours": 15.1
     },
     {
       "title": "AOC says she's running for US Senate in 2028 to replace Chuck Schumer",
       "channel": "Associated Press",
       "videoId": "TO83FvVC5-k",
-      "viewsPerHour": 61,
+      "viewsPerHour": 52,
       "views": 730,
-      "ageHours": 11.9
+      "ageHours": 13.9
     },
     {
       "title": "LIVE: Protest near Saxony-Anhalt parliament in Germany ahead of key vote",
       "channel": "Reuters",
       "videoId": "y8gucLgXaO8",
-      "viewsPerHour": 56,
+      "viewsPerHour": 51,
       "views": 1142,
-      "ageHours": 20.5
+      "ageHours": 22.5
     },
     {
       "title": "LIVE: Nobel chemistry laureate Kenso Soai delivers lecture in Stockholm",
       "channel": "Associated Press",
       "videoId": "y0pfjH4dq-I",
-      "viewsPerHour": 55,
+      "viewsPerHour": 50,
       "views": 970,
-      "ageHours": 17.6
+      "ageHours": 19.6
     },
     {
       "title": "LIVE: Nobel laureates in physics, chemistry and economic sciences hold lectures",
       "channel": "Reuters",
       "videoId": "TKhw2t8mMuw",
-      "viewsPerHour": 34,
+      "viewsPerHour": 31,
       "views": 671,
-      "ageHours": 19.8
+      "ageHours": 21.8
     },
     {
       "title": "How a Supreme Court case could make it harder to register to vote",
       "channel": "PBS NewsHour",
       "videoId": "qBrrESit_qk",
-      "viewsPerHour": 27,
+      "viewsPerHour": 20,
       "views": 152,
-      "ageHours": 5.6
+      "ageHours": 7.6
     },
     {
       "title": "Frank Miller, creator of ‘Sin City’ and ‘300,' dies at 69",
       "channel": "Associated Press",
       "videoId": "2KGMeMqrDFQ",
-      "viewsPerHour": 25,
+      "viewsPerHour": 18,
       "views": 145,
-      "ageHours": 5.9
+      "ageHours": 7.9
     },
     {
       "title": "Why the cost of building new homes continues to surge",
       "channel": "PBS NewsHour",
       "videoId": "_y1UV-ejpSs",
-      "viewsPerHour": 20,
+      "viewsPerHour": 14,
       "views": 109,
-      "ageHours": 5.6
-    },
-    {
-      "title": "LIVE: Albanian students call for more protests in Tirana",
-      "channel": "Reuters",
-      "videoId": "Q9VfMEPJMuA",
-      "viewsPerHour": 6,
-      "views": 68,
-      "ageHours": 11.7
-    },
-    {
-      "title": "LIVE: UN update on Somalia humanitarian situation",
-      "channel": "Reuters",
-      "videoId": "0ZdBncMJ_t8",
-      "viewsPerHour": 6,
-      "views": 69,
-      "ageHours": 12.1
+      "ageHours": 7.6
     },
     {
       "title": "A round up of celebrities in trouble with the law in 2026",
       "channel": "Associated Press",
       "videoId": "KHyulnKZLaI",
-      "viewsPerHour": 6,
+      "viewsPerHour": 5,
       "views": 100,
-      "ageHours": 17.8
+      "ageHours": 19.8
     },
     {
-      "title": "‘The most amazing thing’: How The K.I.N.D. Fund is changing lives in Malawi",
-      "channel": "MS NOW",
-      "videoId": "yZoFn3pQSYo",
+      "title": "LIVE: Albanian students call for more protests in Tirana",
+      "channel": "Reuters",
+      "videoId": "Q9VfMEPJMuA",
       "viewsPerHour": 5,
-      "views": 127,
-      "ageHours": 23.9
+      "views": 68,
+      "ageHours": 13.7
+    },
+    {
+      "title": "LIVE: UN update on Somalia humanitarian situation",
+      "channel": "Reuters",
+      "videoId": "0ZdBncMJ_t8",
+      "viewsPerHour": 5,
+      "views": 69,
+      "ageHours": 14.1
     },
     {
       "title": "Future active citizen': Why some French students are still protesting",
@@ -1026,7 +978,7 @@
       "videoId": "0oY-nTVJcmY",
       "viewsPerHour": 2,
       "views": 22,
-      "ageHours": 11.9
+      "ageHours": 13.9
     },
     {
       "title": "The winter that isn't showing up in South Korea's ski resorts",
@@ -1034,7 +986,7 @@
       "videoId": "zCOKTO0wbMo",
       "viewsPerHour": 1,
       "views": 19,
-      "ageHours": 17.6
+      "ageHours": 19.6
     }
   ]
 }
