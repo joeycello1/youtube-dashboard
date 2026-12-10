@@ -1,8 +1,36 @@
 {
   "videosPerChannel": [
     {
-      "channel": "Reuters",
+      "channel": "PBS NewsHour",
       "count": 6
+    },
+    {
+      "channel": "The Hill",
+      "count": 2
+    },
+    {
+      "channel": "MS NOW",
+      "count": 5
+    },
+    {
+      "channel": "Reuters",
+      "count": 7
+    },
+    {
+      "channel": "Associated Press",
+      "count": 6
+    },
+    {
+      "channel": "Louis Rossmann",
+      "count": 17
+    },
+    {
+      "channel": "Inside The Black Vault",
+      "count": 3
+    },
+    {
+      "channel": "NOVA",
+      "count": 24
     },
     {
       "channel": "Chris Lehto",
@@ -10,19 +38,7 @@
     },
     {
       "channel": "History",
-      "count": 51
-    },
-    {
-      "channel": "PBS NewsHour",
-      "count": 6
-    },
-    {
-      "channel": "Associated Press",
-      "count": 7
-    },
-    {
-      "channel": "The Hill",
-      "count": 1
+      "count": 48
     },
     {
       "channel": "Conan O'Brien",
@@ -33,24 +49,12 @@
       "count": 13
     },
     {
-      "channel": "MS NOW",
-      "count": 4
-    },
-    {
       "channel": "Post Disclosure World",
       "count": 23
     },
     {
-      "channel": "Louis Rossmann",
-      "count": 17
-    },
-    {
       "channel": "Real Stories",
       "count": 45
-    },
-    {
-      "channel": "NOVA",
-      "count": 23
     },
     {
       "channel": "More Perfect Union",
@@ -81,10 +85,6 @@
       "count": 6
     },
     {
-      "channel": "Inside The Black Vault",
-      "count": 2
-    },
-    {
       "channel": "Area 52",
       "count": 7
     },
@@ -107,8 +107,36 @@
   ],
   "keywordFrequency": [
     {
+      "keyword": "PBS NewsHour",
+      "count": 6
+    },
+    {
+      "keyword": "AI",
+      "count": 19
+    },
+    {
+      "keyword": "MS NOW",
+      "count": 4
+    },
+    {
       "keyword": "Reuters",
-      "count": 5
+      "count": 6
+    },
+    {
+      "keyword": "Associated Press",
+      "count": 7
+    },
+    {
+      "keyword": "Louis Rossmann",
+      "count": 14
+    },
+    {
+      "keyword": "whistleblower",
+      "count": 2
+    },
+    {
+      "keyword": "NOVA, AI",
+      "count": 1
     },
     {
       "keyword": "AI, UAP",
@@ -116,19 +144,11 @@
     },
     {
       "keyword": "UFO",
-      "count": 57
+      "count": 55
     },
     {
       "keyword": "NOVA",
-      "count": 42
-    },
-    {
-      "keyword": "PBS NewsHour",
-      "count": 6
-    },
-    {
-      "keyword": "Associated Press",
-      "count": 8
+      "count": 41
     },
     {
       "keyword": "Conan O'Brien",
@@ -137,10 +157,6 @@
     {
       "keyword": "The Daily Show",
       "count": 9
-    },
-    {
-      "keyword": "MS NOW",
-      "count": 3
     },
     {
       "keyword": "MS NOW, AI",
@@ -153,10 +169,6 @@
     {
       "keyword": "AI, anomalous, UFO",
       "count": 1
-    },
-    {
-      "keyword": "Louis Rossmann",
-      "count": 14
     },
     {
       "keyword": "Real Stories",
@@ -175,10 +187,6 @@
       "count": 1
     },
     {
-      "keyword": "AI",
-      "count": 18
-    },
-    {
       "keyword": "UFO, anomalous",
       "count": 1
     },
@@ -189,10 +197,6 @@
     {
       "keyword": "Louis Rossmann, AI",
       "count": 3
-    },
-    {
-      "keyword": "whistleblower",
-      "count": 1
     },
     {
       "keyword": "The Interview",
@@ -298,11 +302,11 @@
   "dailySummary": [
     {
       "date": "2026-12-09",
-      "videos": 24
+      "videos": 37
     },
     {
       "date": "2026-12-08",
-      "videos": 18
+      "videos": 10
     },
     {
       "date": "2026-12-07",
@@ -358,7 +362,7 @@
     },
     {
       "date": "2026-11-24",
-      "videos": 7
+      "videos": 6
     },
     {
       "date": "2026-11-23",
@@ -537,18 +541,42 @@
       "videos": 4
     },
     {
-      "date": "2026-10-10",
-      "videos": 3
-    },
-    {
       "date": "2026-08-15",
       "videos": 1
     }
   ],
   "topKeywordsWeek": [
     {
+      "keyword": "PBS NewsHour",
+      "matches": 6
+    },
+    {
+      "keyword": "AI",
+      "matches": 7
+    },
+    {
+      "keyword": "MS NOW",
+      "matches": 4
+    },
+    {
       "keyword": "Reuters",
-      "matches": 5
+      "matches": 6
+    },
+    {
+      "keyword": "Associated Press",
+      "matches": 7
+    },
+    {
+      "keyword": "Louis Rossmann",
+      "matches": 4
+    },
+    {
+      "keyword": "whistleblower",
+      "matches": 2
+    },
+    {
+      "keyword": "NOVA, AI",
+      "matches": 1
     },
     {
       "keyword": "AI, UAP",
@@ -563,24 +591,12 @@
       "matches": 4
     },
     {
-      "keyword": "PBS NewsHour",
-      "matches": 6
-    },
-    {
-      "keyword": "Associated Press",
-      "matches": 8
-    },
-    {
       "keyword": "Conan O'Brien",
       "matches": 6
     },
     {
       "keyword": "The Daily Show",
       "matches": 9
-    },
-    {
-      "keyword": "MS NOW",
-      "matches": 3
     },
     {
       "keyword": "MS NOW, AI",
@@ -593,10 +609,6 @@
     {
       "keyword": "AI, anomalous, UFO",
       "matches": 1
-    },
-    {
-      "keyword": "Louis Rossmann",
-      "matches": 3
     },
     {
       "keyword": "Real Stories",
@@ -615,10 +627,6 @@
       "matches": 1
     },
     {
-      "keyword": "AI",
-      "matches": 6
-    },
-    {
       "keyword": "UFO, anomalous",
       "matches": 1
     },
@@ -629,10 +637,6 @@
     {
       "keyword": "Louis Rossmann, AI",
       "matches": 2
-    },
-    {
-      "keyword": "whistleblower",
-      "matches": 1
     },
     {
       "keyword": "The Interview",
@@ -653,10 +657,6 @@
     {
       "keyword": "The Daily Show, testimony",
       "matches": 1
-    },
-    {
-      "keyword": "The Rest Is Science, AI",
-      "matches": 1
     }
   ],
   "mostViral48h": [
@@ -664,321 +664,361 @@
       "title": "Jon Stewart on Jensen Huang's Evasive Testimony & Chuck Schumer’s Teary Farewell | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "Nrv88V8p9XQ",
-      "viewsPerHour": 136085,
-      "views": 5890826,
-      "ageHours": 43.3
+      "viewsPerHour": 132590,
+      "views": 6004403,
+      "ageHours": 45.3
     },
     {
       "title": "AOC Wants a Senate Seat, Trump Wants a Nobel & Paul Anka Wants His Song Title Back | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "_Z7bidue5QM",
-      "viewsPerHour": 108552,
-      "views": 2204200,
-      "ageHours": 20.3
+      "viewsPerHour": 103943,
+      "views": 2318259,
+      "ageHours": 22.3
     },
     {
       "title": "Government Watchlist: Grace Kuhlenschmidt Reviews Team Trump’s Must-See TV | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "c3D3imklqdQ",
-      "viewsPerHour": 21643,
-      "views": 236119,
-      "ageHours": 10.9
+      "viewsPerHour": 20591,
+      "views": 265780,
+      "ageHours": 12.9
     },
     {
       "title": "Meredith Whittaker on Privacy & Challenging the Inevitability of AI | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "YUJCuBx9g94",
-      "viewsPerHour": 20574,
-      "views": 880816,
-      "ageHours": 42.8
+      "viewsPerHour": 20417,
+      "views": 914896,
+      "ageHours": 44.8
+    },
+    {
+      "title": "‘FREAKISHLY ABNORMAL’ things keep happening around Trump. Here's what doesn't add up.",
+      "channel": "MS NOW",
+      "videoId": "qD-9x687k6g",
+      "viewsPerHour": 15071,
+      "views": 35744,
+      "ageHours": 2.4
+    },
+    {
+      "title": "REVEALED: Kash Patel visits American ADVERSARY in 'incredibly unusual' move",
+      "channel": "MS NOW",
+      "videoId": "5Sw_LHLZLWw",
+      "viewsPerHour": 10180,
+      "views": 20766,
+      "ageHours": 2
     },
     {
       "title": "Stephen Root Finds the Fun in Florida from GTA VI to “It’s Florida, Man.” | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "Xs3HaWTtw3c",
-      "viewsPerHour": 9579,
-      "views": 180081,
-      "ageHours": 18.8
+      "viewsPerHour": 9530,
+      "views": 198208,
+      "ageHours": 20.8
     },
     {
       "title": "Jared Kushner Promised To Fix The VA. Now Veterans Are Dying.",
       "channel": "More Perfect Union",
       "videoId": "8dyCQvourQ4",
-      "viewsPerHour": 8077,
-      "views": 238699,
-      "ageHours": 29.6
-    },
-    {
-      "title": "A Fan Thinks This \"Star Wars\" Character Sounds Like Conan | Conan O'Brien Needs A Friend",
-      "channel": "Conan O'Brien",
-      "videoId": "5n_g6FCsNRI",
-      "viewsPerHour": 6298,
-      "views": 64846,
-      "ageHours": 10.3
+      "viewsPerHour": 8017,
+      "views": 252932,
+      "ageHours": 31.5
     },
     {
       "title": "Washington DC's ULTIMATE UFO Whistleblowers | Ancient Aliens",
       "channel": "History",
       "videoId": "SnaaRG-9YZE",
-      "viewsPerHour": 5813,
-      "views": 36588,
-      "ageHours": 6.3
+      "viewsPerHour": 6095,
+      "views": 50539,
+      "ageHours": 8.3
     },
     {
       "title": "Why Is This Massive Glacier Moving So Fast? | NOVA | PBS",
       "channel": "NOVA",
       "videoId": "FX2CdKsZk2s",
-      "viewsPerHour": 5679,
-      "views": 164672,
-      "ageHours": 29
+      "viewsPerHour": 5661,
+      "views": 175486,
+      "ageHours": 31
     },
     {
-      "title": "EXPLOSIVE Experiments Reveal Phenomenon | The Secret of Skinwalker Ranch",
-      "channel": "History",
-      "videoId": "M0Mvb8CqP1s",
-      "viewsPerHour": 4220,
-      "views": 119401,
-      "ageHours": 28.3
+      "title": "Did the First Anus Cause a Mass Extinction Event? | NOVA | PBS",
+      "channel": "NOVA",
+      "videoId": "cWc63BigIog",
+      "viewsPerHour": 5553,
+      "views": 33127,
+      "ageHours": 6
+    },
+    {
+      "title": "A Fan Thinks This \"Star Wars\" Character Sounds Like Conan | Conan O'Brien Needs A Friend",
+      "channel": "Conan O'Brien",
+      "videoId": "5n_g6FCsNRI",
+      "viewsPerHour": 5275,
+      "views": 64846,
+      "ageHours": 12.3
+    },
+    {
+      "title": "PBS News Hour live episode, Dec. 9, 2026",
+      "channel": "PBS NewsHour",
+      "videoId": "MtIvB78m9Gw",
+      "viewsPerHour": 5153,
+      "views": 17060,
+      "ageHours": 3.3
     },
     {
       "title": "Discovery Proves Existence of Money Pit! | The Curse of Oak Island",
       "channel": "History",
       "videoId": "wME5yrWUCl8",
-      "viewsPerHour": 3866,
-      "views": 24354,
-      "ageHours": 6.3
+      "viewsPerHour": 4122,
+      "views": 34202,
+      "ageHours": 8.3
+    },
+    {
+      "title": "EXPLOSIVE Experiments Reveal Phenomenon | The Secret of Skinwalker Ranch",
+      "channel": "History",
+      "videoId": "M0Mvb8CqP1s",
+      "viewsPerHour": 3989,
+      "views": 120840,
+      "ageHours": 30.3
+    },
+    {
+      "title": "Honda stops including fuse pullers & diagrams, louis doesn't pet the cat; which is worse?",
+      "channel": "Louis Rossmann",
+      "videoId": "QnqHZncoNys",
+      "viewsPerHour": 3380,
+      "views": 15014,
+      "ageHours": 4.4
     },
     {
       "title": "Desi Lydic & Grace Kuhlenschmidt Celebrate 30 F**king Years of TDS in the Field | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "sFe3Ws1Jhys",
-      "viewsPerHour": 2754,
-      "views": 124704,
-      "ageHours": 45.3
+      "viewsPerHour": 2676,
+      "views": 126547,
+      "ageHours": 47.3
     },
     {
       "title": "Something Unseen Stalks The Ranch | The Secret of Skinwalker Ranch (S2, E10) | Full Episode",
       "channel": "History",
       "videoId": "_8fEeXdG5wI",
-      "viewsPerHour": 2710,
-      "views": 65829,
-      "ageHours": 24.3
+      "viewsPerHour": 2592,
+      "views": 68151,
+      "ageHours": 26.3
     },
     {
       "title": "Lue Elizondo Drops a Truly BIZARRE Revelation",
       "channel": "Post Disclosure World",
       "videoId": "eL3fa2W483Q",
-      "viewsPerHour": 2541,
-      "views": 56295,
-      "ageHours": 22.2
+      "viewsPerHour": 2400,
+      "views": 57973,
+      "ageHours": 24.2
+    },
+    {
+      "title": "Marco Rubio calls Zelenskyy 'ungrateful' over his criticism of Trump",
+      "channel": "Associated Press",
+      "videoId": "aAJjkStnrjs",
+      "viewsPerHour": 2206,
+      "views": 6156,
+      "ageHours": 2.8
     },
     {
       "title": "The Singularity Is Here and Nobody Is in Control",
       "channel": "Chris Lehto",
       "videoId": "9nmVX8JvNP0",
-      "viewsPerHour": 2219,
-      "views": 13232,
-      "ageHours": 6
+      "viewsPerHour": 2156,
+      "views": 17170,
+      "ageHours": 8
+    },
+    {
+      "title": "Cousin of the man killed in New York subway attack says he 'cannot accept this'",
+      "channel": "Associated Press",
+      "videoId": "lTPcqTDii2A",
+      "viewsPerHour": 1055,
+      "views": 3721,
+      "ageHours": 3.5
     },
     {
       "title": "Flock camera destroyed: grand jury refused to indict. Wow...",
       "channel": "Louis Rossmann",
       "videoId": "kNX-ygoAZMs",
-      "viewsPerHour": 906,
+      "viewsPerHour": 841,
       "views": 23531,
-      "ageHours": 26
-    },
-    {
-      "title": "PBS News Hour live episode, Dec. 8, 2026",
-      "channel": "PBS NewsHour",
-      "videoId": "rWKciXxK-Fw",
-      "viewsPerHour": 700,
-      "views": 17784,
-      "ageHours": 25.4
-    },
-    {
-      "title": "WATCH LIVE: Senate considers continuing resolution to fund government and avoid shutdown",
-      "channel": "PBS NewsHour",
-      "videoId": "QqrNcazyWOA",
-      "viewsPerHour": 585,
-      "views": 5092,
-      "ageHours": 8.7
-    },
-    {
-      "title": "LIVE: SCOTUS hears challenge to Trump admin policy of deporting migrants",
-      "channel": "Reuters",
-      "videoId": "tMjtCnVMLL4",
-      "viewsPerHour": 536,
-      "views": 2928,
-      "ageHours": 5.5
+      "ageHours": 28
     },
     {
       "title": "The Attack on Pearl Harbor: America's Darkest Morning",
       "channel": "Real Stories",
       "videoId": "dZYMpG5E0oQ",
-      "viewsPerHour": 524,
-      "views": 14834,
-      "ageHours": 28.3
+      "viewsPerHour": 512,
+      "views": 15506,
+      "ageHours": 30.3
     },
     {
-      "title": "Trump emails Federal Reserve officials to call for lower interest rates",
-      "channel": "Associated Press",
-      "videoId": "H-NAhG7Tf10",
-      "viewsPerHour": 391,
-      "views": 2986,
-      "ageHours": 7.6
+      "title": "WATCH LIVE: Senate considers continuing resolution to fund government and avoid shutdown",
+      "channel": "PBS NewsHour",
+      "videoId": "QqrNcazyWOA",
+      "viewsPerHour": 476,
+      "views": 5092,
+      "ageHours": 10.7
     },
     {
-      "title": "Hegseth’s smokescreens come at a cost | MS NOW Highlights",
-      "channel": "MS NOW",
-      "videoId": "YnL6VdI1Gpk",
-      "viewsPerHour": 390,
-      "views": 4668,
-      "ageHours": 12
+      "title": "Houthis strike central Riyadh with direct hit on Saudi landmark",
+      "channel": "PBS NewsHour",
+      "videoId": "AFoiQz4N5qw",
+      "viewsPerHour": 405,
+      "views": 747,
+      "ageHours": 1.8
     },
     {
-      "title": "LIVE: Marco Rubio holds a year-end news conference",
-      "channel": "Associated Press",
-      "videoId": "o1b-qIeZa8o",
-      "viewsPerHour": 379,
-      "views": 3037,
-      "ageHours": 8
+      "title": "LIVE: SCOTUS hears challenge to Trump admin policy of deporting migrants",
+      "channel": "Reuters",
+      "videoId": "tMjtCnVMLL4",
+      "viewsPerHour": 392,
+      "views": 2928,
+      "ageHours": 7.5
     },
     {
       "title": "WATCH: ‘We have a duty’ to help working families, Pelosi says in farewell speech to House",
       "channel": "PBS NewsHour",
       "videoId": "894ktFUpnmI",
-      "viewsPerHour": 371,
+      "viewsPerHour": 340,
       "views": 8200,
-      "ageHours": 22.1
+      "ageHours": 24.1
+    },
+    {
+      "title": "Hegseth’s smokescreens come at a cost | MS NOW Highlights",
+      "channel": "MS NOW",
+      "videoId": "YnL6VdI1Gpk",
+      "viewsPerHour": 334,
+      "views": 4668,
+      "ageHours": 14
+    },
+    {
+      "title": "Trump emails Federal Reserve officials to call for lower interest rates",
+      "channel": "Associated Press",
+      "videoId": "H-NAhG7Tf10",
+      "viewsPerHour": 310,
+      "views": 2986,
+      "ageHours": 9.6
+    },
+    {
+      "title": "LIVE: Marco Rubio holds a year-end news conference",
+      "channel": "Associated Press",
+      "videoId": "o1b-qIeZa8o",
+      "viewsPerHour": 304,
+      "views": 3037,
+      "ageHours": 10
+    },
+    {
+      "title": "Why do you use quotes around the word whistleblower on X? Very triggering!",
+      "channel": "Inside The Black Vault",
+      "videoId": "rz08HnyFgAI",
+      "viewsPerHour": 196,
+      "views": 1003,
+      "ageHours": 5.1
     },
     {
       "title": "Listen LIVE: Supreme Court takes up religious liberty fight over at-home prayer",
       "channel": "The Hill",
       "videoId": "YtzFD0yxCGA",
-      "viewsPerHour": 228,
+      "viewsPerHour": 183,
       "views": 1859,
-      "ageHours": 8.2
+      "ageHours": 10.2
     },
     {
       "title": "LISTEN LIVE: Supreme Court hears religious liberty case involving Orthodox Jewish prayer group",
       "channel": "PBS NewsHour",
       "videoId": "CPv5RA0MYQc",
-      "viewsPerHour": 222,
+      "viewsPerHour": 175,
       "views": 1644,
-      "ageHours": 7.4
-    },
-    {
-      "title": "Epstein Files Transparency Acts: Timeline of MAJOR events | MS NOW Re:View",
-      "channel": "MS NOW",
-      "videoId": "lz3p8MNwSw0",
-      "viewsPerHour": 214,
-      "views": 5311,
-      "ageHours": 24.8
-    },
-    {
-      "title": "LIVE: Marco Rubio holds year-end press conference amid 2028 speculation",
-      "channel": "MS NOW",
-      "videoId": "qbT8sXxKtAI",
-      "viewsPerHour": 195,
-      "views": 2235,
-      "ageHours": 11.5
-    },
-    {
-      "title": "Why AOC’s Senate bid and Pelosi’s exit signal a Democratic LEADERSHIP SHIFT",
-      "channel": "MS NOW",
-      "videoId": "bG9PV5GRKxE",
-      "viewsPerHour": 180,
-      "views": 2188,
-      "ageHours": 12.2
+      "ageHours": 9.4
     },
     {
       "title": "Zooey Deschanel | The Three Questions with Andy Richter",
       "channel": "Conan O'Brien",
       "videoId": "hhjW4PhSxOk",
-      "viewsPerHour": 179,
+      "viewsPerHour": 169,
       "views": 5781,
-      "ageHours": 32.3
+      "ageHours": 34.3
+    },
+    {
+      "title": "LIVE: Marco Rubio holds year-end press conference amid 2028 speculation",
+      "channel": "MS NOW",
+      "videoId": "qbT8sXxKtAI",
+      "viewsPerHour": 166,
+      "views": 2235,
+      "ageHours": 13.5
+    },
+    {
+      "title": "Why AOC’s Senate bid and Pelosi’s exit signal a Democratic LEADERSHIP SHIFT",
+      "channel": "MS NOW",
+      "videoId": "bG9PV5GRKxE",
+      "viewsPerHour": 154,
+      "views": 2188,
+      "ageHours": 14.2
     },
     {
       "title": "Remember the why': Former House Speaker Nancy Pelosi delivers farewell address",
       "channel": "Associated Press",
       "videoId": "TVJWJSHj0OY",
-      "viewsPerHour": 130,
+      "viewsPerHour": 113,
       "views": 1731,
-      "ageHours": 13.3
+      "ageHours": 15.3
     },
     {
-      "title": "LIVE: Officials give an update on cartel drug-trafficking probe",
+      "title": "Israel leadership showdown, Riyadh struck, Fed raises rates | Reuters World News",
       "channel": "Reuters",
-      "videoId": "vK-HHnenlho",
-      "viewsPerHour": 54,
-      "views": 1361,
-      "ageHours": 25
+      "videoId": "DlzV-Kfh-po",
+      "viewsPerHour": 106,
+      "views": 300,
+      "ageHours": 2.8
+    },
+    {
+      "title": "News Wrap: Russian strikes target Ukrainian facilities producing drones and missile fuel",
+      "channel": "PBS NewsHour",
+      "videoId": "e3yacPDseHc",
+      "viewsPerHour": 89,
+      "views": 155,
+      "ageHours": 1.7
     },
     {
       "title": "AOC Senate bid reshapes Democratic early plans for presidency | Reuters World News",
       "channel": "Reuters",
       "videoId": "CZNm3CoSoKU",
-      "viewsPerHour": 50,
-      "views": 595,
-      "ageHours": 12
-    },
-    {
-      "title": "LIVE: Mamdani attends a ‘Tax the Rich’ rally in New York",
-      "channel": "Associated Press",
-      "videoId": "4oYmxrQERM8",
       "viewsPerHour": 42,
-      "views": 1012,
-      "ageHours": 24.1
+      "views": 595,
+      "ageHours": 14
     },
     {
-      "title": "Chuck Schumer says AOC would 'make a great senator'",
-      "channel": "Associated Press",
-      "videoId": "CVOuaQp9S9g",
-      "viewsPerHour": 33,
-      "views": 832,
-      "ageHours": 24.9
+      "title": "LIVE: Arsenal and Real Madrid hold post-match press conferences",
+      "channel": "Reuters",
+      "videoId": "8JjA44D8PwM",
+      "viewsPerHour": 26,
+      "views": 58,
+      "ageHours": 2.3
     },
     {
       "title": "Fed rates, Nvidia earning and Anthropic's AI crackdown | Morning Bid",
       "channel": "Reuters",
       "videoId": "95xZUBfNsQ8",
-      "viewsPerHour": 18,
+      "viewsPerHour": 16,
       "views": 226,
-      "ageHours": 12.3
+      "ageHours": 14.3
+    },
+    {
+      "title": "DOJ accuses Chinese CEO of conspiring to smuggle Nvidia chips for Megaspeed",
+      "channel": "The Hill",
+      "videoId": "-YcMBPkgAP8",
+      "viewsPerHour": 11,
+      "views": 20,
+      "ageHours": 1.8
     },
     {
       "title": "LIVE: Secretary of State Marco Rubio holds an end-of-year news conference",
       "channel": "Reuters",
       "videoId": "KNklqwzOsvY",
-      "viewsPerHour": 11,
+      "viewsPerHour": 8,
       "views": 63,
-      "ageHours": 5.7
-    },
-    {
-      "title": "How a Supreme Court case could make it harder to register to vote",
-      "channel": "PBS NewsHour",
-      "videoId": "qBrrESit_qk",
-      "viewsPerHour": 6,
-      "views": 152,
-      "ageHours": 23.6
-    },
-    {
-      "title": "Frank Miller, creator of ‘Sin City’ and ‘300,' dies at 69",
-      "channel": "Associated Press",
-      "videoId": "2KGMeMqrDFQ",
-      "viewsPerHour": 6,
-      "views": 145,
-      "ageHours": 23.9
-    },
-    {
-      "title": "Why the cost of building new homes continues to surge",
-      "channel": "PBS NewsHour",
-      "videoId": "_y1UV-ejpSs",
-      "viewsPerHour": 5,
-      "views": 109,
-      "ageHours": 23.6
+      "ageHours": 7.7
     },
     {
       "title": "The Exchange: Why cheaper coffee won't reach your cup",
@@ -986,7 +1026,7 @@
       "videoId": "HCqLWZytTHw",
       "viewsPerHour": 4,
       "views": 56,
-      "ageHours": 12.6
+      "ageHours": 14.6
     },
     {
       "title": "LIVE: Fed Chair Kevin Warsh speaks after interest rate decision meeting",
@@ -994,7 +1034,7 @@
       "videoId": "bc1lWcdG8hg",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 13.2
+      "ageHours": 15.2
     }
   ]
 }
