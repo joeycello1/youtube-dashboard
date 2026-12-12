@@ -1,12 +1,20 @@
 {
   "videosPerChannel": [
     {
+      "channel": "Jeremy Corbell",
+      "count": 8
+    },
+    {
+      "channel": "Reuters",
+      "count": 7
+    },
+    {
       "channel": "MS NOW",
       "count": 4
     },
     {
-      "channel": "Reuters",
-      "count": 5
+      "channel": "Associated Press",
+      "count": 6
     },
     {
       "channel": "Post Disclosure World",
@@ -15,10 +23,6 @@
     {
       "channel": "PBS NewsHour",
       "count": 5
-    },
-    {
-      "channel": "Associated Press",
-      "count": 4
     },
     {
       "channel": "History",
@@ -85,10 +89,6 @@
       "count": 8
     },
     {
-      "channel": "Jeremy Corbell",
-      "count": 6
-    },
-    {
       "channel": "Project Unity",
       "count": 4
     },
@@ -103,16 +103,28 @@
   ],
   "keywordFrequency": [
     {
+      "keyword": "Corbell, George Knapp, testimony, UAP, UFO",
+      "count": 1
+    },
+    {
+      "keyword": "Corbell, anomalous, George Knapp, UAP, whistleblower",
+      "count": 4
+    },
+    {
+      "keyword": "Reuters",
+      "count": 6
+    },
+    {
       "keyword": "MS NOW",
       "count": 3
     },
     {
-      "keyword": "Reuters, AI",
-      "count": 1
+      "keyword": "Associated Press",
+      "count": 6
     },
     {
-      "keyword": "Reuters",
-      "count": 4
+      "keyword": "Reuters, AI",
+      "count": 1
     },
     {
       "keyword": "UAP, UFO, whistleblower",
@@ -125,10 +137,6 @@
     {
       "keyword": "PBS NewsHour, AI, artificial intelligence",
       "count": 1
-    },
-    {
-      "keyword": "Associated Press",
-      "count": 4
     },
     {
       "keyword": "UFO",
@@ -217,10 +225,6 @@
     {
       "keyword": "The Interview",
       "count": 8
-    },
-    {
-      "keyword": "Corbell, anomalous, George Knapp, UAP, whistleblower",
-      "count": 3
     },
     {
       "keyword": "Corbell, testimony, George Knapp, UAP, UFO",
@@ -314,11 +318,11 @@
   "dailySummary": [
     {
       "date": "2026-12-12",
-      "videos": 2
+      "videos": 9
     },
     {
       "date": "2026-12-11",
-      "videos": 30
+      "videos": 29
     },
     {
       "date": "2026-12-10",
@@ -563,16 +567,28 @@
   ],
   "topKeywordsWeek": [
     {
-      "keyword": "MS NOW",
-      "matches": 3
+      "keyword": "Corbell, George Knapp, testimony, UAP, UFO",
+      "matches": 1
     },
     {
-      "keyword": "Reuters, AI",
+      "keyword": "Corbell, anomalous, George Knapp, UAP, whistleblower",
       "matches": 1
     },
     {
       "keyword": "Reuters",
-      "matches": 4
+      "matches": 6
+    },
+    {
+      "keyword": "MS NOW",
+      "matches": 3
+    },
+    {
+      "keyword": "Associated Press",
+      "matches": 6
+    },
+    {
+      "keyword": "Reuters, AI",
+      "matches": 1
     },
     {
       "keyword": "UAP, UFO, whistleblower",
@@ -585,10 +601,6 @@
     {
       "keyword": "PBS NewsHour, AI, artificial intelligence",
       "matches": 1
-    },
-    {
-      "keyword": "Associated Press",
-      "matches": 4
     },
     {
       "keyword": "UFO",
@@ -684,281 +696,321 @@
       "title": "Honorary FBI Agent Trump Hosts a Hanukkah Party & Kosta Tackles Lobster Salad-Gate | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "8xRXalELMMc",
-      "viewsPerHour": 55319,
-      "views": 1787594,
-      "ageHours": 32.3
-    },
-    {
-      "title": "Luxury Advent Calendars & Illiterate AI Toys? Lewis Black on Crappy Holiday Gifts | The Daily Show",
-      "channel": "The Daily Show",
-      "videoId": "QiG675JihkI",
-      "viewsPerHour": 19729,
-      "views": 925368,
-      "ageHours": 46.9
+      "viewsPerHour": 52615,
+      "views": 1805877,
+      "ageHours": 34.3
     },
     {
       "title": "Closed Strait, Open Hearts: This Christmas, Give Your Family the Gift of Luxury | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "kmfaMnN2hiI",
-      "viewsPerHour": 16994,
-      "views": 389996,
-      "ageHours": 22.9
+      "viewsPerHour": 15891,
+      "views": 396595,
+      "ageHours": 25
     },
     {
       "title": "Ready Player One' Author Opens up About Aliens - Ernest Cline | ep. 109",
       "channel": "Area 52",
       "videoId": "hcaZQfwtezA",
-      "viewsPerHour": 12497,
-      "views": 228639,
-      "ageHours": 18.3
+      "viewsPerHour": 11779,
+      "views": 239168,
+      "ageHours": 20.3
     },
     {
       "title": "I Went To A Prediction Market Conference. Here’s Who’s Betting Against You.",
       "channel": "More Perfect Union",
       "videoId": "jtihDJwjrq4",
-      "viewsPerHour": 10262,
-      "views": 183992,
-      "ageHours": 17.9
+      "viewsPerHour": 9519,
+      "views": 189779,
+      "ageHours": 19.9
     },
     {
       "title": "Underground Anomaly Reveals Man Made Structure | The Curse of Oak Island",
       "channel": "History",
       "videoId": "Q-r1rEid0S0",
-      "viewsPerHour": 9770,
-      "views": 159226,
-      "ageHours": 16.3
+      "viewsPerHour": 8979,
+      "views": 164370,
+      "ageHours": 18.3
     },
     {
       "title": "Are We Evolving Through Extraterrestrial Technology? *Marathon* | Ancient Aliens",
       "channel": "History",
       "videoId": "sSRGpLuHKh4",
-      "viewsPerHour": 5320,
-      "views": 81418,
-      "ageHours": 15.3
+      "viewsPerHour": 4817,
+      "views": 83395,
+      "ageHours": 17.3
     },
     {
       "title": "Jim Morrison on Defying Death to Process Grief in “Everest: The Other Side” | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "0itufpE3FXg",
-      "viewsPerHour": 4380,
-      "views": 134943,
-      "ageHours": 30.8
+      "viewsPerHour": 4157,
+      "views": 136400,
+      "ageHours": 32.8
+    },
+    {
+      "title": "Wisdom, believed to be the world's oldest wild bird, is spotted on a Hawaiian island",
+      "channel": "Associated Press",
+      "videoId": "8m88OkEO7Go",
+      "viewsPerHour": 3222,
+      "views": 33211,
+      "ageHours": 10.3
+    },
+    {
+      "title": "A FINAL INTERVIEW WITH JOHN LEAR: Aliens Created Us & the Secrets Beneath Area 51",
+      "channel": "Jeremy Corbell",
+      "videoId": "VhTLNtXspks",
+      "viewsPerHour": 3080,
+      "views": 16362,
+      "ageHours": 5.3
     },
     {
       "title": "Jeremy Corbell Makes an EXPLOSIVE UFO PREDICTION",
       "channel": "Post Disclosure World",
       "videoId": "DsS6EUQMvlE",
-      "viewsPerHour": 3078,
-      "views": 114310,
-      "ageHours": 37.1
+      "viewsPerHour": 2943,
+      "views": 115191,
+      "ageHours": 39.1
+    },
+    {
+      "title": "Mississippi approves new House and Senate maps to boost Republican seats",
+      "channel": "Associated Press",
+      "videoId": "1AzfzFOA2z4",
+      "viewsPerHour": 2911,
+      "views": 33609,
+      "ageHours": 11.5
     },
     {
       "title": "Jay Stratton Drops a Truly BIZARRE Revelation",
       "channel": "Post Disclosure World",
       "videoId": "J6o6D542-bw",
-      "viewsPerHour": 2248,
-      "views": 26299,
-      "ageHours": 11.7
+      "viewsPerHour": 2005,
+      "views": 27481,
+      "ageHours": 13.7
     },
     {
       "title": "Google search is dead, it can't tell AI garbage from real results even when they're labeled",
       "channel": "Louis Rossmann",
       "videoId": "IcZkouOcji4",
-      "viewsPerHour": 1709,
+      "viewsPerHour": 1627,
       "views": 68385,
-      "ageHours": 40
+      "ageHours": 42
     },
     {
       "title": "PBS News Hour live episode, Dec. 11, 2026",
       "channel": "PBS NewsHour",
       "videoId": "wgepAbjokH0",
-      "viewsPerHour": 1394,
+      "viewsPerHour": 1208,
       "views": 18220,
-      "ageHours": 13.1
+      "ageHours": 15.1
+    },
+    {
+      "title": "\"THEY MADE US\"",
+      "channel": "Jeremy Corbell",
+      "videoId": "Cca7MjP3Hqo",
+      "viewsPerHour": 937,
+      "views": 6728,
+      "ageHours": 7.2
     },
     {
       "title": "We're in the Singularity. What Does That Actually Mean?",
       "channel": "Chris Lehto",
       "videoId": "frQ8i_hfsx4",
-      "viewsPerHour": 831,
-      "views": 15825,
-      "ageHours": 19
-    },
-    {
-      "title": "Sen. Kelly: ‘Trump & Hegseth aren’t going to SHUT ME UP!’",
-      "channel": "MS NOW",
-      "videoId": "FNq6UzwOVuA",
-      "viewsPerHour": 771,
-      "views": 4928,
-      "ageHours": 6.4
+      "viewsPerHour": 764,
+      "views": 16088,
+      "ageHours": 21.1
     },
     {
       "title": "The Weird Reason Why Ice Is So Slippery | What the Physics?!",
       "channel": "NOVA",
       "videoId": "J3OYZdd5JvQ",
-      "viewsPerHour": 707,
-      "views": 26726,
-      "ageHours": 37.8
+      "viewsPerHour": 677,
+      "views": 26963,
+      "ageHours": 39.8
+    },
+    {
+      "title": "Sen. Kelly: ‘Trump & Hegseth aren’t going to SHUT ME UP!’",
+      "channel": "MS NOW",
+      "videoId": "FNq6UzwOVuA",
+      "viewsPerHour": 587,
+      "views": 4928,
+      "ageHours": 8.4
     },
     {
       "title": "Can Avengers: Doomsday Top Marvel's Best? | Bley's Arcade",
       "channel": "Conan O'Brien",
       "videoId": "_lwfeiTxKiM",
-      "viewsPerHour": 509,
+      "viewsPerHour": 467,
       "views": 11345,
-      "ageHours": 22.3
+      "ageHours": 24.3
+    },
+    {
+      "title": "19-year-old man kills 1 person in a shooting outside a Milwaukee mosque",
+      "channel": "Associated Press",
+      "videoId": "XLGpcvliLek",
+      "viewsPerHour": 438,
+      "views": 5639,
+      "ageHours": 12.9
     },
     {
       "title": "WATCH LIVE: Senate expected to vote on continuing resolution to avoid shutdown",
       "channel": "PBS NewsHour",
       "videoId": "2v8icom3aeE",
-      "viewsPerHour": 416,
+      "viewsPerHour": 379,
       "views": 8534,
-      "ageHours": 20.5
+      "ageHours": 22.5
+    },
+    {
+      "title": "CBD users stock up as US hemp industry faces uncertain future",
+      "channel": "Reuters",
+      "videoId": "wmiKhEa5XFQ",
+      "viewsPerHour": 362,
+      "views": 4339,
+      "ageHours": 12
+    },
+    {
+      "title": "A weakened Trump looks for a win at the G20",
+      "channel": "Reuters",
+      "videoId": "lL6fnvRMktU",
+      "viewsPerHour": 338,
+      "views": 2468,
+      "ageHours": 7.3
     },
     {
       "title": "Punch, the orphaned monkey in Japan that moved many worldwide, has died",
       "channel": "Associated Press",
       "videoId": "I_g3ZyrPMvw",
-      "viewsPerHour": 324,
+      "viewsPerHour": 295,
       "views": 6648,
-      "ageHours": 20.5
+      "ageHours": 22.6
     },
     {
       "title": "A Very Merry White Elephant With Conan & The Chill Chums | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "9Hl5PPdIfAo",
-      "viewsPerHour": 239,
+      "viewsPerHour": 228,
       "views": 10328,
-      "ageHours": 43.3
+      "ageHours": 45.3
     },
     {
       "title": "Fighting the DMCA for 24 hours across the country PART 1",
       "channel": "Louis Rossmann",
       "videoId": "90qJZxcg2M0",
-      "viewsPerHour": 238,
+      "viewsPerHour": 225,
       "views": 8304,
-      "ageHours": 34.9
+      "ageHours": 36.9
     },
     {
       "title": "BUT WAIT, THERE'S MORE! Fighting the DMCA for 24 hours across the country PART 3",
       "channel": "Louis Rossmann",
       "videoId": "olQycfl4osM",
-      "viewsPerHour": 237,
+      "viewsPerHour": 224,
       "views": 8266,
-      "ageHours": 34.8
+      "ageHours": 36.8
     },
     {
       "title": "MORE Fighting the DMCA for 24 hours across the country PART 2",
       "channel": "Louis Rossmann",
       "videoId": "TcdzjpsMqXM",
-      "viewsPerHour": 209,
+      "viewsPerHour": 197,
       "views": 7270,
-      "ageHours": 34.8
+      "ageHours": 36.8
     },
     {
       "title": "Anthony Joshua: The Road To Redemption | Powerful Boxing Documentary",
       "channel": "Real Stories",
       "videoId": "RTkWYVTMEHk",
-      "viewsPerHour": 199,
-      "views": 8224,
-      "ageHours": 41.3
+      "viewsPerHour": 191,
+      "views": 8283,
+      "ageHours": 43.3
     },
     {
       "title": "LIVE: Senate expected to vote on continuing resolution to avoid shutdown",
       "channel": "Reuters",
       "videoId": "cpeOHyCVz44",
-      "viewsPerHour": 133,
+      "viewsPerHour": 120,
       "views": 2536,
-      "ageHours": 19
+      "ageHours": 21.1
     },
     {
       "title": "Maryland Gov. Wes Moore declares a State of Emergency over cyberattacks",
       "channel": "Associated Press",
       "videoId": "BaU6OYNnTyY",
-      "viewsPerHour": 102,
+      "viewsPerHour": 88,
       "views": 1334,
-      "ageHours": 13.1
+      "ageHours": 15.1
     },
     {
       "title": "Timothy Olyphant's New Podcast Idea: \"What Happened There?\" | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "7RfUyaoSEks",
-      "viewsPerHour": 71,
+      "viewsPerHour": 64,
       "views": 1364,
-      "ageHours": 19.3
-    },
-    {
-      "title": "LIVE: Barack Obama delivers a keynote speech at Democracy Forum in Chicago",
-      "channel": "Associated Press",
-      "videoId": "wUKp9vhgzno",
-      "viewsPerHour": 56,
-      "views": 1347,
-      "ageHours": 24.3
-    },
-    {
-      "title": "The Last Word with Lawrence O'Donnell - Dec. 11 | Audio Only",
-      "channel": "MS NOW",
-      "videoId": "zccyWznx4IY",
-      "viewsPerHour": 52,
-      "views": 301,
-      "ageHours": 5.7
+      "ageHours": 21.3
     },
     {
       "title": "1933 Magenta, Italy UFO Crash & W26 Global Disclosure - Roberto Pinotti",
       "channel": "Disclosure Team",
       "videoId": "bN6SvHOSELI",
-      "viewsPerHour": 48,
-      "views": 1731,
-      "ageHours": 36.3
+      "viewsPerHour": 45,
+      "views": 1732,
+      "ageHours": 38.3
+    },
+    {
+      "title": "The Last Word with Lawrence O'Donnell - Dec. 11 | Audio Only",
+      "channel": "MS NOW",
+      "videoId": "zccyWznx4IY",
+      "viewsPerHour": 39,
+      "views": 301,
+      "ageHours": 7.8
     },
     {
       "title": "Legendary broadcaster Diane Rehm opens up about her decision to die on her own terms",
       "channel": "MS NOW",
       "videoId": "KXj193QCU-o",
-      "viewsPerHour": 43,
+      "viewsPerHour": 38,
       "views": 767,
-      "ageHours": 18
+      "ageHours": 20
     },
     {
       "title": "Expert: AI is ‘totally reshaping’ medicine",
       "channel": "MS NOW",
       "videoId": "ZPMSAwflTjQ",
-      "viewsPerHour": 30,
+      "viewsPerHour": 27,
       "views": 533,
-      "ageHours": 17.9
+      "ageHours": 19.9
     },
     {
       "title": "Zelenskyy says he's 'afraid' of the outcome of France's presidential election",
       "channel": "Associated Press",
       "videoId": "u_qksMTI0iE",
-      "viewsPerHour": 26,
+      "viewsPerHour": 22,
       "views": 321,
-      "ageHours": 12.5
+      "ageHours": 14.5
     },
     {
       "title": "India brings in elephant to hunt for escaped tiger",
       "channel": "Reuters",
       "videoId": "-14PK93xWMM",
-      "viewsPerHour": 17,
+      "viewsPerHour": 16,
       "views": 322,
-      "ageHours": 18.8
+      "ageHours": 20.8
     },
     {
       "title": "Safety needs to catch up': Microsoft president urges action on AI risks",
       "channel": "PBS NewsHour",
       "videoId": "7jFHaFSqKZQ",
-      "viewsPerHour": 14,
+      "viewsPerHour": 12,
       "views": 163,
-      "ageHours": 11.8
+      "ageHours": 13.8
     },
     {
       "title": "What's at stake for the world's major economies at the G20 summit",
       "channel": "PBS NewsHour",
       "videoId": "r7LkiIavsz0",
-      "viewsPerHour": 11,
+      "viewsPerHour": 9,
       "views": 128,
-      "ageHours": 11.8
+      "ageHours": 13.8
     },
     {
       "title": "West Bank Palestinians, settlers greet Israel's new government with hope and fear",
@@ -966,7 +1018,7 @@
       "videoId": "zKEw8lT6BbE",
       "viewsPerHour": 1,
       "views": 13,
-      "ageHours": 11.7
+      "ageHours": 13.7
     },
     {
       "title": "Heating bills top Americans' holiday spending worry list, says poll",
@@ -974,15 +1026,15 @@
       "videoId": "ruJYZ91enXI",
       "viewsPerHour": 1,
       "views": 13,
-      "ageHours": 11.7
+      "ageHours": 13.7
     },
     {
       "title": "Obama says AI has the potential to 'upend our society'",
       "channel": "Reuters",
       "videoId": "zCQIrdS0zX0",
-      "viewsPerHour": 1,
+      "viewsPerHour": 0,
       "views": 6,
-      "ageHours": 11.5
+      "ageHours": 13.5
     },
     {
       "title": "WATCH LIVE: Obama hosts Democracy Forum, with Texas Sen.-elect James Talarico in conversation",
@@ -990,7 +1042,7 @@
       "videoId": "JHQxdKr_5oE",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 17.8
+      "ageHours": 19.8
     }
   ]
 }
