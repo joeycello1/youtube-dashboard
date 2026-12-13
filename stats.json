@@ -2,15 +2,31 @@
   "videosPerChannel": [
     {
       "channel": "MS NOW",
-      "count": 4
+      "count": 7
     },
     {
-      "channel": "History",
-      "count": 49
+      "channel": "Associated Press",
+      "count": 5
+    },
+    {
+      "channel": "Post Disclosure World",
+      "count": 25
     },
     {
       "channel": "Reuters",
       "count": 8
+    },
+    {
+      "channel": "PBS NewsHour",
+      "count": 1
+    },
+    {
+      "channel": "Real Stories",
+      "count": 44
+    },
+    {
+      "channel": "History",
+      "count": 49
     },
     {
       "channel": "Inside The Black Vault",
@@ -27,18 +43,6 @@
     {
       "channel": "Jeremy Corbell",
       "count": 8
-    },
-    {
-      "channel": "Associated Press",
-      "count": 5
-    },
-    {
-      "channel": "Post Disclosure World",
-      "count": 24
-    },
-    {
-      "channel": "PBS NewsHour",
-      "count": 3
     },
     {
       "channel": "More Perfect Union",
@@ -67,10 +71,6 @@
     {
       "channel": "NOVA",
       "count": 23
-    },
-    {
-      "channel": "Real Stories",
-      "count": 43
     },
     {
       "channel": "The Rest Is Science",
@@ -104,19 +104,35 @@
   "keywordFrequency": [
     {
       "keyword": "MS NOW",
-      "count": 4
+      "count": 7
+    },
+    {
+      "keyword": "Associated Press",
+      "count": 5
+    },
+    {
+      "keyword": "UAP, UFO",
+      "count": 3
+    },
+    {
+      "keyword": "Reuters",
+      "count": 7
+    },
+    {
+      "keyword": "PBS NewsHour",
+      "count": 1
+    },
+    {
+      "keyword": "Real Stories",
+      "count": 43
     },
     {
       "keyword": "UFO",
       "count": 55
     },
     {
-      "keyword": "Reuters",
-      "count": 6
-    },
-    {
       "keyword": "Reuters, AI",
-      "count": 2
+      "count": 1
     },
     {
       "keyword": "UFO, anomalous, FOIA, UAP",
@@ -139,19 +155,7 @@
       "count": 4
     },
     {
-      "keyword": "Associated Press",
-      "count": 5
-    },
-    {
       "keyword": "UAP, UFO, whistleblower",
-      "count": 1
-    },
-    {
-      "keyword": "PBS NewsHour",
-      "count": 2
-    },
-    {
-      "keyword": "PBS NewsHour, AI, artificial intelligence",
       "count": 1
     },
     {
@@ -189,10 +193,6 @@
     {
       "keyword": "Louis Rossmann, AI",
       "count": 4
-    },
-    {
-      "keyword": "Real Stories",
-      "count": 42
     },
     {
       "keyword": "Corbell, testimony, UFO",
@@ -279,10 +279,6 @@
       "count": 1
     },
     {
-      "keyword": "UAP, UFO",
-      "count": 2
-    },
-    {
       "keyword": "Real Stories, NOVA",
       "count": 1
     },
@@ -318,11 +314,11 @@
   "dailySummary": [
     {
       "date": "2026-12-12",
-      "videos": 18
+      "videos": 29
     },
     {
       "date": "2026-12-11",
-      "videos": 22
+      "videos": 14
     },
     {
       "date": "2026-12-10",
@@ -564,6 +560,26 @@
   "topKeywordsWeek": [
     {
       "keyword": "MS NOW",
+      "matches": 7
+    },
+    {
+      "keyword": "Associated Press",
+      "matches": 5
+    },
+    {
+      "keyword": "UAP, UFO",
+      "matches": 1
+    },
+    {
+      "keyword": "Reuters",
+      "matches": 7
+    },
+    {
+      "keyword": "PBS NewsHour",
+      "matches": 1
+    },
+    {
+      "keyword": "Real Stories",
       "matches": 4
     },
     {
@@ -571,12 +587,8 @@
       "matches": 7
     },
     {
-      "keyword": "Reuters",
-      "matches": 6
-    },
-    {
       "keyword": "Reuters, AI",
-      "matches": 2
+      "matches": 1
     },
     {
       "keyword": "UFO, anomalous, FOIA, UAP",
@@ -599,19 +611,7 @@
       "matches": 1
     },
     {
-      "keyword": "Associated Press",
-      "matches": 5
-    },
-    {
       "keyword": "UAP, UFO, whistleblower",
-      "matches": 1
-    },
-    {
-      "keyword": "PBS NewsHour",
-      "matches": 2
-    },
-    {
-      "keyword": "PBS NewsHour, AI, artificial intelligence",
       "matches": 1
     },
     {
@@ -651,10 +651,6 @@
       "matches": 1
     },
     {
-      "keyword": "Real Stories",
-      "matches": 3
-    },
-    {
       "keyword": "Corbell, testimony, UFO",
       "matches": 1
     },
@@ -692,321 +688,321 @@
       "title": "Honorary FBI Agent Trump Hosts a Hanukkah Party & Kosta Tackles Lobster Salad-Gate | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "8xRXalELMMc",
-      "viewsPerHour": 44534,
-      "views": 1972770,
-      "ageHours": 44.3
+      "viewsPerHour": 43235,
+      "views": 2004317,
+      "ageHours": 46.4
     },
     {
       "title": "Jon Stewart and The News Team on AOC's Senate Run, Lobster Salad-Gate & the AI Race | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "P-Ku8dZ9vpY",
-      "viewsPerHour": 31268,
-      "views": 290173,
-      "ageHours": 9.3
+      "viewsPerHour": 29825,
+      "views": 338241,
+      "ageHours": 11.3
     },
     {
       "title": "Closed Strait, Open Hearts: This Christmas, Give Your Family the Gift of Luxury | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "kmfaMnN2hiI",
-      "viewsPerHour": 12257,
-      "views": 428173,
-      "ageHours": 34.9
+      "viewsPerHour": 11705,
+      "views": 433000,
+      "ageHours": 37
     },
     {
       "title": "Ready Player One' Author Opens up About Aliens - Ernest Cline | ep. 109",
       "channel": "Area 52",
       "videoId": "hcaZQfwtezA",
-      "viewsPerHour": 9199,
-      "views": 278539,
-      "ageHours": 30.3
+      "viewsPerHour": 8790,
+      "views": 284257,
+      "ageHours": 32.3
     },
     {
       "title": "I Went To A Prediction Market Conference. Here’s Who’s Betting Against You.",
       "channel": "More Perfect Union",
       "videoId": "jtihDJwjrq4",
-      "viewsPerHour": 8230,
-      "views": 246185,
-      "ageHours": 29.9
+      "viewsPerHour": 8003,
+      "views": 255900,
+      "ageHours": 32
+    },
+    {
+      "title": "Survivors describe Serbian explosives factory blasts hitting their homes",
+      "channel": "Reuters",
+      "videoId": "IjXQ56QLErs",
+      "viewsPerHour": 7042,
+      "views": 34121,
+      "ageHours": 4.8
+    },
+    {
+      "title": "Aerial video shows damage in Serbia after an explosion kills at least 11",
+      "channel": "Associated Press",
+      "videoId": "Ed-Iw8g8jdQ",
+      "viewsPerHour": 6714,
+      "views": 18185,
+      "ageHours": 2.7
     },
     {
       "title": "Underground Anomaly Reveals Man Made Structure | The Curse of Oak Island",
       "channel": "History",
       "videoId": "Q-r1rEid0S0",
-      "viewsPerHour": 6906,
-      "views": 195322,
-      "ageHours": 28.3
+      "viewsPerHour": 6579,
+      "views": 199632,
+      "ageHours": 30.3
     },
     {
       "title": "A FINAL INTERVIEW WITH JOHN LEAR: Aliens Created Us & the Secrets Beneath Area 51",
       "channel": "Jeremy Corbell",
       "videoId": "VhTLNtXspks",
-      "viewsPerHour": 3554,
-      "views": 54336,
-      "ageHours": 15.3
+      "viewsPerHour": 3458,
+      "views": 59995,
+      "ageHours": 17.3
     },
     {
       "title": "Jim Morrison on Defying Death to Process Grief in “Everest: The Other Side” | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "0itufpE3FXg",
-      "viewsPerHour": 3445,
-      "views": 147412,
-      "ageHours": 42.8
+      "viewsPerHour": 3332,
+      "views": 149450,
+      "ageHours": 44.9
     },
     {
       "title": "Are We Evolving Through Extraterrestrial Technology? *Marathon* | Ancient Aliens",
       "channel": "History",
       "videoId": "sSRGpLuHKh4",
-      "viewsPerHour": 3263,
-      "views": 89046,
-      "ageHours": 27.3
+      "viewsPerHour": 3062,
+      "views": 89869,
+      "ageHours": 29.3
+    },
+    {
+      "title": "GOP Senator SLAMS Hegseth on her way out: He’s ‘HOLLOWING OUT’ the Pentagon",
+      "channel": "MS NOW",
+      "videoId": "Y2W79uuNTEU",
+      "viewsPerHour": 3000,
+      "views": 10036,
+      "ageHours": 3.3
+    },
+    {
+      "title": "White House UAP Advisor Drops UFO BOMBSHELL",
+      "channel": "Post Disclosure World",
+      "videoId": "Uz12IkRYKO8",
+      "viewsPerHour": 2005,
+      "views": 5697,
+      "ageHours": 2.8
     },
     {
       "title": "America's First Alien Abduction | Ancient Aliens",
       "channel": "History",
       "videoId": "H09_SQxN5BI",
-      "viewsPerHour": 2116,
-      "views": 13306,
-      "ageHours": 6.3
+      "viewsPerHour": 1940,
+      "views": 16194,
+      "ageHours": 8.3
+    },
+    {
+      "title": "WATCH: Trump weighs in on funding bill he signed, Russia-Ukraine war, upcoming G20 summit",
+      "channel": "PBS NewsHour",
+      "videoId": "ryooRAXZYVE",
+      "viewsPerHour": 1676,
+      "views": 9343,
+      "ageHours": 5.6
+    },
+    {
+      "title": "POLITICAL GYMNASTICS: Vance, Rubio low-key battle to be Trump’s successor",
+      "channel": "MS NOW",
+      "videoId": "QQ0JQVUugPA",
+      "viewsPerHour": 1653,
+      "views": 5107,
+      "ageHours": 3.1
     },
     {
       "title": "Wisdom, believed to be the world's oldest wild bird, is spotted on a Hawaiian island",
       "channel": "Associated Press",
       "videoId": "8m88OkEO7Go",
-      "viewsPerHour": 1637,
+      "viewsPerHour": 1486,
       "views": 33211,
-      "ageHours": 20.3
+      "ageHours": 22.3
+    },
+    {
+      "title": "Trump says the person who shot the Milwaukee mosque gunman 'did a very good job'",
+      "channel": "Associated Press",
+      "videoId": "2Olivz2lkG4",
+      "viewsPerHour": 1452,
+      "views": 5479,
+      "ageHours": 3.8
     },
     {
       "title": "Mississippi approves new House and Senate maps to boost Republican seats",
       "channel": "Associated Press",
       "videoId": "1AzfzFOA2z4",
-      "viewsPerHour": 1562,
+      "viewsPerHour": 1425,
       "views": 33609,
-      "ageHours": 21.5
+      "ageHours": 23.6
     },
     {
       "title": "Jay Stratton Drops a Truly BIZARRE Revelation",
       "channel": "Post Disclosure World",
       "videoId": "J6o6D542-bw",
-      "viewsPerHour": 1327,
-      "views": 31419,
-      "ageHours": 23.7
+      "viewsPerHour": 1247,
+      "views": 32094,
+      "ageHours": 25.7
+    },
+    {
+      "title": "Mike Johnson’s UNEXPECTED MOVE? | Morning Joe Weekly Highlights",
+      "channel": "MS NOW",
+      "videoId": "5JCII1N3OCU",
+      "viewsPerHour": 1132,
+      "views": 2654,
+      "ageHours": 2.3
     },
     {
       "title": "Trump says Putin agreed to a holiday ceasefire",
       "channel": "Reuters",
       "videoId": "a2Ewsu-Sp3Q",
-      "viewsPerHour": 1294,
+      "viewsPerHour": 1045,
       "views": 11202,
-      "ageHours": 8.7
+      "ageHours": 10.7
     },
     {
       "title": "Sarah Huckabee Sanders on Why MAGA Isn’t Dead | The Interview",
       "channel": "The Interview",
       "videoId": "xXLTCJqZCpQ",
-      "viewsPerHour": 942,
-      "views": 8982,
-      "ageHours": 9.5
+      "viewsPerHour": 908,
+      "views": 10530,
+      "ageHours": 11.6
+    },
+    {
+      "title": "The Women's World Cup draw is in, but equal pay questions simmer",
+      "channel": "Reuters",
+      "videoId": "U6QwiOi9ZoY",
+      "viewsPerHour": 748,
+      "views": 4687,
+      "ageHours": 6.3
     },
     {
       "title": "\"THEY MADE US\"",
       "channel": "Jeremy Corbell",
       "videoId": "Cca7MjP3Hqo",
-      "viewsPerHour": 739,
-      "views": 12682,
-      "ageHours": 17.2
+      "viewsPerHour": 689,
+      "views": 13240,
+      "ageHours": 19.2
     },
     {
-      "title": "PBS News Hour live episode, Dec. 11, 2026",
-      "channel": "PBS NewsHour",
-      "videoId": "wgepAbjokH0",
-      "viewsPerHour": 727,
-      "views": 18220,
-      "ageHours": 25.1
+      "title": "Inside the Mysterious World of Psychic Mediums",
+      "channel": "Real Stories",
+      "videoId": "pOpo_yhEP3A",
+      "viewsPerHour": 580,
+      "views": 4263,
+      "ageHours": 7.3
     },
     {
       "title": "We're in the Singularity. What Does That Actually Mean?",
       "channel": "Chris Lehto",
       "videoId": "frQ8i_hfsx4",
-      "viewsPerHour": 560,
-      "views": 17384,
-      "ageHours": 31
+      "viewsPerHour": 532,
+      "views": 17594,
+      "ageHours": 33.1
+    },
+    {
+      "title": "Catalan separatist leader Puigdemont returns from nine-year exile",
+      "channel": "Reuters",
+      "videoId": "1SE0IVDwPNQ",
+      "viewsPerHour": 374,
+      "views": 2099,
+      "ageHours": 5.6
     },
     {
       "title": "‘Brave words are always spoken on the way out’: Departing GOP SLAMS party after passing funding bill",
       "channel": "MS NOW",
       "videoId": "ftKHTSrrSuQ",
-      "viewsPerHour": 478,
+      "viewsPerHour": 357,
       "views": 2919,
-      "ageHours": 6.1
+      "ageHours": 8.2
     },
     {
       "title": "Can Avengers: Doomsday Top Marvel's Best? | Bley's Arcade",
       "channel": "Conan O'Brien",
       "videoId": "_lwfeiTxKiM",
-      "viewsPerHour": 331,
+      "viewsPerHour": 312,
       "views": 11345,
-      "ageHours": 34.3
-    },
-    {
-      "title": "El-Sayed responds to Milwaukee mosque shooting, condemning a 'heinous, horrific act of terrorism'",
-      "channel": "MS NOW",
-      "videoId": "kSXNXbcXWoo",
-      "viewsPerHour": 270,
-      "views": 1647,
-      "ageHours": 6.1
+      "ageHours": 36.3
     },
     {
       "title": "Sen. Kelly: ‘Trump & Hegseth aren’t going to SHUT ME UP!’",
       "channel": "MS NOW",
       "videoId": "FNq6UzwOVuA",
-      "viewsPerHour": 268,
+      "viewsPerHour": 241,
       "views": 4928,
-      "ageHours": 18.4
+      "ageHours": 20.4
     },
     {
       "title": "19-year-old man kills 1 person in a shooting outside a Milwaukee mosque",
       "channel": "Associated Press",
       "videoId": "XLGpcvliLek",
-      "viewsPerHour": 247,
+      "viewsPerHour": 226,
       "views": 5639,
-      "ageHours": 22.8
+      "ageHours": 24.9
+    },
+    {
+      "title": "El-Sayed responds to Milwaukee mosque shooting, condemning a 'heinous, horrific act of terrorism'",
+      "channel": "MS NOW",
+      "videoId": "kSXNXbcXWoo",
+      "viewsPerHour": 202,
+      "views": 1647,
+      "ageHours": 8.2
     },
     {
       "title": "CBD users stock up as US hemp industry faces uncertain future",
       "channel": "Reuters",
       "videoId": "wmiKhEa5XFQ",
-      "viewsPerHour": 197,
+      "viewsPerHour": 181,
       "views": 4339,
-      "ageHours": 22
+      "ageHours": 24
     },
     {
       "title": "Young mathematicians wonder where they fit in as AI upends their field",
       "channel": "Reuters",
       "videoId": "wGTpOPBYHDI",
-      "viewsPerHour": 178,
+      "viewsPerHour": 142,
       "views": 1431,
-      "ageHours": 8
-    },
-    {
-      "title": "Fighting the DMCA for 24 hours across the country PART 1",
-      "channel": "Louis Rossmann",
-      "videoId": "90qJZxcg2M0",
-      "viewsPerHour": 177,
-      "views": 8304,
-      "ageHours": 46.9
-    },
-    {
-      "title": "BUT WAIT, THERE'S MORE! Fighting the DMCA for 24 hours across the country PART 3",
-      "channel": "Louis Rossmann",
-      "videoId": "olQycfl4osM",
-      "viewsPerHour": 177,
-      "views": 8266,
-      "ageHours": 46.8
-    },
-    {
-      "title": "MORE Fighting the DMCA for 24 hours across the country PART 2",
-      "channel": "Louis Rossmann",
-      "videoId": "TcdzjpsMqXM",
-      "viewsPerHour": 155,
-      "views": 7270,
-      "ageHours": 46.8
+      "ageHours": 10.1
     },
     {
       "title": "A weakened Trump looks for a win at the G20",
       "channel": "Reuters",
       "videoId": "lL6fnvRMktU",
-      "viewsPerHour": 143,
+      "viewsPerHour": 128,
       "views": 2468,
-      "ageHours": 17.3
+      "ageHours": 19.3
     },
     {
       "title": "1952 Washington, D.C. UFO Sightings: Historic Pentagon Press Conference (Original Audio)",
       "channel": "Inside The Black Vault",
       "videoId": "DSJFeUXGAZc",
-      "viewsPerHour": 94,
-      "views": 777,
-      "ageHours": 8.2
-    },
-    {
-      "title": "Maryland Gov. Wes Moore declares a State of Emergency over cyberattacks",
-      "channel": "Associated Press",
-      "videoId": "BaU6OYNnTyY",
-      "viewsPerHour": 53,
-      "views": 1334,
-      "ageHours": 25.1
+      "viewsPerHour": 87,
+      "views": 891,
+      "ageHours": 10.3
     },
     {
       "title": "Timothy Olyphant's New Podcast Idea: \"What Happened There?\" | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "7RfUyaoSEks",
-      "viewsPerHour": 44,
+      "viewsPerHour": 41,
       "views": 1364,
-      "ageHours": 31.3
+      "ageHours": 33.3
     },
     {
       "title": "All I want for Christmas is an F1 car (engine not included)",
       "channel": "Reuters",
       "videoId": "gBO-wHXcYXA",
-      "viewsPerHour": 43,
+      "viewsPerHour": 34,
       "views": 328,
-      "ageHours": 7.6
+      "ageHours": 9.7
     },
     {
       "title": "The Last Word with Lawrence O'Donnell - Dec. 11 | Audio Only",
       "channel": "MS NOW",
       "videoId": "zccyWznx4IY",
-      "viewsPerHour": 17,
+      "viewsPerHour": 15,
       "views": 301,
-      "ageHours": 17.7
-    },
-    {
-      "title": "Zelenskyy says he's 'afraid' of the outcome of France's presidential election",
-      "channel": "Associated Press",
-      "videoId": "u_qksMTI0iE",
-      "viewsPerHour": 13,
-      "views": 321,
-      "ageHours": 24.5
-    },
-    {
-      "title": "Safety needs to catch up': Microsoft president urges action on AI risks",
-      "channel": "PBS NewsHour",
-      "videoId": "7jFHaFSqKZQ",
-      "viewsPerHour": 7,
-      "views": 163,
-      "ageHours": 23.8
-    },
-    {
-      "title": "What's at stake for the world's major economies at the G20 summit",
-      "channel": "PBS NewsHour",
-      "videoId": "r7LkiIavsz0",
-      "viewsPerHour": 5,
-      "views": 128,
-      "ageHours": 23.7
-    },
-    {
-      "title": "West Bank Palestinians, settlers greet Israel's new government with hope and fear",
-      "channel": "Reuters",
-      "videoId": "zKEw8lT6BbE",
-      "viewsPerHour": 1,
-      "views": 13,
-      "ageHours": 23.6
-    },
-    {
-      "title": "Heating bills top Americans' holiday spending worry list, says poll",
-      "channel": "Reuters",
-      "videoId": "ruJYZ91enXI",
-      "viewsPerHour": 1,
-      "views": 13,
-      "ageHours": 23.7
-    },
-    {
-      "title": "Obama says AI has the potential to 'upend our society'",
-      "channel": "Reuters",
-      "videoId": "zCQIrdS0zX0",
-      "viewsPerHour": 0,
-      "views": 6,
-      "ageHours": 23.5
+      "ageHours": 19.8
     }
   ]
 }
