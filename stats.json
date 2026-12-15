@@ -18,7 +18,7 @@
     },
     {
       "channel": "The Daily Show",
-      "count": 14
+      "count": 11
     },
     {
       "channel": "Louis Rossmann",
@@ -124,7 +124,7 @@
     },
     {
       "keyword": "The Daily Show, AI",
-      "count": 5
+      "count": 4
     },
     {
       "keyword": "Reuters, AI",
@@ -208,7 +208,7 @@
     },
     {
       "keyword": "The Daily Show",
-      "count": 8
+      "count": 7
     },
     {
       "keyword": "Corbell, UFO, anomalous, testimony",
@@ -236,10 +236,6 @@
     },
     {
       "keyword": "AI, anomalous, UFO",
-      "count": 1
-    },
-    {
-      "keyword": "The Daily Show, testimony, AI",
       "count": 1
     },
     {
@@ -354,7 +350,7 @@
     },
     {
       "date": "2026-12-08",
-      "videos": 10
+      "videos": 7
     },
     {
       "date": "2026-12-07",
@@ -708,297 +704,297 @@
       "title": "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston",
       "channel": "Diary of a CEO",
       "videoId": "12IVOM1pccw",
-      "viewsPerHour": 138322,
+      "viewsPerHour": 126447,
       "views": 2945209,
-      "ageHours": 21.3
+      "ageHours": 23.3
     },
     {
       "title": "We Had 100 Workers Test A Gig App. What We Found Will Shock You.",
       "channel": "More Perfect Union",
       "videoId": "yup6xlPWilU",
-      "viewsPerHour": 25519,
+      "viewsPerHour": 22875,
       "views": 441460,
-      "ageHours": 17.3
+      "ageHours": 19.3
     },
     {
       "title": "The Best F**king News Team Pieces Together Whatever the F**k 2026 Was | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "hTTggLum6zU",
-      "viewsPerHour": 15093,
+      "viewsPerHour": 11662,
       "views": 102584,
-      "ageHours": 6.8
+      "ageHours": 8.8
     },
     {
       "title": "How To Build A Nuclear Breeder Reactor At Home",
       "channel": "The Rest Is Science",
       "videoId": "Jr9KdqiQsdI",
-      "viewsPerHour": 10402,
+      "viewsPerHour": 9777,
       "views": 325486,
-      "ageHours": 31.3
-    },
-    {
-      "title": "LIVE: G20 leaders meet in Florida",
-      "channel": "Reuters",
-      "videoId": "66T21l8Bb6E",
-      "viewsPerHour": 7476,
-      "views": 44920,
-      "ageHours": 6
+      "ageHours": 33.3
     },
     {
       "title": "LIVE: Aftermath of a deadly explosives factory blast in Serbia",
       "channel": "Associated Press",
       "videoId": "HbtqrkSMq3Q",
-      "viewsPerHour": 6610,
+      "viewsPerHour": 5834,
       "views": 99346,
-      "ageHours": 15
+      "ageHours": 17
+    },
+    {
+      "title": "LIVE: G20 leaders meet in Florida",
+      "channel": "Reuters",
+      "videoId": "66T21l8Bb6E",
+      "viewsPerHour": 5609,
+      "views": 44920,
+      "ageHours": 8
     },
     {
       "title": "Ancient Engineering Secrets Revealed? | The UnXplained (S1, E2) | Full Episode",
       "channel": "History",
       "videoId": "A6rOSArm3rY",
-      "viewsPerHour": 3640,
+      "viewsPerHour": 3400,
       "views": 102994,
-      "ageHours": 28.3
-    },
-    {
-      "title": "PBS News Hour live episode, Dec. 14, 2026",
-      "channel": "PBS NewsHour",
-      "videoId": "Hj5b6Tda8kQ",
-      "viewsPerHour": 2300,
-      "views": 17624,
-      "ageHours": 7.7
+      "ageHours": 30.3
     },
     {
       "title": "LIVE: View from First Amendment zone near Trump’s G20 summit in Florida",
       "channel": "Associated Press",
       "videoId": "1_UOaf7pOxs",
-      "viewsPerHour": 2147,
+      "viewsPerHour": 1900,
       "views": 33098,
-      "ageHours": 15.4
+      "ageHours": 17.4
+    },
+    {
+      "title": "PBS News Hour live episode, Dec. 14, 2026",
+      "channel": "PBS NewsHour",
+      "videoId": "Hj5b6Tda8kQ",
+      "viewsPerHour": 1824,
+      "views": 17624,
+      "ageHours": 9.7
     },
     {
       "title": "Bodycam: Oklahoma police officer tases a 70-year-old woman during a traffic stop",
       "channel": "Associated Press",
       "videoId": "9eCMNvPtPD4",
-      "viewsPerHour": 1364,
+      "viewsPerHour": 1077,
       "views": 10256,
-      "ageHours": 7.5
-    },
-    {
-      "title": "17-year-old charged in the NYC subway attack should be tried as an adult, judge says",
-      "channel": "Associated Press",
-      "videoId": "-uBKOrqK1Jk",
-      "viewsPerHour": 1316,
-      "views": 8558,
-      "ageHours": 6.5
+      "ageHours": 9.5
     },
     {
       "title": "In 2026, TV remotes stop working when a server goes down 🤦‍♂️",
       "channel": "Louis Rossmann",
       "videoId": "yNiuRrf3qGY",
-      "viewsPerHour": 1123,
+      "viewsPerHour": 1046,
       "views": 30365,
-      "ageHours": 27
+      "ageHours": 29
     },
     {
       "title": "David Grusch UFO Story Takes a DARK Turn",
       "channel": "Post Disclosure World",
       "videoId": "2TBKCDPAntg",
-      "viewsPerHour": 1100,
+      "viewsPerHour": 1031,
       "views": 32631,
-      "ageHours": 29.7
+      "ageHours": 31.7
+    },
+    {
+      "title": "17-year-old charged in the NYC subway attack should be tried as an adult, judge says",
+      "channel": "Associated Press",
+      "videoId": "-uBKOrqK1Jk",
+      "viewsPerHour": 1006,
+      "views": 8558,
+      "ageHours": 8.5
     },
     {
       "title": "LIVE: President Trump hosts G20 Summit at his Doral golf resort",
       "channel": "MS NOW",
       "videoId": "FDjG5YW7m_4",
-      "viewsPerHour": 1006,
+      "viewsPerHour": 873,
       "views": 13179,
-      "ageHours": 13.1
+      "ageHours": 15.1
     },
     {
       "title": "Andy Richter Returns (Full Episode) | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "lBDylYtg8ck",
-      "viewsPerHour": 791,
+      "viewsPerHour": 688,
       "views": 10523,
-      "ageHours": 13.3
+      "ageHours": 15.3
     },
     {
       "title": "MELTDOWN IS COMING!': Joe calls out tech companies over 'AI Three Mile Island'",
       "channel": "MS NOW",
       "videoId": "PbPcFR0Xvc4",
-      "viewsPerHour": 783,
+      "viewsPerHour": 678,
       "views": 10141,
-      "ageHours": 13
+      "ageHours": 15
     },
     {
       "title": "Inside The Las Vegas Concert Shooting: Minute by Minute",
       "channel": "Real Stories",
       "videoId": "u-mBuSMnmWQ",
-      "viewsPerHour": 690,
+      "viewsPerHour": 653,
       "views": 24362,
-      "ageHours": 35.3
+      "ageHours": 37.3
     },
     {
       "title": "Thank you @TheInfographicsShow !",
       "channel": "Louis Rossmann",
       "videoId": "Obf3jjKQcqQ",
-      "viewsPerHour": 629,
+      "viewsPerHour": 591,
       "views": 19823,
-      "ageHours": 31.5
+      "ageHours": 33.5
     },
     {
       "title": "G20 opens, Israel launches October 7 inquiry, AI hacks hit US agencies | Reuters World News",
       "channel": "Reuters",
       "videoId": "BZqmypIHpZs",
-      "viewsPerHour": 506,
+      "viewsPerHour": 406,
       "views": 4097,
-      "ageHours": 8.1
+      "ageHours": 10.1
     },
     {
       "title": "LIVE: Trump greets G20 leaders ahead of a banquet dinner",
       "channel": "Associated Press",
       "videoId": "pSEiVhvmKJE",
-      "viewsPerHour": 356,
+      "viewsPerHour": 295,
       "views": 3482,
-      "ageHours": 9.8
+      "ageHours": 11.8
     },
     {
       "title": "Trump hosts G20: Invites Putin, Xi while SNUBBING Zelenskyy",
       "channel": "MS NOW",
       "videoId": "IdbzcNOS6a8",
-      "viewsPerHour": 235,
+      "viewsPerHour": 212,
       "views": 4226,
-      "ageHours": 18
+      "ageHours": 20
     },
     {
       "title": "WEAKENED Trump prepares for G20 | MS NOW Highlights",
       "channel": "MS NOW",
       "videoId": "iwZaGhlbn7U",
-      "viewsPerHour": 212,
+      "viewsPerHour": 191,
       "views": 3884,
-      "ageHours": 18.3
+      "ageHours": 20.3
     },
     {
       "title": "LIVE: Trump welcomes G20 leaders to Mar-a-Lago",
       "channel": "MS NOW",
       "videoId": "q81caukG8A4",
-      "viewsPerHour": 207,
+      "viewsPerHour": 156,
       "views": 1261,
-      "ageHours": 6.1
+      "ageHours": 8.1
     },
     {
       "title": "WATCH: Melania Trump welcomes world leaders’ spouses to G20 summit",
       "channel": "PBS NewsHour",
       "videoId": "Qxw2K3dnQC4",
-      "viewsPerHour": 133,
+      "viewsPerHour": 114,
       "views": 1586,
-      "ageHours": 11.9
+      "ageHours": 13.9
     },
     {
       "title": "WATCH LIVE: House convenes to kick off final days of legislative work for 119th Congress",
       "channel": "PBS NewsHour",
       "videoId": "4DndHFqU1Zw",
-      "viewsPerHour": 117,
+      "viewsPerHour": 101,
       "views": 1478,
-      "ageHours": 12.6
-    },
-    {
-      "title": "Trump, Xi and world leaders pose for a family photo at the G20 summit",
-      "channel": "Associated Press",
-      "videoId": "xmHz6iu7hdY",
-      "viewsPerHour": 107,
-      "views": 1265,
-      "ageHours": 11.8
+      "ageHours": 14.6
     },
     {
       "title": "Russian foreign minister Lavrov arrives in Miami for the G20 summit",
       "channel": "Associated Press",
       "videoId": "DpX3Yy4x9Tc",
-      "viewsPerHour": 103,
+      "viewsPerHour": 94,
       "views": 2046,
-      "ageHours": 19.8
+      "ageHours": 21.8
+    },
+    {
+      "title": "Trump, Xi and world leaders pose for a family photo at the G20 summit",
+      "channel": "Associated Press",
+      "videoId": "xmHz6iu7hdY",
+      "viewsPerHour": 91,
+      "views": 1265,
+      "ageHours": 13.8
     },
     {
       "title": "LIVE: Blasts at Serbian explosives plant kill 14",
       "channel": "Reuters",
       "videoId": "kC45oDiahlI",
-      "viewsPerHour": 96,
+      "viewsPerHour": 87,
       "views": 1957,
-      "ageHours": 20.4
+      "ageHours": 22.4
     },
     {
       "title": "CAN'T COLLABORATE WITH FACISTS’: Kat Abughazaleh urges Dems to embrace progressive agenda",
       "channel": "MS NOW",
       "videoId": "FxTHn_8d690",
-      "viewsPerHour": 86,
+      "viewsPerHour": 74,
       "views": 1022,
-      "ageHours": 11.9
+      "ageHours": 13.9
     },
     {
       "title": "Melania Trump brings ‘Fostering the Future’ to G20 summit",
       "channel": "The Hill",
       "videoId": "t9fip6B8hq8",
-      "viewsPerHour": 79,
+      "viewsPerHour": 69,
       "views": 1031,
-      "ageHours": 13
+      "ageHours": 15
     },
     {
       "title": "A happy backyard :) ",
       "channel": "Louis Rossmann",
       "videoId": "8IXmqthXJZ4",
-      "viewsPerHour": 69,
+      "viewsPerHour": 60,
       "views": 894,
-      "ageHours": 12.9
+      "ageHours": 14.9
     },
     {
       "title": "Israel launches Oct. 7 inquiry after years of Netanyahu resistance",
       "channel": "PBS NewsHour",
       "videoId": "qDGQpoB1oSc",
-      "viewsPerHour": 60,
+      "viewsPerHour": 45,
       "views": 346,
-      "ageHours": 5.7
+      "ageHours": 7.7
     },
     {
       "title": "Voters want COMPROMISE, ESPECIALLY from TRUMP: Poll",
       "channel": "MS NOW",
       "videoId": "UbwgHcjZwhs",
-      "viewsPerHour": 47,
+      "viewsPerHour": 42,
       "views": 830,
-      "ageHours": 17.8
+      "ageHours": 19.8
     },
     {
       "title": "Milwaukee attack highlights dangers of anti-Muslim rhetoric and extremism",
       "channel": "PBS NewsHour",
       "videoId": "CNhMNz8FCZc",
-      "viewsPerHour": 26,
+      "viewsPerHour": 19,
       "views": 147,
-      "ageHours": 5.7
+      "ageHours": 7.7
     },
     {
       "title": "Former Canadian prime minister Paul Martin dies at 88",
       "channel": "Associated Press",
       "videoId": "r6RWTyQTGi4",
-      "viewsPerHour": 10,
+      "viewsPerHour": 9,
       "views": 195,
-      "ageHours": 19.3
+      "ageHours": 21.3
     },
     {
       "title": "G20 meeting, US averts shutdown, central bank sweep | Morning Bid",
       "channel": "Reuters",
       "videoId": "_mAqYpL445M",
-      "viewsPerHour": 7,
+      "viewsPerHour": 6,
       "views": 125,
-      "ageHours": 17.8
+      "ageHours": 19.8
     },
     {
       "title": "What now for Asia's AI trade? Investors and governments have a rethink",
       "channel": "Reuters",
       "videoId": "T9Ifa1CqIfM",
-      "viewsPerHour": 5,
+      "viewsPerHour": 4,
       "views": 84,
-      "ageHours": 18
+      "ageHours": 20
     },
     {
       "title": "Bondi Beach memorial in Sydney on first anniversary of the Hanukkah attack",
@@ -1006,7 +1002,7 @@
       "videoId": "ee-ziB0oCk8",
       "viewsPerHour": 1,
       "views": 24,
-      "ageHours": 17.8
+      "ageHours": 19.8
     },
     {
       "title": "WATCH LIVE: Jeffries holds news conference with incoming Democratic congressional campaign leader",
@@ -1014,7 +1010,7 @@
       "videoId": "vu35tFR_0aw",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 12.5
+      "ageHours": 14.5
     }
   ]
 }
