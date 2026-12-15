@@ -1,15 +1,27 @@
 {
   "videosPerChannel": [
     {
-      "channel": "Reuters",
-      "count": 4
+      "channel": "MS NOW",
+      "count": 6
     },
     {
-      "channel": "MS NOW",
-      "count": 7
+      "channel": "PBS NewsHour",
+      "count": 8
+    },
+    {
+      "channel": "Reuters",
+      "count": 6
+    },
+    {
+      "channel": "The Hill",
+      "count": 1
     },
     {
       "channel": "Associated Press",
+      "count": 8
+    },
+    {
+      "channel": "Conan O'Brien",
       "count": 8
     },
     {
@@ -21,24 +33,12 @@
       "count": 27
     },
     {
-      "channel": "PBS NewsHour",
-      "count": 8
-    },
-    {
       "channel": "The Daily Show",
       "count": 11
     },
     {
-      "channel": "The Hill",
-      "count": 1
-    },
-    {
-      "channel": "Conan O'Brien",
-      "count": 7
-    },
-    {
       "channel": "More Perfect Union",
-      "count": 22
+      "count": 21
     },
     {
       "channel": "Diary of a CEO",
@@ -46,7 +46,7 @@
     },
     {
       "channel": "History",
-      "count": 48
+      "count": 47
     },
     {
       "channel": "The Rest Is Science",
@@ -54,7 +54,7 @@
     },
     {
       "channel": "Real Stories",
-      "count": 44
+      "count": 43
     },
     {
       "channel": "Inside The Black Vault",
@@ -70,7 +70,7 @@
     },
     {
       "channel": "Area 52",
-      "count": 8
+      "count": 7
     },
     {
       "channel": "Chris Lehto",
@@ -90,7 +90,7 @@
     },
     {
       "channel": "Nat Geo",
-      "count": 2
+      "count": 1
     },
     {
       "channel": "Project Unity",
@@ -107,24 +107,36 @@
   ],
   "keywordFrequency": [
     {
+      "keyword": "MS NOW",
+      "count": 5
+    },
+    {
+      "keyword": "PBS NewsHour",
+      "count": 8
+    },
+    {
       "keyword": "Reuters",
-      "count": 2
+      "count": 4
+    },
+    {
+      "keyword": "AI, artificial intelligence",
+      "count": 1
+    },
+    {
+      "keyword": "Associated Press",
+      "count": 8
+    },
+    {
+      "keyword": "Conan O'Brien",
+      "count": 8
     },
     {
       "keyword": "Reuters, AI",
       "count": 2
     },
     {
-      "keyword": "MS NOW",
-      "count": 5
-    },
-    {
       "keyword": "MS NOW, AI",
-      "count": 2
-    },
-    {
-      "keyword": "Associated Press",
-      "count": 8
+      "count": 1
     },
     {
       "keyword": "Louis Rossmann",
@@ -132,27 +144,19 @@
     },
     {
       "keyword": "UFO",
-      "count": 54
-    },
-    {
-      "keyword": "PBS NewsHour",
-      "count": 8
+      "count": 53
     },
     {
       "keyword": "The Daily Show, AI",
       "count": 4
     },
     {
-      "keyword": "AI",
-      "count": 18
-    },
-    {
-      "keyword": "Conan O'Brien",
-      "count": 7
-    },
-    {
       "keyword": "More Perfect Union",
-      "count": 20
+      "count": 19
+    },
+    {
+      "keyword": "AI",
+      "count": 17
     },
     {
       "keyword": "Giza",
@@ -168,7 +172,7 @@
     },
     {
       "keyword": "Real Stories",
-      "count": 43
+      "count": 42
     },
     {
       "keyword": "UAP, UFO",
@@ -200,7 +204,7 @@
     },
     {
       "keyword": "NOVA",
-      "count": 40
+      "count": 39
     },
     {
       "keyword": "AI, UFO, whistleblower",
@@ -317,20 +321,16 @@
     {
       "keyword": "UFO, Grusch",
       "count": 1
-    },
-    {
-      "keyword": "UFO, testimony",
-      "count": 1
     }
   ],
   "dailySummary": [
     {
       "date": "2026-12-15",
-      "videos": 11
+      "videos": 23
     },
     {
       "date": "2026-12-14",
-      "videos": 26
+      "videos": 16
     },
     {
       "date": "2026-12-13",
@@ -566,29 +566,41 @@
     },
     {
       "date": "2026-10-16",
-      "videos": 6
+      "videos": 1
     }
   ],
   "topKeywordsWeek": [
     {
+      "keyword": "MS NOW",
+      "matches": 5
+    },
+    {
+      "keyword": "PBS NewsHour",
+      "matches": 8
+    },
+    {
       "keyword": "Reuters",
-      "matches": 2
+      "matches": 4
+    },
+    {
+      "keyword": "AI, artificial intelligence",
+      "matches": 1
+    },
+    {
+      "keyword": "Associated Press",
+      "matches": 8
+    },
+    {
+      "keyword": "Conan O'Brien",
+      "matches": 6
     },
     {
       "keyword": "Reuters, AI",
       "matches": 2
     },
     {
-      "keyword": "MS NOW",
-      "matches": 5
-    },
-    {
       "keyword": "MS NOW, AI",
-      "matches": 2
-    },
-    {
-      "keyword": "Associated Press",
-      "matches": 8
+      "matches": 1
     },
     {
       "keyword": "Louis Rossmann",
@@ -596,27 +608,19 @@
     },
     {
       "keyword": "UFO",
-      "matches": 7
-    },
-    {
-      "keyword": "PBS NewsHour",
-      "matches": 8
+      "matches": 6
     },
     {
       "keyword": "The Daily Show, AI",
       "matches": 4
     },
     {
-      "keyword": "AI",
-      "matches": 3
-    },
-    {
-      "keyword": "Conan O'Brien",
-      "matches": 5
-    },
-    {
       "keyword": "More Perfect Union",
-      "matches": 3
+      "matches": 2
+    },
+    {
+      "keyword": "AI",
+      "matches": 2
     },
     {
       "keyword": "Giza",
@@ -632,7 +636,7 @@
     },
     {
       "keyword": "Real Stories",
-      "matches": 4
+      "matches": 3
     },
     {
       "keyword": "UAP, UFO",
@@ -664,7 +668,7 @@
     },
     {
       "keyword": "NOVA",
-      "matches": 4
+      "matches": 3
     },
     {
       "keyword": "AI, UFO, whistleblower",
@@ -708,305 +712,305 @@
       "title": "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston",
       "channel": "Diary of a CEO",
       "videoId": "12IVOM1pccw",
-      "viewsPerHour": 121143,
-      "views": 4034624,
-      "ageHours": 33.3
+      "viewsPerHour": 119284,
+      "views": 4217283,
+      "ageHours": 35.4
     },
     {
       "title": "The Best F**king News Team Pieces Together Whatever the F**k 2026 Was | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "hTTggLum6zU",
-      "viewsPerHour": 28045,
-      "views": 527492,
-      "ageHours": 18.8
+      "viewsPerHour": 28749,
+      "views": 599672,
+      "ageHours": 20.9
     },
     {
       "title": "We Had 100 Workers Test A Gig App. What We Found Will Shock You.",
       "channel": "More Perfect Union",
       "videoId": "yup6xlPWilU",
-      "viewsPerHour": 21627,
-      "views": 633918,
-      "ageHours": 29.3
+      "viewsPerHour": 21500,
+      "views": 674286,
+      "ageHours": 31.4
+    },
+    {
+      "title": "G20 summit Day 2 LIVE: Leaders meet in Doral, Florida",
+      "channel": "Associated Press",
+      "videoId": "QcU9UoLDZao",
+      "viewsPerHour": 14360,
+      "views": 76386,
+      "ageHours": 5.3
     },
     {
       "title": "PBS News Hour full episode, Dec. 14, 2026",
       "channel": "PBS NewsHour",
       "videoId": "1jVVms-6TVM",
-      "viewsPerHour": 9262,
+      "viewsPerHour": 8270,
       "views": 158239,
-      "ageHours": 17.1
+      "ageHours": 19.1
     },
     {
       "title": "How To Build A Nuclear Breeder Reactor At Home",
       "channel": "The Rest Is Science",
       "videoId": "Jr9KdqiQsdI",
-      "viewsPerHour": 8469,
-      "views": 366738,
-      "ageHours": 43.3
+      "viewsPerHour": 8264,
+      "views": 374787,
+      "ageHours": 45.4
     },
     {
       "title": "Maddow: Putin pokes at Europe, testing NATO's resolve",
       "channel": "MS NOW",
       "videoId": "NIQ4x63qHvI",
-      "viewsPerHour": 5793,
+      "viewsPerHour": 4821,
       "views": 58933,
-      "ageHours": 10.2
-    },
-    {
-      "title": "LIVE: Aftermath of a deadly explosives factory blast in Serbia",
-      "channel": "Associated Press",
-      "videoId": "HbtqrkSMq3Q",
-      "viewsPerHour": 3674,
-      "views": 99346,
-      "ageHours": 27
+      "ageHours": 12.2
     },
     {
       "title": "Ancient Engineering Secrets Revealed? | The UnXplained (S1, E2) | Full Episode",
       "channel": "History",
       "videoId": "A6rOSArm3rY",
-      "viewsPerHour": 2736,
-      "views": 110269,
-      "ageHours": 40.3
+      "viewsPerHour": 2619,
+      "views": 110933,
+      "ageHours": 42.4
     },
     {
       "title": "LIVE: G20 leaders meet in Florida",
       "channel": "Reuters",
       "videoId": "66T21l8Bb6E",
-      "viewsPerHour": 2493,
+      "viewsPerHour": 2238,
       "views": 44920,
-      "ageHours": 18
+      "ageHours": 20.1
+    },
+    {
+      "title": "Trump put our NATO ALLIES 'in the BACK' at G20: Dem Sen.",
+      "channel": "MS NOW",
+      "videoId": "lnv3ifZ4boU",
+      "viewsPerHour": 2069,
+      "views": 4823,
+      "ageHours": 2.3
     },
     {
       "title": "Fat cat",
       "channel": "Louis Rossmann",
       "videoId": "MX22YgB38ac",
-      "viewsPerHour": 1840,
+      "viewsPerHour": 1619,
       "views": 27541,
-      "ageHours": 15
+      "ageHours": 17
+    },
+    {
+      "title": "LIVE: G20 leaders meet in Florida for second day of summit",
+      "channel": "Reuters",
+      "videoId": "ipETbCMWdDY",
+      "viewsPerHour": 1308,
+      "views": 5652,
+      "ageHours": 4.3
     },
     {
       "title": "END THIS WAR NOW!': European leaders BLAST Putin at Trump's G20",
       "channel": "MS NOW",
       "videoId": "qZXaWYqb3n8",
-      "viewsPerHour": 1718,
+      "viewsPerHour": 1303,
       "views": 11079,
-      "ageHours": 6.4
+      "ageHours": 8.5
     },
     {
-      "title": "LIVE: View from First Amendment zone near Trump’s G20 summit in Florida",
-      "channel": "Associated Press",
-      "videoId": "1_UOaf7pOxs",
-      "viewsPerHour": 1207,
-      "views": 33098,
-      "ageHours": 27.4
+      "title": "Andy Richter Reveals U2's The Edge Wrote An \"Elf\" Sequel | Conan O'Brien Needs A Friend",
+      "channel": "Conan O'Brien",
+      "videoId": "-k6SgeGOYfo",
+      "viewsPerHour": 1282,
+      "views": 8150,
+      "ageHours": 6.4
     },
     {
       "title": "WATCH LIVE: Senate considers House-approved farm bill",
       "channel": "PBS NewsHour",
       "videoId": "P-_ZQA6M3Xc",
-      "viewsPerHour": 1086,
+      "viewsPerHour": 962,
       "views": 17208,
-      "ageHours": 15.8
+      "ageHours": 17.9
     },
     {
       "title": "Ross Coulthart Drops a MASSIVE UFO Revelation",
       "channel": "Post Disclosure World",
       "videoId": "VlIPjw3U6gs",
-      "viewsPerHour": 907,
-      "views": 13590,
-      "ageHours": 15
+      "viewsPerHour": 858,
+      "views": 14605,
+      "ageHours": 17
     },
     {
       "title": "PBS News Hour live episode, Dec. 14, 2026",
       "channel": "PBS NewsHour",
       "videoId": "Hj5b6Tda8kQ",
-      "viewsPerHour": 896,
+      "viewsPerHour": 811,
       "views": 17624,
-      "ageHours": 19.7
-    },
-    {
-      "title": "DOJ loses AGAIN in Comey retribution 'obsession' | MS NOW Highlights",
-      "channel": "MS NOW",
-      "videoId": "LvGis71tvS0",
-      "viewsPerHour": 831,
-      "views": 5246,
-      "ageHours": 6.3
+      "ageHours": 21.7
     },
     {
       "title": "David Grusch UFO Story Takes a DARK Turn",
       "channel": "Post Disclosure World",
       "videoId": "2TBKCDPAntg",
-      "viewsPerHour": 803,
-      "views": 33446,
-      "ageHours": 41.7
+      "viewsPerHour": 769,
+      "views": 33610,
+      "ageHours": 43.7
     },
     {
       "title": "In 2026, TV remotes stop working when a server goes down 🤦‍♂️",
       "channel": "Louis Rossmann",
       "videoId": "yNiuRrf3qGY",
-      "viewsPerHour": 778,
+      "viewsPerHour": 739,
       "views": 30365,
-      "ageHours": 39
+      "ageHours": 41.1
     },
     {
-      "title": "Inside The Las Vegas Concert Shooting: Minute by Minute",
-      "channel": "Real Stories",
-      "videoId": "u-mBuSMnmWQ",
-      "viewsPerHour": 603,
-      "views": 28509,
-      "ageHours": 47.3
+      "title": "DOJ loses AGAIN in Comey retribution 'obsession' | MS NOW Highlights",
+      "channel": "MS NOW",
+      "videoId": "LvGis71tvS0",
+      "viewsPerHour": 628,
+      "views": 5246,
+      "ageHours": 8.4
+    },
+    {
+      "title": "LIVE: Trump hosts G20 leaders for Day 2 plenary session",
+      "channel": "The Hill",
+      "videoId": "jYvHndUUJwI",
+      "viewsPerHour": 530,
+      "views": 1613,
+      "ageHours": 3
     },
     {
       "title": "Bodycam: Oklahoma police officer tases a 70-year-old woman during a traffic stop",
       "channel": "Associated Press",
       "videoId": "9eCMNvPtPD4",
-      "viewsPerHour": 525,
+      "viewsPerHour": 475,
       "views": 10256,
-      "ageHours": 19.5
-    },
-    {
-      "title": "LIVE: President Trump hosts G20 Summit at his Doral golf resort",
-      "channel": "MS NOW",
-      "videoId": "FDjG5YW7m_4",
-      "viewsPerHour": 525,
-      "views": 13179,
-      "ageHours": 25.1
-    },
-    {
-      "title": "17-year-old charged in the NYC subway attack should be tried as an adult, judge says",
-      "channel": "Associated Press",
-      "videoId": "-uBKOrqK1Jk",
-      "viewsPerHour": 462,
-      "views": 8558,
-      "ageHours": 18.5
+      "ageHours": 21.6
     },
     {
       "title": "Thank you @TheInfographicsShow !",
       "channel": "Louis Rossmann",
       "videoId": "Obf3jjKQcqQ",
-      "viewsPerHour": 455,
+      "viewsPerHour": 435,
       "views": 19823,
-      "ageHours": 43.5
+      "ageHours": 45.6
+    },
+    {
+      "title": "17-year-old charged in the NYC subway attack should be tried as an adult, judge says",
+      "channel": "Associated Press",
+      "videoId": "-uBKOrqK1Jk",
+      "viewsPerHour": 416,
+      "views": 8558,
+      "ageHours": 20.6
     },
     {
       "title": "Andy Richter Returns (Full Episode) | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "lBDylYtg8ck",
-      "viewsPerHour": 416,
+      "viewsPerHour": 385,
       "views": 10523,
-      "ageHours": 25.3
+      "ageHours": 27.4
     },
     {
-      "title": "MELTDOWN IS COMING!': Joe calls out tech companies over 'AI Three Mile Island'",
-      "channel": "MS NOW",
-      "videoId": "PbPcFR0Xvc4",
-      "viewsPerHour": 406,
-      "views": 10141,
-      "ageHours": 25
+      "title": "WATCH LIVE: Senate resumes consideration of House-approved farm bill",
+      "channel": "PBS NewsHour",
+      "videoId": "lkEa5zOsO3k",
+      "viewsPerHour": 282,
+      "views": 1321,
+      "ageHours": 4.7
     },
     {
       "title": "LIVE: Royal cremation rites begin for Thailand’s Queen Mother Sirikit",
       "channel": "Associated Press",
       "videoId": "PCljyOLmjGY",
-      "viewsPerHour": 334,
+      "viewsPerHour": 265,
       "views": 2597,
-      "ageHours": 7.8
+      "ageHours": 9.8
+    },
+    {
+      "title": "WATCH LIVE: House meets to work on defense policy and funding bill, FISA extension",
+      "channel": "PBS NewsHour",
+      "videoId": "rpqFZca18QU",
+      "viewsPerHour": 208,
+      "views": 917,
+      "ageHours": 4.4
     },
     {
       "title": "G20 opens, Israel launches October 7 inquiry, AI hacks hit US agencies | Reuters World News",
       "channel": "Reuters",
       "videoId": "BZqmypIHpZs",
-      "viewsPerHour": 204,
+      "viewsPerHour": 185,
       "views": 4097,
-      "ageHours": 20.1
+      "ageHours": 22.2
+    },
+    {
+      "title": "AUTHORITARIAN-PALOOZA': Veteran says G20 makes U.S. look like the bad guy",
+      "channel": "MS NOW",
+      "videoId": "p6HaEGx5rC0",
+      "viewsPerHour": 160,
+      "views": 255,
+      "ageHours": 1.6
     },
     {
       "title": "LIVE: Trump greets G20 leaders ahead of a banquet dinner",
       "channel": "Associated Press",
       "videoId": "pSEiVhvmKJE",
-      "viewsPerHour": 160,
+      "viewsPerHour": 146,
       "views": 3482,
-      "ageHours": 21.8
+      "ageHours": 23.9
+    },
+    {
+      "title": "Jalen Brunson is named the AP Male Athlete of the Year",
+      "channel": "Associated Press",
+      "videoId": "IgjEnOiOUwM",
+      "viewsPerHour": 85,
+      "views": 362,
+      "ageHours": 4.2
     },
     {
       "title": "LIVE: EU awards the Sakharov Prize to the International Criminal Court",
       "channel": "Associated Press",
       "videoId": "fuWuynswlZ4",
-      "viewsPerHour": 95,
+      "viewsPerHour": 78,
       "views": 881,
-      "ageHours": 9.3
+      "ageHours": 11.3
     },
     {
       "title": "LIVE: Trump welcomes G20 leaders to Mar-a-Lago",
       "channel": "MS NOW",
       "videoId": "q81caukG8A4",
-      "viewsPerHour": 70,
+      "viewsPerHour": 63,
       "views": 1261,
-      "ageHours": 18.1
+      "ageHours": 20.1
     },
     {
-      "title": "WATCH: Melania Trump welcomes world leaders’ spouses to G20 summit",
-      "channel": "PBS NewsHour",
-      "videoId": "Qxw2K3dnQC4",
-      "viewsPerHour": 66,
-      "views": 1586,
-      "ageHours": 23.9
-    },
-    {
-      "title": "WATCH LIVE: House convenes to kick off final days of legislative work for 119th Congress",
-      "channel": "PBS NewsHour",
-      "videoId": "4DndHFqU1Zw",
-      "viewsPerHour": 60,
-      "views": 1478,
-      "ageHours": 24.6
-    },
-    {
-      "title": "Trump, Xi and world leaders pose for a family photo at the G20 summit",
-      "channel": "Associated Press",
-      "videoId": "xmHz6iu7hdY",
-      "viewsPerHour": 53,
-      "views": 1265,
-      "ageHours": 23.8
-    },
-    {
-      "title": "CAN'T COLLABORATE WITH FACISTS’: Kat Abughazaleh urges Dems to embrace progressive agenda",
-      "channel": "MS NOW",
-      "videoId": "FxTHn_8d690",
-      "viewsPerHour": 43,
-      "views": 1022,
-      "ageHours": 23.9
-    },
-    {
-      "title": "Melania Trump brings ‘Fostering the Future’ to G20 summit",
-      "channel": "The Hill",
-      "videoId": "t9fip6B8hq8",
-      "viewsPerHour": 41,
-      "views": 1031,
-      "ageHours": 25
+      "title": "LIVE: UN briefing on humanitarian situation in Cuba",
+      "channel": "Reuters",
+      "videoId": "qaH79lA91UY",
+      "viewsPerHour": 55,
+      "views": 117,
+      "ageHours": 2.1
     },
     {
       "title": "A happy backyard :) ",
       "channel": "Louis Rossmann",
       "videoId": "8IXmqthXJZ4",
-      "viewsPerHour": 36,
+      "viewsPerHour": 33,
       "views": 894,
-      "ageHours": 24.9
+      "ageHours": 27
     },
     {
       "title": "Israel launches Oct. 7 inquiry after years of Netanyahu resistance",
       "channel": "PBS NewsHour",
       "videoId": "qDGQpoB1oSc",
-      "viewsPerHour": 19,
+      "viewsPerHour": 17,
       "views": 346,
-      "ageHours": 17.8
+      "ageHours": 19.8
     },
     {
       "title": "Milwaukee attack highlights dangers of anti-Muslim rhetoric and extremism",
       "channel": "PBS NewsHour",
       "videoId": "CNhMNz8FCZc",
-      "viewsPerHour": 8,
+      "viewsPerHour": 7,
       "views": 147,
-      "ageHours": 17.7
+      "ageHours": 19.7
     },
     {
       "title": "LIVE: People gather near site of trapped miners in India",
@@ -1014,7 +1018,7 @@
       "videoId": "UuqivmE2fuk",
       "viewsPerHour": 1,
       "views": 8,
-      "ageHours": 5.5
+      "ageHours": 7.6
     },
     {
       "title": "Positive Oracle earnings result does little to ease AI jitters",
@@ -1022,15 +1026,23 @@
       "videoId": "V3pDqYIzhCE",
       "viewsPerHour": 1,
       "views": 8,
-      "ageHours": 5.6
+      "ageHours": 7.7
     },
     {
-      "title": "WATCH LIVE: Jeffries holds news conference with incoming Democratic congressional campaign leader",
+      "title": "WATCH LIVE: Trump attends working lunch session on final day of G20 in Miami",
       "channel": "PBS NewsHour",
-      "videoId": "vu35tFR_0aw",
+      "videoId": "idV9itj50YM",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 24.5
+      "ageHours": 1.6
+    },
+    {
+      "title": "LIVE: Outside funeral service for 21-year-old volunteer killed in Milwaukee mosque shooting",
+      "channel": "Associated Press",
+      "videoId": "NXWWu68uE2w",
+      "viewsPerHour": 0,
+      "views": 0,
+      "ageHours": 3.7
     }
   ]
 }
