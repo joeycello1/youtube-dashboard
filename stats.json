@@ -640,7 +640,7 @@
     },
     {
       "keyword": "Louis Rossmann",
-      "matches": 10
+      "matches": 9
     },
     {
       "keyword": "PBS NewsHour, AI",
@@ -705,348 +705,336 @@
     {
       "keyword": "Corbell, testimony, UFO",
       "matches": 1
-    },
-    {
-      "keyword": "whistleblower",
-      "matches": 1
     }
   ],
   "mostViral48h": [
     {
-      "title": "The Best F**king News Team Pieces Together Whatever the F**k 2026 Was | The Daily Show",
-      "channel": "The Daily Show",
-      "videoId": "hTTggLum6zU",
-      "viewsPerHour": 20292,
-      "views": 910070,
-      "ageHours": 44.8
-    },
-    {
       "title": "We Found Uber’s Secret Plan to Raise Prices (But Not for Everyone)",
       "channel": "More Perfect Union",
       "videoId": "OXvd5dtBspA",
-      "viewsPerHour": 19039,
-      "views": 82340,
-      "ageHours": 4.3
+      "viewsPerHour": 17642,
+      "views": 145853,
+      "ageHours": 8.3
     },
     {
       "title": "The Best of Ronny Chieng at the Desk in 2026 | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "zDj2S5p1Zdg",
-      "viewsPerHour": 17244,
-      "views": 92249,
-      "ageHours": 5.3
+      "viewsPerHour": 14219,
+      "views": 132123,
+      "ageHours": 9.3
     },
     {
       "title": "HDCP DRM key leak found by AI agent; the annoying thing that breaks 4k media",
       "channel": "Louis Rossmann",
       "videoId": "pkHCnRQXFaY",
-      "viewsPerHour": 8481,
+      "viewsPerHour": 6821,
       "views": 137386,
-      "ageHours": 16.2
-    },
-    {
-      "title": "LIVE: Kevin McCarthy and Jake Sullivan testify at a House hearing on US-China competition",
-      "channel": "Associated Press",
-      "videoId": "pj1Ztu75hj8",
-      "viewsPerHour": 7909,
-      "views": 15067,
-      "ageHours": 1.9
+      "ageHours": 20.1
     },
     {
       "title": "Unexplainable Objects Over the Ranch | The Secret of Skinwalker Ranch",
       "channel": "History",
       "videoId": "PQQB-8LrgE8",
-      "viewsPerHour": 6235,
-      "views": 151796,
-      "ageHours": 24.3
-    },
-    {
-      "title": "LIVE: Thailand holds royal cremation rites for Queen Mother Sirikit",
-      "channel": "Reuters",
-      "videoId": "usHAxjhGWoQ",
-      "viewsPerHour": 5099,
-      "views": 8508,
-      "ageHours": 1.7
-    },
-    {
-      "title": "David Grusch Is BACK",
-      "channel": "Post Disclosure World",
-      "videoId": "g9h8rbfWutY",
-      "viewsPerHour": 4131,
-      "views": 69966,
-      "ageHours": 16.9
-    },
-    {
-      "title": "Umbrella sells scratched blurays for $300 with no recourse 🤡 why backing up blu-rays MUST be legal! ",
-      "channel": "Louis Rossmann",
-      "videoId": "ZbPx9geyi1U",
-      "viewsPerHour": 4066,
-      "views": 74402,
-      "ageHours": 18.3
-    },
-    {
-      "title": "LIVE: Trump speaks at the end of the G20 summit in Florida (Full)",
-      "channel": "Associated Press",
-      "videoId": "o-h8ekibCBM",
-      "viewsPerHour": 3606,
-      "views": 72951,
-      "ageHours": 20.2
-    },
-    {
-      "title": "A Mile-High Anomaly Detected | The Secret of Skinwalker Ranch (S3, E1) | Full Episode",
-      "channel": "History",
-      "videoId": "T6p5oXzwOAY",
-      "viewsPerHour": 3456,
-      "views": 70337,
-      "ageHours": 20.4
-    },
-    {
-      "title": "How the First Penis Gave Rise to Dinosaurs | NOVA | PBS",
-      "channel": "NOVA",
-      "videoId": "qKjfFrWKzho",
-      "viewsPerHour": 2707,
-      "views": 65141,
-      "ageHours": 24.1
-    },
-    {
-      "title": "How Big Data Is Revolutionizing Astronomy | NOVA | PBS",
-      "channel": "NOVA",
-      "videoId": "QDKYQCz6k6w",
-      "viewsPerHour": 2334,
-      "views": 10146,
-      "ageHours": 4.3
+      "viewsPerHour": 6027,
+      "views": 170481,
+      "ageHours": 28.3
     },
     {
       "title": "MULTIPLE Historic Find in Lot 9 | The Curse of Oak Island",
       "channel": "History",
       "videoId": "F7-6scBvncg",
-      "viewsPerHour": 2258,
-      "views": 5305,
-      "ageHours": 2.3
+      "viewsPerHour": 4914,
+      "views": 30916,
+      "ageHours": 6.3
+    },
+    {
+      "title": "David Grusch Is BACK",
+      "channel": "Post Disclosure World",
+      "videoId": "g9h8rbfWutY",
+      "viewsPerHour": 3525,
+      "views": 73599,
+      "ageHours": 20.9
+    },
+    {
+      "title": "Umbrella sells scratched blurays for $300 with no recourse 🤡 why backing up blu-rays MUST be legal! ",
+      "channel": "Louis Rossmann",
+      "videoId": "ZbPx9geyi1U",
+      "viewsPerHour": 3345,
+      "views": 74402,
+      "ageHours": 22.2
+    },
+    {
+      "title": "A Mile-High Anomaly Detected | The Secret of Skinwalker Ranch (S3, E1) | Full Episode",
+      "channel": "History",
+      "videoId": "T6p5oXzwOAY",
+      "viewsPerHour": 3025,
+      "views": 73486,
+      "ageHours": 24.3
+    },
+    {
+      "title": "LIVE: Trump speaks at the end of the G20 summit in Florida (Full)",
+      "channel": "Associated Press",
+      "videoId": "o-h8ekibCBM",
+      "viewsPerHour": 3018,
+      "views": 72951,
+      "ageHours": 24.2
+    },
+    {
+      "title": "How Big Data Is Revolutionizing Astronomy | NOVA | PBS",
+      "channel": "NOVA",
+      "videoId": "QDKYQCz6k6w",
+      "viewsPerHour": 2725,
+      "views": 22583,
+      "ageHours": 8.3
+    },
+    {
+      "title": "How the First Penis Gave Rise to Dinosaurs | NOVA | PBS",
+      "channel": "NOVA",
+      "videoId": "qKjfFrWKzho",
+      "viewsPerHour": 2583,
+      "views": 72348,
+      "ageHours": 28
+    },
+    {
+      "title": "LIVE: Kevin McCarthy and Jake Sullivan testify at a House hearing on US-China competition",
+      "channel": "Associated Press",
+      "videoId": "pj1Ztu75hj8",
+      "viewsPerHour": 2577,
+      "views": 15067,
+      "ageHours": 5.8
+    },
+    {
+      "title": "LIVE: Thailand holds royal cremation rites for Queen Mother Sirikit",
+      "channel": "Reuters",
+      "videoId": "usHAxjhGWoQ",
+      "viewsPerHour": 1516,
+      "views": 8508,
+      "ageHours": 5.6
     },
     {
       "title": "Sona Shares Her Hair Care Routine | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "BQrEQHKotQ4",
-      "viewsPerHour": 2072,
+      "viewsPerHour": 1086,
       "views": 9005,
-      "ageHours": 4.3
-    },
-    {
-      "title": "WATCH LIVE: Kevin McCarthy, former national security advisor Sullivan testify on China competition",
-      "channel": "PBS NewsHour",
-      "videoId": "8PWVhnydL24",
-      "viewsPerHour": 1640,
-      "views": 3187,
-      "ageHours": 1.9
-    },
-    {
-      "title": "House panel weighs US-China competition amid AI race",
-      "channel": "The Hill",
-      "videoId": "AGSlWFGFew4",
-      "viewsPerHour": 979,
-      "views": 1876,
-      "ageHours": 1.9
+      "ageHours": 8.3
     },
     {
       "title": "Trump gives his final remarks, wrapping up the G20 summit",
       "channel": "The Hill",
       "videoId": "Vd7r1iibcdY",
-      "viewsPerHour": 831,
+      "viewsPerHour": 679,
       "views": 14631,
-      "ageHours": 17.6
+      "ageHours": 21.5
     },
     {
       "title": "PBS News Hour live episode, Dec. 15, 2026",
       "channel": "PBS NewsHour",
       "videoId": "HswKfXbbYHA",
-      "viewsPerHour": 788,
+      "viewsPerHour": 664,
       "views": 16626,
-      "ageHours": 21.1
-    },
-    {
-      "title": "LIVE: Jeanine Pirro holds a press conference on alleged ‘debanking’ by major banks",
-      "channel": "Associated Press",
-      "videoId": "9ImNPJqRzEk",
-      "viewsPerHour": 706,
-      "views": 1919,
-      "ageHours": 2.7
+      "ageHours": 25.1
     },
     {
       "title": "Fat cat",
       "channel": "Louis Rossmann",
       "videoId": "MX22YgB38ac",
-      "viewsPerHour": 672,
+      "viewsPerHour": 613,
       "views": 27541,
-      "ageHours": 41
+      "ageHours": 44.9
+    },
+    {
+      "title": "WATCH LIVE: Kevin McCarthy, former national security advisor Sullivan testify on China competition",
+      "channel": "PBS NewsHour",
+      "videoId": "8PWVhnydL24",
+      "viewsPerHour": 542,
+      "views": 3187,
+      "ageHours": 5.9
     },
     {
       "title": "Ross Coulthart Drops a MASSIVE UFO Revelation",
       "channel": "Post Disclosure World",
       "videoId": "VlIPjw3U6gs",
-      "viewsPerHour": 518,
-      "views": 21258,
-      "ageHours": 41
+      "viewsPerHour": 481,
+      "views": 21612,
+      "ageHours": 45
     },
     {
       "title": "WATCH: Rubio says his chat with Russian Foreign Minister Lavrov was ‘mostly casual and social’",
       "channel": "PBS NewsHour",
       "videoId": "rOumctD1Py4",
-      "viewsPerHour": 429,
+      "viewsPerHour": 354,
       "views": 7915,
-      "ageHours": 18.4
+      "ageHours": 22.4
     },
     {
-      "title": "LIVE: Royal cremation procession for Thailand's Queen Mother Sirikit",
-      "channel": "Associated Press",
-      "videoId": "7sT_nM-7n1c",
-      "viewsPerHour": 402,
-      "views": 4153,
-      "ageHours": 10.3
-    },
-    {
-      "title": "LIVE: Macron welcomes Zelenskyy to the Elysee Palace in Paris",
-      "channel": "Associated Press",
-      "videoId": "Ut0GPjGvOJU",
-      "viewsPerHour": 362,
-      "views": 4020,
-      "ageHours": 11.1
+      "title": "House panel weighs US-China competition amid AI race",
+      "channel": "The Hill",
+      "videoId": "AGSlWFGFew4",
+      "viewsPerHour": 320,
+      "views": 1876,
+      "ageHours": 5.9
     },
     {
       "title": "The Night Gaddafi Stole the Coup - Wheelus Standoff and Aftermath",
       "channel": "Real Stories",
       "videoId": "k_ZJzZ1tnnI",
-      "viewsPerHour": 319,
-      "views": 8081,
-      "ageHours": 25.3
+      "viewsPerHour": 299,
+      "views": 8755,
+      "ageHours": 29.3
     },
     {
-      "title": "WATCH LIVE: Senate gavels in, with farm bill, NDAA, FISA extension still in progress",
-      "channel": "PBS NewsHour",
-      "videoId": "Z4oE4y36crY",
-      "viewsPerHour": 274,
-      "views": 1221,
-      "ageHours": 4.5
+      "title": "LIVE: Royal cremation procession for Thailand's Queen Mother Sirikit",
+      "channel": "Associated Press",
+      "videoId": "7sT_nM-7n1c",
+      "viewsPerHour": 291,
+      "views": 4153,
+      "ageHours": 14.3
+    },
+    {
+      "title": "LIVE: Jeanine Pirro holds a press conference on alleged ‘debanking’ by major banks",
+      "channel": "Associated Press",
+      "videoId": "9ImNPJqRzEk",
+      "viewsPerHour": 288,
+      "views": 1919,
+      "ageHours": 6.7
+    },
+    {
+      "title": "LIVE: Macron welcomes Zelenskyy to the Elysee Palace in Paris",
+      "channel": "Associated Press",
+      "videoId": "Ut0GPjGvOJU",
+      "viewsPerHour": 267,
+      "views": 4020,
+      "ageHours": 15
     },
     {
       "title": "Andy Richter Reveals U2's The Edge Wrote An \"Elf\" Sequel | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "-k6SgeGOYfo",
-      "viewsPerHour": 269,
+      "viewsPerHour": 238,
       "views": 8150,
-      "ageHours": 30.3
+      "ageHours": 34.3
     },
     {
-      "title": "Joe: Trump doing EXACTLY what 'COMMIES' in China want him to do with Nvidia chips deal",
-      "channel": "MS NOW",
-      "videoId": "ybiK-QmmwlM",
-      "viewsPerHour": 221,
-      "views": 416,
-      "ageHours": 1.9
+      "title": "WATCH LIVE: Senate gavels in, with farm bill, NDAA, FISA extension still in progress",
+      "channel": "PBS NewsHour",
+      "videoId": "Z4oE4y36crY",
+      "viewsPerHour": 145,
+      "views": 1221,
+      "ageHours": 8.4
     },
     {
       "title": "WATCH LIVE: House meets, with in NDAA, FISA extension and Rotor Act still on the agenda",
       "channel": "PBS NewsHour",
       "videoId": "8OjPAR9TJCY",
-      "viewsPerHour": 211,
+      "viewsPerHour": 111,
       "views": 934,
-      "ageHours": 4.4
+      "ageHours": 8.4
+    },
+    {
+      "title": "Joe: Trump doing EXACTLY what 'COMMIES' in China want him to do with Nvidia chips deal",
+      "channel": "MS NOW",
+      "videoId": "ybiK-QmmwlM",
+      "viewsPerHour": 71,
+      "views": 416,
+      "ageHours": 5.8
     },
     {
       "title": "‘It takes two to tango’: Trump believes Putin and Zelensky should make deal - The Hill | NEWSNATION",
       "channel": "The Hill",
       "videoId": "9LDsgyFzuww",
-      "viewsPerHour": 85,
+      "viewsPerHour": 60,
       "views": 793,
-      "ageHours": 9.3
+      "ageHours": 13.3
     },
     {
       "title": "Dashcam: Moments leading up to the fatal shooting of Olivia Kim Quinn in San Francisco",
       "channel": "Associated Press",
       "videoId": "MFJ6hwBksZY",
-      "viewsPerHour": 68,
+      "viewsPerHour": 56,
       "views": 1341,
-      "ageHours": 19.8
+      "ageHours": 23.8
     },
     {
       "title": "BREAKING: Grand jury REFUSES to indict James Comey in FRESH BLOW to Trump Justice Department",
       "channel": "MS NOW",
       "videoId": "dhPmwhd-LR0",
-      "viewsPerHour": 60,
+      "viewsPerHour": 50,
       "views": 1187,
-      "ageHours": 19.7
+      "ageHours": 23.7
     },
     {
       "title": "Trump holds press conference as G20 summit wraps up",
       "channel": "The Hill",
       "videoId": "DWg_AZU_fII",
-      "viewsPerHour": 57,
+      "viewsPerHour": 47,
       "views": 1147,
-      "ageHours": 20.3
+      "ageHours": 24.2
     },
     {
       "title": "Nvidia stock loses half its value in just over two months | Morning Bid",
       "channel": "Reuters",
       "videoId": "13_rhrTieTc",
-      "viewsPerHour": 38,
+      "viewsPerHour": 26,
       "views": 322,
-      "ageHours": 8.5
+      "ageHours": 12.5
     },
     {
       "title": "LIVE: View inside hospital after injured UN peacekeepers taken to Ziv Medical Center in Safed",
       "channel": "Reuters",
       "videoId": "yNw_2-ovWQg",
-      "viewsPerHour": 38,
+      "viewsPerHour": 13,
       "views": 75,
-      "ageHours": 2
-    },
-    {
-      "title": "LIVE: DOJ on sanctuary cities, immigration enforcement legal actions",
-      "channel": "Reuters",
-      "videoId": "3vd8WRd6L2Q",
-      "viewsPerHour": 25,
-      "views": 44,
-      "ageHours": 1.8
+      "ageHours": 5.9
     },
     {
       "title": "Crisis in Lebanon with over 300,000 civilians displaced  ",
       "channel": "MS NOW",
       "videoId": "6LeeQm765ik",
-      "viewsPerHour": 19,
-      "views": 148,
-      "ageHours": 7.8
-    },
-    {
-      "title": "News Wrap: Immigration officer charged in death of Alex Pretti",
-      "channel": "PBS NewsHour",
-      "videoId": "MH0uT74F6zE",
       "viewsPerHour": 13,
-      "views": 248,
-      "ageHours": 19.8
-    },
-    {
-      "title": "Gina Raimondo says Lutnick 'unwound' safeguards against AI chip exports to China",
-      "channel": "PBS NewsHour",
-      "videoId": "yg5JifCS_4g",
-      "viewsPerHour": 8,
-      "views": 163,
-      "ageHours": 19.7
-    },
-    {
-      "title": "Zelenskiy says he’ll step down if Russia ends the war in Ukraine | Reuters World News",
-      "channel": "Reuters",
-      "videoId": "vfvC8LK3vT4",
-      "viewsPerHour": 6,
-      "views": 45,
-      "ageHours": 7.6
+      "views": 148,
+      "ageHours": 11.7
     },
     {
       "title": "UFOs & UAPs For Dummies - Greg Goins",
       "channel": "Disclosure Team",
       "videoId": "XBdsnhTVZrY",
-      "viewsPerHour": 0,
-      "views": 0,
-      "ageHours": 6.4
+      "viewsPerHour": 12,
+      "views": 120,
+      "ageHours": 10.3
+    },
+    {
+      "title": "News Wrap: Immigration officer charged in death of Alex Pretti",
+      "channel": "PBS NewsHour",
+      "videoId": "MH0uT74F6zE",
+      "viewsPerHour": 10,
+      "views": 248,
+      "ageHours": 23.8
+    },
+    {
+      "title": "LIVE: DOJ on sanctuary cities, immigration enforcement legal actions",
+      "channel": "Reuters",
+      "videoId": "3vd8WRd6L2Q",
+      "viewsPerHour": 8,
+      "views": 44,
+      "ageHours": 5.7
+    },
+    {
+      "title": "Gina Raimondo says Lutnick 'unwound' safeguards against AI chip exports to China",
+      "channel": "PBS NewsHour",
+      "videoId": "yg5JifCS_4g",
+      "viewsPerHour": 7,
+      "views": 163,
+      "ageHours": 23.7
+    },
+    {
+      "title": "Zelenskiy says he’ll step down if Russia ends the war in Ukraine | Reuters World News",
+      "channel": "Reuters",
+      "videoId": "vfvC8LK3vT4",
+      "viewsPerHour": 4,
+      "views": 45,
+      "ageHours": 11.6
     },
     {
       "title": "LIVE: Macron and Zelenskyy speak at a press conference in Paris",
@@ -1054,7 +1042,7 @@
       "videoId": "KMxeViALojk",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 7.9
+      "ageHours": 11.8
     }
   ]
 }
