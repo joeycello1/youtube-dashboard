@@ -1,24 +1,40 @@
 {
   "videosPerChannel": [
     {
-      "channel": "MS NOW",
-      "count": 8
-    },
-    {
       "channel": "Reuters",
       "count": 9
     },
     {
+      "channel": "MS NOW",
+      "count": 8
+    },
+    {
+      "channel": "More Perfect Union",
+      "count": 22
+    },
+    {
+      "channel": "PBS NewsHour",
+      "count": 7
+    },
+    {
       "channel": "Associated Press",
-      "count": 11
+      "count": 10
+    },
+    {
+      "channel": "Area 52",
+      "count": 8
+    },
+    {
+      "channel": "Conan O'Brien",
+      "count": 10
+    },
+    {
+      "channel": "The Daily Show",
+      "count": 4
     },
     {
       "channel": "Post Disclosure World",
       "count": 29
-    },
-    {
-      "channel": "PBS NewsHour",
-      "count": 8
     },
     {
       "channel": "Chris Lehto",
@@ -29,16 +45,8 @@
       "count": 43
     },
     {
-      "channel": "More Perfect Union",
-      "count": 22
-    },
-    {
       "channel": "NOVA",
       "count": 24
-    },
-    {
-      "channel": "Conan O'Brien",
-      "count": 10
     },
     {
       "channel": "Louis Rossmann",
@@ -61,10 +69,6 @@
       "count": 47
     },
     {
-      "channel": "The Daily Show",
-      "count": 4
-    },
-    {
       "channel": "Inside The Black Vault",
       "count": 4
     },
@@ -74,10 +78,6 @@
     },
     {
       "channel": "Jeremy Corbell",
-      "count": 7
-    },
-    {
-      "channel": "Area 52",
       "count": 7
     },
     {
@@ -103,20 +103,44 @@
   ],
   "keywordFrequency": [
     {
-      "keyword": "MS NOW",
-      "count": 7
-    },
-    {
       "keyword": "Reuters",
       "count": 8
     },
     {
-      "keyword": "Reuters, AI",
+      "keyword": "MS NOW, testimony",
       "count": 1
+    },
+    {
+      "keyword": "More Perfect Union",
+      "count": 21
+    },
+    {
+      "keyword": "PBS NewsHour",
+      "count": 5
+    },
+    {
+      "keyword": "MS NOW",
+      "count": 6
     },
     {
       "keyword": "Associated Press",
       "count": 10
+    },
+    {
+      "keyword": "testimony, UAP, whistleblower",
+      "count": 1
+    },
+    {
+      "keyword": "Conan O'Brien",
+      "count": 10
+    },
+    {
+      "keyword": "The Daily Show",
+      "count": 2
+    },
+    {
+      "keyword": "Reuters, AI",
+      "count": 1
     },
     {
       "keyword": "MS NOW, AI",
@@ -128,11 +152,7 @@
     },
     {
       "keyword": "PBS NewsHour, AI",
-      "count": 2
-    },
-    {
-      "keyword": "PBS NewsHour",
-      "count": 4
+      "count": 1
     },
     {
       "keyword": "PBS NewsHour, testimony",
@@ -147,24 +167,8 @@
       "count": 42
     },
     {
-      "keyword": "Associated Press, testimony, AI",
-      "count": 1
-    },
-    {
-      "keyword": "PBS NewsHour, AI, artificial intelligence",
-      "count": 1
-    },
-    {
-      "keyword": "More Perfect Union",
-      "count": 20
-    },
-    {
       "keyword": "NOVA",
       "count": 41
-    },
-    {
-      "keyword": "Conan O'Brien",
-      "count": 10
     },
     {
       "keyword": "Louis Rossmann",
@@ -181,10 +185,6 @@
     {
       "keyword": "The Rest Is Science",
       "count": 4
-    },
-    {
-      "keyword": "The Daily Show",
-      "count": 2
     },
     {
       "keyword": "UAP, UFO",
@@ -312,7 +312,7 @@
     },
     {
       "keyword": "More Perfect Union, AI",
-      "count": 2
+      "count": 1
     },
     {
       "keyword": "UFO, UAP, whistleblower",
@@ -330,11 +330,11 @@
   "dailySummary": [
     {
       "date": "2026-12-18",
-      "videos": 17
+      "videos": 30
     },
     {
       "date": "2026-12-17",
-      "videos": 32
+      "videos": 21
     },
     {
       "date": "2026-12-16",
@@ -358,7 +358,7 @@
     },
     {
       "date": "2026-12-11",
-      "videos": 12
+      "videos": 11
     },
     {
       "date": "2026-12-10",
@@ -370,7 +370,7 @@
     },
     {
       "date": "2026-12-08",
-      "videos": 7
+      "videos": 6
     },
     {
       "date": "2026-12-07",
@@ -563,28 +563,48 @@
     {
       "date": "2026-10-20",
       "videos": 2
-    },
-    {
-      "date": "2026-10-19",
-      "videos": 1
     }
   ],
   "topKeywordsWeek": [
-    {
-      "keyword": "MS NOW",
-      "matches": 7
-    },
     {
       "keyword": "Reuters",
       "matches": 8
     },
     {
-      "keyword": "Reuters, AI",
+      "keyword": "MS NOW, testimony",
       "matches": 1
+    },
+    {
+      "keyword": "More Perfect Union",
+      "matches": 4
+    },
+    {
+      "keyword": "PBS NewsHour",
+      "matches": 5
+    },
+    {
+      "keyword": "MS NOW",
+      "matches": 6
     },
     {
       "keyword": "Associated Press",
       "matches": 10
+    },
+    {
+      "keyword": "testimony, UAP, whistleblower",
+      "matches": 1
+    },
+    {
+      "keyword": "Conan O'Brien",
+      "matches": 6
+    },
+    {
+      "keyword": "The Daily Show",
+      "matches": 2
+    },
+    {
+      "keyword": "Reuters, AI",
+      "matches": 1
     },
     {
       "keyword": "MS NOW, AI",
@@ -596,11 +616,7 @@
     },
     {
       "keyword": "PBS NewsHour, AI",
-      "matches": 2
-    },
-    {
-      "keyword": "PBS NewsHour",
-      "matches": 4
+      "matches": 1
     },
     {
       "keyword": "PBS NewsHour, testimony",
@@ -615,24 +631,8 @@
       "matches": 4
     },
     {
-      "keyword": "Associated Press, testimony, AI",
-      "matches": 1
-    },
-    {
-      "keyword": "PBS NewsHour, AI, artificial intelligence",
-      "matches": 1
-    },
-    {
-      "keyword": "More Perfect Union",
-      "matches": 4
-    },
-    {
       "keyword": "NOVA",
-      "matches": 5
-    },
-    {
-      "keyword": "Conan O'Brien",
-      "matches": 5
+      "matches": 4
     },
     {
       "keyword": "Louis Rossmann",
@@ -649,10 +649,6 @@
     {
       "keyword": "The Rest Is Science",
       "matches": 2
-    },
-    {
-      "keyword": "The Daily Show",
-      "matches": 1
     },
     {
       "keyword": "UAP, UFO",
@@ -708,329 +704,369 @@
       "title": "This 1 Hidden Part Of Your Brain Is The Reason You'll FAIL Your New Year's Goals! | Joe Hudson",
       "channel": "Diary of a CEO",
       "videoId": "mdYvVIWqg_8",
-      "viewsPerHour": 24580,
-      "views": 818665,
-      "ageHours": 33.3
+      "viewsPerHour": 24500,
+      "views": 864799,
+      "ageHours": 35.3
     },
     {
-      "title": "Howard Lutnick hearing LIVE: Testimony on Nvidia",
-      "channel": "Associated Press",
-      "videoId": "vesCKv5eKHs",
-      "viewsPerHour": 12483,
-      "views": 296859,
-      "ageHours": 23.8
+      "title": "The Best of Desi Lydic at the Desk in 2026 | The Daily Show",
+      "channel": "The Daily Show",
+      "videoId": "qkhuW9Xx9fc",
+      "viewsPerHour": 19960,
+      "views": 105803,
+      "ageHours": 5.3
+    },
+    {
+      "title": "LIVE: Funeral for chef ‘Jacky’ Liang killed in New York subway attack",
+      "channel": "Reuters",
+      "videoId": "JQ3kajkM538",
+      "viewsPerHour": 13156,
+      "views": 19601,
+      "ageHours": 1.5
     },
     {
       "title": "I Went To South Carolina: Democrats Should Be Nervous About 2028",
       "channel": "More Perfect Union",
       "videoId": "m6oBvOVvjnk",
-      "viewsPerHour": 12281,
-      "views": 303414,
-      "ageHours": 24.7
+      "viewsPerHour": 12202,
+      "views": 325762,
+      "ageHours": 26.7
+    },
+    {
+      "title": "Congressman Discusses Alien Biological Material - Eric Burlison | ep. 111",
+      "channel": "Area 52",
+      "videoId": "ofBfiYsz9VU",
+      "viewsPerHour": 11127,
+      "views": 25431,
+      "ageHours": 2.3
     },
     {
       "title": "Why Are Wine Bottles Green?",
       "channel": "The Rest Is Science",
       "videoId": "-LT33kvn0ds",
-      "viewsPerHour": 8122,
-      "views": 334768,
-      "ageHours": 41.2
+      "viewsPerHour": 7945,
+      "views": 343316,
+      "ageHours": 43.2
     },
     {
       "title": "PBS News Hour full episode, Dec. 17, 2026",
       "channel": "PBS NewsHour",
       "videoId": "SMVFCaMMrBs",
-      "viewsPerHour": 6524,
+      "viewsPerHour": 5839,
       "views": 110688,
-      "ageHours": 17
+      "ageHours": 19
     },
     {
-      "title": "LIVE: Senate holds a vote to override Trump’s veto of Epstein files bill",
-      "channel": "Associated Press",
-      "videoId": "SEdiSMFTn7w",
-      "viewsPerHour": 4551,
-      "views": 111757,
-      "ageHours": 24.6
+      "title": "The FIGHT is coming... GET READY!': Fmr. Rep. says GOP rift with Trump will grow",
+      "channel": "MS NOW",
+      "videoId": "zPTwrH-fX7M",
+      "viewsPerHour": 4767,
+      "views": 8505,
+      "ageHours": 1.8
+    },
+    {
+      "title": "Elon Musk Would Owe $300 Million Under This New Law",
+      "channel": "More Perfect Union",
+      "videoId": "ybbZcFKfF00",
+      "viewsPerHour": 4526,
+      "views": 7769,
+      "ageHours": 1.7
     },
     {
       "title": "Lawrence: We've never heard anything in the 228 pre-Trump years like Lutnick's Senate hearing",
       "channel": "MS NOW",
       "videoId": "m1U2pjodG5k",
-      "viewsPerHour": 4113,
+      "viewsPerHour": 3566,
       "views": 53335,
-      "ageHours": 13
+      "ageHours": 15
     },
     {
       "title": "Joe Rogan Drops a Truly BIZARRE UFO Revelation",
       "channel": "Post Disclosure World",
       "videoId": "J0qI9bVFPP4",
-      "viewsPerHour": 2938,
-      "views": 48732,
-      "ageHours": 16.6
+      "viewsPerHour": 2749,
+      "views": 51074,
+      "ageHours": 18.6
     },
     {
       "title": "Dark Matter: Solved? | Particles of Thought | David Kaiser",
       "channel": "NOVA",
       "videoId": "-m0OYvtK9r8",
-      "viewsPerHour": 2022,
-      "views": 50663,
-      "ageHours": 25.1
+      "viewsPerHour": 1947,
+      "views": 52664,
+      "ageHours": 27
     },
     {
       "title": "Supreme Court lets viewer sue Paramount for sharing his video history with Facebook",
       "channel": "Louis Rossmann",
       "videoId": "WfYfcX1t3cI",
-      "viewsPerHour": 1297,
+      "viewsPerHour": 1207,
       "views": 34618,
-      "ageHours": 26.7
+      "ageHours": 28.7
+    },
+    {
+      "title": "Into the Duneiverse! | Bley's Arcade",
+      "channel": "Conan O'Brien",
+      "videoId": "Ut0JKTJF3mk",
+      "viewsPerHour": 1112,
+      "views": 4775,
+      "ageHours": 4.3
     },
     {
       "title": "Eric Burlison Drops a UFO BOMBSHELL",
       "channel": "Post Disclosure World",
       "videoId": "T6JJwViD-Hk",
-      "viewsPerHour": 1122,
-      "views": 25994,
-      "ageHours": 23.2
+      "viewsPerHour": 1057,
+      "views": 26593,
+      "ageHours": 25.2
     },
     {
       "title": "PBS News Hour live episode, Dec. 17, 2026",
       "channel": "PBS NewsHour",
       "videoId": "QddfNIUNPdg",
-      "viewsPerHour": 1007,
+      "viewsPerHour": 910,
       "views": 18996,
-      "ageHours": 18.9
+      "ageHours": 20.9
     },
     {
-      "title": "WATCH LIVE: Lutnick faces Senate questioning on oversight of Nvidia AI chip exports to China",
+      "title": "WATCH LIVE: Senate approves 5-year farm bill, sending to Trump to sign",
       "channel": "PBS NewsHour",
-      "videoId": "N96cv3VPfKk",
-      "viewsPerHour": 943,
-      "views": 22471,
-      "ageHours": 23.8
+      "videoId": "bmEDwBMPMas",
+      "viewsPerHour": 852,
+      "views": 3676,
+      "ageHours": 4.3
     },
     {
-      "title": "How a warming climate is reshaping this winter wonderland",
-      "channel": "PBS NewsHour",
-      "videoId": "zoHram50RCg",
-      "viewsPerHour": 878,
-      "views": 15151,
-      "ageHours": 17.3
+      "title": "‘NOBODY ACCOUNTABLE!’: Rahm Emanuel SLAMS Lutnick hearing BLAME GAME",
+      "channel": "MS NOW",
+      "videoId": "sTRFhBN_yws",
+      "viewsPerHour": 847,
+      "views": 1449,
+      "ageHours": 1.7
+    },
+    {
+      "title": "LIVE: Chuck Schumer gives a preview of the new Democratic agenda",
+      "channel": "Associated Press",
+      "videoId": "oTEVtuuewq4",
+      "viewsPerHour": 808,
+      "views": 1810,
+      "ageHours": 2.2
     },
     {
       "title": "The Jellyfish UFO Over Alaska. Nobody Can Tell You How Big It Is.",
       "channel": "Chris Lehto",
       "videoId": "G71qvYULnfo",
-      "viewsPerHour": 852,
-      "views": 19846,
-      "ageHours": 23.3
+      "viewsPerHour": 805,
+      "views": 20372,
+      "ageHours": 25.3
+    },
+    {
+      "title": "How a warming climate is reshaping this winter wonderland",
+      "channel": "PBS NewsHour",
+      "videoId": "zoHram50RCg",
+      "viewsPerHour": 787,
+      "views": 15151,
+      "ageHours": 19.3
     },
     {
       "title": "LG learned nothing from the spying scandal: now its TVs cheat benchmarks & reviews 🤦",
       "channel": "Louis Rossmann",
       "videoId": "yMQ2tE3tllc",
-      "viewsPerHour": 672,
+      "viewsPerHour": 639,
       "views": 26196,
-      "ageHours": 39
+      "ageHours": 41
     },
     {
       "title": "The end of Trump's reign': Congress shows new teeth to Trump's commerce secretary",
       "channel": "MS NOW",
       "videoId": "6Z9q2r8PMyo",
-      "viewsPerHour": 617,
+      "viewsPerHour": 529,
       "views": 7388,
-      "ageHours": 12
+      "ageHours": 14
     },
     {
-      "title": "Give me a frigging break!': Psaki not buying Trump's Epstein bill veto excuse",
-      "channel": "MS NOW",
-      "videoId": "8K0Uz2FqayM",
-      "viewsPerHour": 464,
-      "views": 5458,
-      "ageHours": 11.8
+      "title": "WATCH LIVE: Senate Democrats lay out party’s vision for new majority next year",
+      "channel": "PBS NewsHour",
+      "videoId": "vOfSN63yJbo",
+      "viewsPerHour": 472,
+      "views": 814,
+      "ageHours": 1.7
     },
     {
       "title": "A Fan Wants To Give Conan A Drag Makeover | Conan O'Brien Needs A Fan",
       "channel": "Conan O'Brien",
       "videoId": "njeB4G4bi84",
-      "viewsPerHour": 434,
+      "viewsPerHour": 403,
       "views": 11415,
-      "ageHours": 26.3
+      "ageHours": 28.3
     },
     {
-      "title": "Stop engaging in this COVER-UP': Rep. Walkinshaw on Epstein override, upcoming Dem oversight",
+      "title": "Give me a frigging break!': Psaki not buying Trump's Epstein bill veto excuse",
       "channel": "MS NOW",
-      "videoId": "tXQK4lElHPk",
-      "viewsPerHour": 415,
-      "views": 2404,
-      "ageHours": 5.8
+      "videoId": "8K0Uz2FqayM",
+      "viewsPerHour": 397,
+      "views": 5458,
+      "ageHours": 13.8
     },
     {
       "title": "Could BRING DOWN this presidency': Ex-Trump staffer reveals Trump scandal is going to get 'BIGGER'",
       "channel": "MS NOW",
       "videoId": "lZflYMJCAuk",
-      "viewsPerHour": 414,
+      "viewsPerHour": 372,
       "views": 7340,
-      "ageHours": 17.7
-    },
-    {
-      "title": "WATCH LIVE: Senate expected to vote on override of Trump veto on Epstein bill",
-      "channel": "PBS NewsHour",
-      "videoId": "FfYF2idYdnU",
-      "viewsPerHour": 407,
-      "views": 11150,
-      "ageHours": 27.4
+      "ageHours": 19.7
     },
     {
       "title": "Largest veto override vote in HISTORY': WATCH 1-Year of Epstein Transparency Act process UNFOLD",
       "channel": "MS NOW",
       "videoId": "g3G--VoPvuY",
-      "viewsPerHour": 353,
+      "viewsPerHour": 317,
       "views": 6234,
-      "ageHours": 17.7
+      "ageHours": 19.7
+    },
+    {
+      "title": "Stop engaging in this COVER-UP': Rep. Walkinshaw on Epstein override, upcoming Dem oversight",
+      "channel": "MS NOW",
+      "videoId": "tXQK4lElHPk",
+      "viewsPerHour": 309,
+      "views": 2404,
+      "ageHours": 7.8
     },
     {
       "title": "AP reporter describes Howard Lutnick as 'defensive' in Senate hearing",
       "channel": "Associated Press",
       "videoId": "z26gyekHu8w",
-      "viewsPerHour": 323,
+      "viewsPerHour": 290,
       "views": 5607,
-      "ageHours": 17.4
+      "ageHours": 19.3
     },
     {
       "title": "FBI arrests a pastor for allegedly using $2M in church funds for Tesla cars and home",
       "channel": "Associated Press",
       "videoId": "dEyHJHWxdNo",
-      "viewsPerHour": 303,
+      "viewsPerHour": 276,
       "views": 5980,
-      "ageHours": 19.7
+      "ageHours": 21.7
     },
     {
       "title": "Rwanda’s Children of Genocide Seek the Truth",
       "channel": "Real Stories",
       "videoId": "Wz-9EbGXxQQ",
-      "viewsPerHour": 255,
-      "views": 5939,
-      "ageHours": 23.3
+      "viewsPerHour": 241,
+      "views": 6099,
+      "ageHours": 25.3
     },
     {
       "title": "EU regulators fine TikTok $2 billion for its addictive design",
       "channel": "Associated Press",
       "videoId": "vph9xSFcQmQ",
-      "viewsPerHour": 223,
+      "viewsPerHour": 199,
       "views": 3638,
-      "ageHours": 16.3
+      "ageHours": 18.3
     },
     {
       "title": "LIVE: Royal cremation procession for Thailand's Queen Mother Sirikit",
       "channel": "Associated Press",
       "videoId": "h0JRDgGKJ5Q",
-      "viewsPerHour": 179,
+      "viewsPerHour": 147,
       "views": 1649,
-      "ageHours": 9.2
+      "ageHours": 11.2
     },
     {
       "title": "LIVE: Security deploy in Jurf al-Sakhar ahead of Iraqi prime minister's visit",
       "channel": "Reuters",
       "videoId": "bdrsJFlKNbs",
-      "viewsPerHour": 134,
+      "viewsPerHour": 108,
       "views": 1106,
-      "ageHours": 8.3
+      "ageHours": 10.2
     },
     {
-      "title": "Why cartels are gunning down social media influencers in Mexico",
+      "title": "Taiwan receives 3 more F-16V fighter jets from the US",
       "channel": "Associated Press",
-      "videoId": "VX9Bp_9FCpk",
-      "viewsPerHour": 110,
-      "views": 855,
-      "ageHours": 7.8
+      "videoId": "RgTCpwVl2Xs",
+      "viewsPerHour": 94,
+      "views": 273,
+      "ageHours": 2.9
     },
     {
       "title": "Andy Burnham says the UK will abolish the House of Lords",
       "channel": "Associated Press",
       "videoId": "ncNdYEtxz2A",
-      "viewsPerHour": 100,
+      "viewsPerHour": 90,
       "views": 1881,
-      "ageHours": 18.9
+      "ageHours": 20.9
+    },
+    {
+      "title": "Why cartels are gunning down social media influencers in Mexico",
+      "channel": "Associated Press",
+      "videoId": "VX9Bp_9FCpk",
+      "viewsPerHour": 88,
+      "views": 855,
+      "ageHours": 9.8
     },
     {
       "title": "Flula Borg Explains German Christmas Traditions | CONAN on TBS",
       "channel": "Conan O'Brien",
       "videoId": "5gHBw22pR1c",
-      "viewsPerHour": 68,
+      "viewsPerHour": 63,
       "views": 1718,
-      "ageHours": 25.3
+      "ageHours": 27.3
     },
     {
       "title": "Eisenkot has already reversed some Netanyahu policies in his first week",
       "channel": "Associated Press",
       "videoId": "QRjmuANbxf0",
-      "viewsPerHour": 66,
+      "viewsPerHour": 60,
       "views": 1214,
-      "ageHours": 18.3
+      "ageHours": 20.3
+    },
+    {
+      "title": "LIVE: UN Security Council meets on Middle East",
+      "channel": "Reuters",
+      "videoId": "FfvIRwp6E5Y",
+      "viewsPerHour": 55,
+      "views": 114,
+      "ageHours": 2.1
+    },
+    {
+      "title": "LIVE: Incoming Senate majority leader Schumer lays out plan for Congress",
+      "channel": "Reuters",
+      "videoId": "hkDWxvO7iLo",
+      "viewsPerHour": 49,
+      "views": 103,
+      "ageHours": 2.1
     },
     {
       "title": "Japan interest rates, Howard Lutnick and tech stocks Santa rally | Morning Bid",
       "channel": "Reuters",
       "videoId": "xwDr374sOtc",
-      "viewsPerHour": 52,
+      "viewsPerHour": 40,
       "views": 348,
-      "ageHours": 6.7
+      "ageHours": 8.7
     },
     {
       "title": "LIVE: Rescuers race to reach Indian miners",
       "channel": "Reuters",
       "videoId": "cEXHRlwsaRg",
-      "viewsPerHour": 46,
+      "viewsPerHour": 40,
       "views": 610,
-      "ageHours": 13.3
-    },
-    {
-      "title": "LIVE: Outside Maduro hearing in New York",
-      "channel": "Reuters",
-      "videoId": "PY4qP_ZN4Zo",
-      "viewsPerHour": 31,
-      "views": 792,
-      "ageHours": 25.8
+      "ageHours": 15.3
     },
     {
       "title": "Sex Pistols' former London flat opens to new musicians",
       "channel": "Reuters",
       "videoId": "UnYivWuSEdw",
-      "viewsPerHour": 12,
+      "viewsPerHour": 9,
       "views": 75,
-      "ageHours": 6.2
-    },
-    {
-      "title": "House votes to override Trump's veto of Epstein transparency bill",
-      "channel": "Associated Press",
-      "videoId": "smVV9Abl7BI",
-      "viewsPerHour": 11,
-      "views": 271,
-      "ageHours": 23.8
-    },
-    {
-      "title": "LIVE: UN Security Council meeting on the Middle East",
-      "channel": "Reuters",
-      "videoId": "wTKWJzBgF1k",
-      "viewsPerHour": 11,
-      "views": 271,
-      "ageHours": 25.3
-    },
-    {
-      "title": "WATCH: Sen. Alsobrooks questions Lutnick in hearing on Nvidia AI chips and China",
-      "channel": "PBS NewsHour",
-      "videoId": "04ncIz7eOSw",
-      "viewsPerHour": 11,
-      "views": 252,
-      "ageHours": 23.9
+      "ageHours": 8.2
     },
     {
       "title": "Sen. Kim alleges Lutnick 'slow-played' Nvidia probes for financial gain",
       "channel": "PBS NewsHour",
       "videoId": "vP-ZaiiUL-0",
-      "viewsPerHour": 10,
+      "viewsPerHour": 9,
       "views": 169,
-      "ageHours": 17.6
+      "ageHours": 19.6
     },
     {
       "title": "LIVE: Qatar celebrates its national day",
@@ -1038,15 +1074,7 @@
       "videoId": "GUeQVIgz-xs",
       "viewsPerHour": 4,
       "views": 49,
-      "ageHours": 11.6
-    },
-    {
-      "title": "LIVE: Protesters block major junctions across Israel after Netanyahu rally call",
-      "channel": "Reuters",
-      "videoId": "041UYcZJyQM",
-      "viewsPerHour": 4,
-      "views": 84,
-      "ageHours": 23.7
+      "ageHours": 13.6
     },
     {
       "title": "News Wrap: Farm bill clears procedural hurdle in Senate",
@@ -1054,15 +1082,7 @@
       "videoId": "30hy2wCkUK8",
       "viewsPerHour": 2,
       "views": 32,
-      "ageHours": 17.6
-    },
-    {
-      "title": "He has a TANK FULL OF PIRANHAS!': Daniel Radcliffe on working with Tracy Morgan",
-      "channel": "MS NOW",
-      "videoId": "IPLLsYykaU0",
-      "viewsPerHour": 1,
-      "views": 29,
-      "ageHours": 23.5
+      "ageHours": 19.6
     },
     {
       "title": "Star pours: Japanese team set to brew 'space beer‌'",
@@ -1070,7 +1090,7 @@
       "videoId": "QuqT4cUL108",
       "viewsPerHour": 1,
       "views": 12,
-      "ageHours": 11.6
+      "ageHours": 13.6
     },
     {
       "title": "LIVE: Luigi Mangione sentencing in UnitedHealthcare CEO killing",
@@ -1078,15 +1098,7 @@
       "videoId": "9u93L-NuMTY",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 8.1
-    },
-    {
-      "title": "LIVE: Senate to vote on OVERRIDING TRUMP'S VETO on Epstein Files bill",
-      "channel": "MS NOW",
-      "videoId": "BNlb4jrdoFQ",
-      "viewsPerHour": 0,
-      "views": 0,
-      "ageHours": 23.6
+      "ageHours": 10.1
     },
     {
       "title": "The 1933 UFO Crash: A Web of Secrets - Magenta Project",
@@ -1094,7 +1106,7 @@
       "videoId": "A5yp9NjPTbw",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 27.8
+      "ageHours": 29.7
     }
   ]
 }
