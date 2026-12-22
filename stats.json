@@ -1,28 +1,36 @@
 {
   "videosPerChannel": [
     {
+      "channel": "Associated Press",
+      "count": 7
+    },
+    {
       "channel": "MS NOW",
       "count": 6
     },
     {
-      "channel": "PBS NewsHour",
-      "count": 5
-    },
-    {
-      "channel": "Associated Press",
-      "count": 8
+      "channel": "Reuters",
+      "count": 7
     },
     {
       "channel": "The Hill",
-      "count": 2
+      "count": 3
+    },
+    {
+      "channel": "Louis Rossmann",
+      "count": 20
+    },
+    {
+      "channel": "Post Disclosure World",
+      "count": 32
+    },
+    {
+      "channel": "PBS NewsHour",
+      "count": 7
     },
     {
       "channel": "More Perfect Union",
       "count": 21
-    },
-    {
-      "channel": "Reuters",
-      "count": 7
     },
     {
       "channel": "Jeremy Corbell",
@@ -46,11 +54,7 @@
     },
     {
       "channel": "Diary of a CEO",
-      "count": 4
-    },
-    {
-      "channel": "Post Disclosure World",
-      "count": 31
+      "count": 3
     },
     {
       "channel": "The Rest Is Science",
@@ -59,10 +63,6 @@
     {
       "channel": "Real Stories",
       "count": 42
-    },
-    {
-      "channel": "Louis Rossmann",
-      "count": 19
     },
     {
       "channel": "History",
@@ -103,28 +103,12 @@
   ],
   "keywordFrequency": [
     {
-      "keyword": "MS NOW",
-      "count": 4
-    },
-    {
-      "keyword": "PBS NewsHour",
-      "count": 4
-    },
-    {
       "keyword": "Associated Press",
-      "count": 9
+      "count": 8
     },
     {
-      "keyword": "More Perfect Union",
-      "count": 20
-    },
-    {
-      "keyword": "Reuters, AI",
-      "count": 2
-    },
-    {
-      "keyword": "Corbell, anomalous, George Knapp, UAP, whistleblower",
-      "count": 4
+      "keyword": "MS NOW",
+      "count": 5
     },
     {
       "keyword": "Reuters",
@@ -135,8 +119,32 @@
       "count": 20
     },
     {
-      "keyword": "MS NOW, AI",
+      "keyword": "Reuters, AI",
       "count": 2
+    },
+    {
+      "keyword": "Louis Rossmann",
+      "count": 18
+    },
+    {
+      "keyword": "Corbell, UFO",
+      "count": 1
+    },
+    {
+      "keyword": "PBS NewsHour",
+      "count": 6
+    },
+    {
+      "keyword": "More Perfect Union",
+      "count": 20
+    },
+    {
+      "keyword": "Corbell, anomalous, George Knapp, UAP, whistleblower",
+      "count": 4
+    },
+    {
+      "keyword": "MS NOW, AI",
+      "count": 1
     },
     {
       "keyword": "Corbell, Amazon Prime, George Knapp, UAP, UFO",
@@ -173,10 +181,6 @@
     {
       "keyword": "UFO, Grusch",
       "count": 1
-    },
-    {
-      "keyword": "Louis Rossmann",
-      "count": 17
     },
     {
       "keyword": "The Interview",
@@ -325,8 +329,12 @@
   ],
   "dailySummary": [
     {
+      "date": "2026-12-22",
+      "videos": 12
+    },
+    {
       "date": "2026-12-21",
-      "videos": 36
+      "videos": 28
     },
     {
       "date": "2026-12-20",
@@ -382,7 +390,7 @@
     },
     {
       "date": "2026-12-07",
-      "videos": 6
+      "videos": 5
     },
     {
       "date": "2026-12-06",
@@ -563,28 +571,12 @@
   ],
   "topKeywordsWeek": [
     {
-      "keyword": "MS NOW",
-      "matches": 4
-    },
-    {
-      "keyword": "PBS NewsHour",
-      "matches": 4
-    },
-    {
       "keyword": "Associated Press",
-      "matches": 9
+      "matches": 8
     },
     {
-      "keyword": "More Perfect Union",
-      "matches": 4
-    },
-    {
-      "keyword": "Reuters, AI",
-      "matches": 2
-    },
-    {
-      "keyword": "Corbell, anomalous, George Knapp, UAP, whistleblower",
-      "matches": 1
+      "keyword": "MS NOW",
+      "matches": 5
     },
     {
       "keyword": "Reuters",
@@ -592,11 +584,35 @@
     },
     {
       "keyword": "AI",
+      "matches": 5
+    },
+    {
+      "keyword": "Reuters, AI",
+      "matches": 2
+    },
+    {
+      "keyword": "Louis Rossmann",
+      "matches": 6
+    },
+    {
+      "keyword": "Corbell, UFO",
+      "matches": 1
+    },
+    {
+      "keyword": "PBS NewsHour",
+      "matches": 6
+    },
+    {
+      "keyword": "More Perfect Union",
       "matches": 4
     },
     {
+      "keyword": "Corbell, anomalous, George Knapp, UAP, whistleblower",
+      "matches": 1
+    },
+    {
       "keyword": "MS NOW, AI",
-      "matches": 2
+      "matches": 1
     },
     {
       "keyword": "Corbell, Amazon Prime, George Knapp, UAP, UFO",
@@ -604,7 +620,7 @@
     },
     {
       "keyword": "Conan O'Brien",
-      "matches": 6
+      "matches": 5
     },
     {
       "keyword": "The Daily Show",
@@ -633,10 +649,6 @@
     {
       "keyword": "UFO, Grusch",
       "matches": 1
-    },
-    {
-      "keyword": "Louis Rossmann",
-      "matches": 5
     },
     {
       "keyword": "The Interview",
@@ -680,297 +692,329 @@
       "title": "Passive Income Experts: Nobody Sees This 2027 Opportunity Yet! | Daniel Priestley & Chris Koerner",
       "channel": "Diary of a CEO",
       "videoId": "xxu6uc6Xxdc",
-      "viewsPerHour": 57004,
-      "views": 1556286,
-      "ageHours": 27.3
+      "viewsPerHour": 53855,
+      "views": 1686499,
+      "ageHours": 31.3
     },
     {
       "title": "Why ESPN Sucks Now",
       "channel": "More Perfect Union",
       "videoId": "3Yf0sf2uAV4",
-      "viewsPerHour": 11739,
-      "views": 149839,
-      "ageHours": 12.8
+      "viewsPerHour": 10324,
+      "views": 173221,
+      "ageHours": 16.8
+    },
+    {
+      "title": "PBS News Hour full episode, Dec. 21, 2026",
+      "channel": "PBS NewsHour",
+      "videoId": "R5boX9nyiIA",
+      "viewsPerHour": 8618,
+      "views": 128889,
+      "ageHours": 15
     },
     {
       "title": "The Day Rome Saw Seven Suns",
       "channel": "The Rest Is Science",
       "videoId": "EigqiaQlGDs",
-      "viewsPerHour": 8953,
-      "views": 333930,
-      "ageHours": 37.3
+      "viewsPerHour": 8339,
+      "views": 344489,
+      "ageHours": 41.3
     },
     {
       "title": "30 F**king Years of Christmas on TDS: Michael Kosta & Troy Iwata Raise a Glass | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "--tsgoM5tng",
-      "viewsPerHour": 6176,
-      "views": 131520,
-      "ageHours": 21.3
+      "viewsPerHour": 5580,
+      "views": 141233,
+      "ageHours": 25.3
+    },
+    {
+      "title": "Kathy Hochul vetoes New York surveillance pricing ban over discounts the bill allowed",
+      "channel": "Louis Rossmann",
+      "videoId": "lusH7iA5IdQ",
+      "viewsPerHour": 4746,
+      "views": 47328,
+      "ageHours": 10
     },
     {
       "title": "AI Is Now Swallowing Physics",
       "channel": "Theories of Everything",
       "videoId": "AtXum8F1sno",
-      "viewsPerHour": 3812,
-      "views": 85160,
-      "ageHours": 22.3
+      "viewsPerHour": 3461,
+      "views": 91214,
+      "ageHours": 26.4
+    },
+    {
+      "title": "Remembering Frankie Valli's life and iconic musical career",
+      "channel": "PBS NewsHour",
+      "videoId": "beWiojBIrTQ",
+      "viewsPerHour": 2212,
+      "views": 33618,
+      "ageHours": 15.2
     },
     {
       "title": "NASA’s Alien Spacecraft Recording & The Truth About ALIEN MUMMIES",
       "channel": "Jeremy Corbell",
       "videoId": "aw_gGOCUxhM",
-      "viewsPerHour": 1894,
-      "views": 36996,
-      "ageHours": 19.5
+      "viewsPerHour": 2169,
+      "views": 51080,
+      "ageHours": 23.5
+    },
+    {
+      "title": "The Rachel Maddow Show - Dec. 21 | Audio Only",
+      "channel": "MS NOW",
+      "videoId": "q_pCKCnE7TA",
+      "viewsPerHour": 2100,
+      "views": 18519,
+      "ageHours": 8.8
+    },
+    {
+      "title": "Jeremy Corbell Makes an INSANE Claim About 2027 Alien Invasion",
+      "channel": "Post Disclosure World",
+      "videoId": "RTAYgoCp2ZI",
+      "viewsPerHour": 1310,
+      "views": 17038,
+      "ageHours": 13
     },
     {
       "title": "NASA: \"ALIEN CRAFT OBSERVED\"",
       "channel": "Jeremy Corbell",
       "videoId": "RwE13XymAG0",
-      "viewsPerHour": 1563,
-      "views": 23457,
-      "ageHours": 15
+      "viewsPerHour": 1299,
+      "views": 24713,
+      "ageHours": 19
     },
     {
       "title": "PBS News Hour live episode, Dec. 21, 2026",
       "channel": "PBS NewsHour",
       "videoId": "EzMEY0xBm3k",
-      "viewsPerHour": 1316,
+      "viewsPerHour": 1008,
       "views": 17260,
-      "ageHours": 13.1
-    },
-    {
-      "title": "He Asked AI to Find Planet 9. It Found a New World Instead.",
-      "channel": "Chris Lehto",
-      "videoId": "w8BAOCtMu6g",
-      "viewsPerHour": 959,
-      "views": 16585,
-      "ageHours": 17.3
+      "ageHours": 17.1
     },
     {
       "title": "The UFO Disclosure Story Just Took a STRANGE Turn",
       "channel": "Post Disclosure World",
       "videoId": "1mNthxL87Og",
-      "viewsPerHour": 903,
-      "views": 32063,
-      "ageHours": 35.5
+      "viewsPerHour": 815,
+      "views": 32209,
+      "ageHours": 39.5
+    },
+    {
+      "title": "He Asked AI to Find Planet 9. It Found a New World Instead.",
+      "channel": "Chris Lehto",
+      "videoId": "w8BAOCtMu6g",
+      "viewsPerHour": 811,
+      "views": 17288,
+      "ageHours": 21.3
     },
     {
       "title": "LIVE: NASA hold a press conference about the moon base",
       "channel": "Associated Press",
       "videoId": "_TMsMVbmyYM",
-      "viewsPerHour": 834,
+      "viewsPerHour": 697,
       "views": 16946,
-      "ageHours": 20.3
+      "ageHours": 24.3
     },
     {
       "title": "Jeff Garlin (Full Episode) | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "jMGCmVnl5pE",
-      "viewsPerHour": 810,
+      "viewsPerHour": 676,
       "views": 16443,
-      "ageHours": 20.3
+      "ageHours": 24.3
     },
     {
       "title": "WATCH LIVE: House expected to vote on AI chip export limits passed by the Senate",
       "channel": "PBS NewsHour",
       "videoId": "ejOgA_V4hOw",
-      "viewsPerHour": 524,
+      "viewsPerHour": 443,
       "views": 11532,
-      "ageHours": 22
+      "ageHours": 26
     },
     {
-      "title": "WATCH LIVE: SpaceX attempts Starship launch after fuel leak stopped earlier countdown",
-      "channel": "PBS NewsHour",
-      "videoId": "CQ6sXahVl_4",
-      "viewsPerHour": 361,
-      "views": 6276,
-      "ageHours": 17.4
+      "title": "TROUBLEMAKER' Netanyahu UNDERMINES new Israeli govt. before Trump-Eisenkot meeting",
+      "channel": "MS NOW",
+      "videoId": "pZ2VvUTKjsg",
+      "viewsPerHour": 353,
+      "views": 1408,
+      "ageHours": 4
     },
     {
       "title": "I Took Silicon Valley's Smart Drugs To Make Me A Genius",
       "channel": "Real Stories",
       "videoId": "QQLKVwmbw08",
-      "viewsPerHour": 345,
-      "views": 14239,
-      "ageHours": 41.3
+      "viewsPerHour": 319,
+      "views": 14453,
+      "ageHours": 45.3
     },
     {
-      "title": "LIVE: Pope Leo XIV delivers annual Christmas address to Vatican officials",
-      "channel": "Associated Press",
-      "videoId": "z3KvSexD1iU",
-      "viewsPerHour": 324,
-      "views": 8394,
-      "ageHours": 25.9
-    },
-    {
-      "title": "NO BASIS IN REALITY': Trump submits report of alleged 'election fraud'",
-      "channel": "MS NOW",
-      "videoId": "XjpW0wmt1tQ",
-      "viewsPerHour": 321,
-      "views": 7649,
-      "ageHours": 23.8
+      "title": "WATCH LIVE: SpaceX attempts Starship launch after fuel leak stopped earlier countdown",
+      "channel": "PBS NewsHour",
+      "videoId": "CQ6sXahVl_4",
+      "viewsPerHour": 293,
+      "views": 6276,
+      "ageHours": 21.4
     },
     {
       "title": "Lemire: 2026 'LAME DUCK' Trump feels 'A LOT SMALLER'",
       "channel": "MS NOW",
       "videoId": "egBssewDjw0",
-      "viewsPerHour": 227,
+      "viewsPerHour": 185,
       "views": 4078,
-      "ageHours": 18
+      "ageHours": 22
     },
     {
       "title": "LIVE: Protesters rally against ICE at San Francisco airport",
       "channel": "Reuters",
       "videoId": "7GixCmSp0j0",
-      "viewsPerHour": 207,
+      "viewsPerHour": 165,
       "views": 3264,
-      "ageHours": 15.7
+      "ageHours": 19.8
     },
     {
-      "title": "ESCAPE OUR CONTROL!': Tech insiders issue DIRE AI warnings as Congress debates limits",
-      "channel": "MS NOW",
-      "videoId": "ocI7pZb1lE0",
-      "viewsPerHour": 170,
-      "views": 4139,
-      "ageHours": 24.3
+      "title": "Trump, Eisenkot to meet for first time, with Iran and Gaza on agenda",
+      "channel": "Reuters",
+      "videoId": "tSaMA7FMDUo",
+      "viewsPerHour": 151,
+      "views": 667,
+      "ageHours": 4.4
     },
     {
       "title": "WATCH LIVE: NASA holds chat about its vision for Moon Base and Artemis program",
       "channel": "PBS NewsHour",
       "videoId": "zxvMw-ZUrG8",
-      "viewsPerHour": 103,
+      "viewsPerHour": 86,
       "views": 2043,
-      "ageHours": 19.7
+      "ageHours": 23.8
+    },
+    {
+      "title": "Rescue underway after six-story building partially collapses in Turkey",
+      "channel": "Associated Press",
+      "videoId": "1NhDGHcv04I",
+      "viewsPerHour": 82,
+      "views": 422,
+      "ageHours": 5.1
     },
     {
       "title": "Big fat MISTAKE': Even loyal Trump allies BAIL on Iran war disaster",
       "channel": "MS NOW",
       "videoId": "oDLQF0PjNpk",
-      "viewsPerHour": 88,
+      "viewsPerHour": 66,
       "views": 1024,
-      "ageHours": 11.6
+      "ageHours": 15.6
+    },
+    {
+      "title": "OpenAI agents staged a virtual wedding and created a 'daughter' model",
+      "channel": "Reuters",
+      "videoId": "cZPaArVqXaA",
+      "viewsPerHour": 45,
+      "views": 240,
+      "ageHours": 5.3
     },
     {
       "title": "First Native American woman Governor to focus on Medicaid, childcare in New Mexico",
       "channel": "MS NOW",
       "videoId": "kEk5e7F6bLM",
-      "viewsPerHour": 49,
+      "viewsPerHour": 41,
       "views": 911,
-      "ageHours": 18.4
+      "ageHours": 22.4
     },
     {
       "title": "AI has potential to improve kids' lives, UNICEF says",
       "channel": "Reuters",
       "videoId": "SuQRGbSFDbQ",
-      "viewsPerHour": 46,
+      "viewsPerHour": 36,
       "views": 656,
-      "ageHours": 14.2
+      "ageHours": 18.2
     },
     {
-      "title": "OpenAI shuts down experiment after AI agents go rogue | Reuters World News‌",
+      "title": "LIVE: Macron welcomed by Lebanon's President Aoun",
       "channel": "Reuters",
-      "videoId": "-0Qk3j4LG8M",
-      "viewsPerHour": 31,
-      "views": 736,
-      "ageHours": 23.8
+      "videoId": "dDYzFCpywO8",
+      "viewsPerHour": 18,
+      "views": 79,
+      "ageHours": 4.4
     },
     {
       "title": "Clavicular' appears in court for arraignment hearing on rape charges",
       "channel": "Associated Press",
       "videoId": "G6gmzKWeU8I",
-      "viewsPerHour": 21,
+      "viewsPerHour": 17,
       "views": 388,
-      "ageHours": 18.3
+      "ageHours": 22.3
     },
     {
       "title": "Timothée Chalamet URGES lawmakers to pass guardrails on AI | RISING",
       "channel": "The Hill",
       "videoId": "na6Z9aRC_Pw",
-      "viewsPerHour": 18,
+      "viewsPerHour": 15,
       "views": 336,
-      "ageHours": 18.3
+      "ageHours": 22.3
     },
     {
       "title": "A rare look at the Iranian island caught in the fight for the Strait of Hormuz",
       "channel": "PBS NewsHour",
       "videoId": "xCL1K5_obMg",
-      "viewsPerHour": 16,
+      "viewsPerHour": 12,
       "views": 188,
-      "ageHours": 11.7
+      "ageHours": 15.7
     },
     {
       "title": "Sirens in Kuwait after it says air defences intercepted hostile targets",
       "channel": "Associated Press",
       "videoId": "h9XU3tyjFZM",
-      "viewsPerHour": 15,
+      "viewsPerHour": 11,
       "views": 181,
-      "ageHours": 12
+      "ageHours": 16
     },
     {
       "title": "Two baby mantled guereza monkeys steal the show at Prague Zoo",
       "channel": "Associated Press",
       "videoId": "o2YIyK26Vhc",
-      "viewsPerHour": 15,
+      "viewsPerHour": 11,
       "views": 181,
-      "ageHours": 12
+      "ageHours": 16
     },
     {
-      "title": "LIVE: Vessel traffic in Strait of Hormuz",
-      "channel": "Reuters",
-      "videoId": "XUvUgL9HDuI",
-      "viewsPerHour": 10,
-      "views": 247,
-      "ageHours": 25
-    },
-    {
-      "title": "LIVE: Astronauts relocate spacecraft on ISS",
-      "channel": "Reuters",
-      "videoId": "b9dpausn0Ug",
-      "viewsPerHour": 7,
-      "views": 160,
-      "ageHours": 24.3
-    },
-    {
-      "title": "Germ-on-germ warfare is saving a man's leg from amputation",
+      "title": "Some US families say bullying drove them to homeschooling",
       "channel": "Associated Press",
-      "videoId": "FwSaxp6JXwc",
-      "viewsPerHour": 6,
-      "views": 158,
-      "ageHours": 24.8
+      "videoId": "oUuLjtTdERE",
+      "viewsPerHour": 10,
+      "views": 39,
+      "ageHours": 3.8
+    },
+    {
+      "title": "Trump pushes investment accounts for kids, OpenAI halts rogue AI experiment - The Hill | NEWSNATION",
+      "channel": "The Hill",
+      "videoId": "saupLvXOnYA",
+      "viewsPerHour": 10,
+      "views": 52,
+      "ageHours": 5.3
     },
     {
       "title": "Who is Turning Point USA's 'dark horse' John McEntee?",
       "channel": "The Hill",
       "videoId": "86EZJPoeRIk",
-      "viewsPerHour": 5,
-      "views": 60,
-      "ageHours": 12.3
-    },
-    {
-      "title": "John McEntee used to carry Trump’s bags. Can he ride a social media wave into a campaign of his own?",
-      "channel": "Associated Press",
-      "videoId": "jZrXSNkiJXo",
       "viewsPerHour": 4,
-      "views": 51,
-      "ageHours": 11.9
+      "views": 60,
+      "ageHours": 16.3
     },
     {
       "title": "How the EU engaged with east Libya on migration despite rights concerns",
       "channel": "Reuters",
       "videoId": "jYYc3gGVsvY",
-      "viewsPerHour": 4,
+      "viewsPerHour": 3,
       "views": 72,
-      "ageHours": 17.9
+      "ageHours": 21.9
     },
     {
-      "title": "Chief Raoni's death tests Brazil’s Indigenous movement as it pushes for land rights",
+      "title": "John McEntee used to carry Trump’s bags. Can he ride a social media wave into a campaign of his own?",
       "channel": "Associated Press",
-      "videoId": "0HM1YHdZhdQ",
-      "viewsPerHour": 2,
-      "views": 40,
-      "ageHours": 23.8
+      "videoId": "jZrXSNkiJXo",
+      "viewsPerHour": 3,
+      "views": 51,
+      "ageHours": 15.9
     },
     {
       "title": "Traumatic' role sees 'Werwulf' star Taylor-Johnson not speak to family",
@@ -978,7 +1022,7 @@
       "videoId": "1EypJo6Kd-0",
       "viewsPerHour": 1,
       "views": 16,
-      "ageHours": 17.7
+      "ageHours": 21.7
     },
     {
       "title": "Willful IGNORANCE': Oversight Dem slams GOP allowing Trump's 'GRIFT'",
@@ -986,7 +1030,7 @@
       "videoId": "FLg3Kj_xWZ8",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 17.5
+      "ageHours": 21.5
     }
   ]
 }
