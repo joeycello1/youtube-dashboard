@@ -2,23 +2,39 @@
   "videosPerChannel": [
     {
       "channel": "MS NOW",
-      "count": 5
-    },
-    {
-      "channel": "Associated Press",
-      "count": 5
-    },
-    {
-      "channel": "Reuters",
       "count": 4
     },
     {
-      "channel": "Real Stories",
-      "count": 43
+      "channel": "Reuters",
+      "count": 3
+    },
+    {
+      "channel": "History",
+      "count": 48
+    },
+    {
+      "channel": "Associated Press",
+      "count": 6
+    },
+    {
+      "channel": "NOVA",
+      "count": 24
     },
     {
       "channel": "PBS NewsHour",
       "count": 4
+    },
+    {
+      "channel": "Conan O'Brien",
+      "count": 9
+    },
+    {
+      "channel": "The Daily Show",
+      "count": 3
+    },
+    {
+      "channel": "Real Stories",
+      "count": 42
     },
     {
       "channel": "The Hill",
@@ -27,14 +43,6 @@
     {
       "channel": "Disclosure Team",
       "count": 10
-    },
-    {
-      "channel": "NOVA",
-      "count": 23
-    },
-    {
-      "channel": "Conan O'Brien",
-      "count": 8
     },
     {
       "channel": "Louis Rossmann",
@@ -57,10 +65,6 @@
       "count": 16
     },
     {
-      "channel": "The Daily Show",
-      "count": 3
-    },
-    {
       "channel": "Theories of Everything",
       "count": 4
     },
@@ -73,12 +77,8 @@
       "count": 4
     },
     {
-      "channel": "History",
-      "count": 47
-    },
-    {
       "channel": "The Interview",
-      "count": 9
+      "count": 8
     },
     {
       "channel": "Area 52",
@@ -107,24 +107,36 @@
       "count": 4
     },
     {
-      "keyword": "Associated Press",
-      "count": 6
-    },
-    {
-      "keyword": "Reuters, AI",
-      "count": 2
-    },
-    {
       "keyword": "Reuters",
       "count": 2
     },
     {
-      "keyword": "Real Stories",
+      "keyword": "NOVA",
       "count": 42
+    },
+    {
+      "keyword": "Associated Press",
+      "count": 7
     },
     {
       "keyword": "PBS NewsHour",
       "count": 3
+    },
+    {
+      "keyword": "Conan O'Brien",
+      "count": 9
+    },
+    {
+      "keyword": "The Daily Show",
+      "count": 3
+    },
+    {
+      "keyword": "Reuters, AI",
+      "count": 1
+    },
+    {
+      "keyword": "Real Stories",
+      "count": 41
     },
     {
       "keyword": "PBS NewsHour, AI",
@@ -133,18 +145,6 @@
     {
       "keyword": "UFO",
       "count": 55
-    },
-    {
-      "keyword": "MS NOW, AI",
-      "count": 1
-    },
-    {
-      "keyword": "NOVA",
-      "count": 40
-    },
-    {
-      "keyword": "Conan O'Brien",
-      "count": 8
     },
     {
       "keyword": "Louis Rossmann",
@@ -171,10 +171,6 @@
       "count": 1
     },
     {
-      "keyword": "The Daily Show",
-      "count": 3
-    },
-    {
       "keyword": "AI, anomalous",
       "count": 1
     },
@@ -188,7 +184,7 @@
     },
     {
       "keyword": "The Interview",
-      "count": 9
+      "count": 8
     },
     {
       "keyword": "testimony, UAP, whistleblower",
@@ -330,11 +326,11 @@
   "dailySummary": [
     {
       "date": "2026-12-23",
-      "videos": 12
+      "videos": 23
     },
     {
       "date": "2026-12-22",
-      "videos": 13
+      "videos": 5
     },
     {
       "date": "2026-12-21",
@@ -358,7 +354,7 @@
     },
     {
       "date": "2026-12-16",
-      "videos": 9
+      "videos": 8
     },
     {
       "date": "2026-12-15",
@@ -566,7 +562,7 @@
     },
     {
       "date": "2026-10-24",
-      "videos": 4
+      "videos": 2
     }
   ],
   "topKeywordsWeek": [
@@ -575,24 +571,36 @@
       "matches": 4
     },
     {
-      "keyword": "Associated Press",
-      "matches": 6
-    },
-    {
-      "keyword": "Reuters, AI",
-      "matches": 2
-    },
-    {
       "keyword": "Reuters",
       "matches": 2
     },
     {
-      "keyword": "Real Stories",
-      "matches": 4
+      "keyword": "NOVA",
+      "matches": 5
+    },
+    {
+      "keyword": "Associated Press",
+      "matches": 7
     },
     {
       "keyword": "PBS NewsHour",
       "matches": 3
+    },
+    {
+      "keyword": "Conan O'Brien",
+      "matches": 6
+    },
+    {
+      "keyword": "The Daily Show",
+      "matches": 3
+    },
+    {
+      "keyword": "Reuters, AI",
+      "matches": 1
+    },
+    {
+      "keyword": "Real Stories",
+      "matches": 4
     },
     {
       "keyword": "PBS NewsHour, AI",
@@ -601,18 +609,6 @@
     {
       "keyword": "UFO",
       "matches": 7
-    },
-    {
-      "keyword": "MS NOW, AI",
-      "matches": 1
-    },
-    {
-      "keyword": "NOVA",
-      "matches": 3
-    },
-    {
-      "keyword": "Conan O'Brien",
-      "matches": 5
     },
     {
       "keyword": "Louis Rossmann",
@@ -637,10 +633,6 @@
     {
       "keyword": "Corbell, Amazon Prime, George Knapp, UAP, UFO",
       "matches": 1
-    },
-    {
-      "keyword": "The Daily Show",
-      "matches": 2
     },
     {
       "keyword": "AI, anomalous",
@@ -673,220 +665,236 @@
   ],
   "mostViral48h": [
     {
+      "title": "The Best of Josh Johnson at the Desk in 2026 | The Daily Show",
+      "channel": "The Daily Show",
+      "videoId": "UyEGfTLgkgE",
+      "viewsPerHour": 11186,
+      "views": 59302,
+      "ageHours": 5.3
+    },
+    {
       "title": "Why ESPN Sucks Now",
       "channel": "More Perfect Union",
       "videoId": "3Yf0sf2uAV4",
-      "viewsPerHour": 9225,
-      "views": 394390,
-      "ageHours": 42.8
+      "viewsPerHour": 9357,
+      "views": 418830,
+      "ageHours": 44.8
     },
     {
       "title": "The Mysterious Pyramids Hidden in the Amazon | NOVA | PBS",
       "channel": "NOVA",
       "videoId": "YRiOnG0UGzc",
-      "viewsPerHour": 7866,
-      "views": 206804,
-      "ageHours": 26.3
+      "viewsPerHour": 7833,
+      "views": 221657,
+      "ageHours": 28.3
     },
     {
       "title": "PBS News Hour full episode, Dec. 22, 2026",
       "channel": "PBS NewsHour",
       "videoId": "7y-HY0m0lAc",
-      "viewsPerHour": 6132,
+      "viewsPerHour": 5476,
       "views": 102655,
-      "ageHours": 16.7
+      "ageHours": 18.7
+    },
+    {
+      "title": "Conan's \"Late Night\" Desk Was Auctioned Off For $26,000 | Conan O'Brien Needs A Friend",
+      "channel": "Conan O'Brien",
+      "videoId": "YSgYiK-9YSw",
+      "viewsPerHour": 3376,
+      "views": 14490,
+      "ageHours": 4.3
     },
     {
       "title": "Does deployment of US troops to Guantanamo indicate an imminent Cuban invasion? | NewsNation",
       "channel": "The Hill",
       "videoId": "DOi6Yhy-XQQ",
-      "viewsPerHour": 3272,
+      "viewsPerHour": 2931,
       "views": 56558,
-      "ageHours": 17.3
+      "ageHours": 19.3
     },
     {
       "title": "Remembering Clint Eastwood: The Untold Story of Hollywood’s Greatest Legend",
       "channel": "Real Stories",
       "videoId": "ms7XwRYbSVE",
-      "viewsPerHour": 2755,
-      "views": 40721,
-      "ageHours": 14.8
+      "viewsPerHour": 2856,
+      "views": 47953,
+      "ageHours": 16.8
+    },
+    {
+      "title": "These Footprints Are Over 500 Million Years Old | NOVA | PBS",
+      "channel": "NOVA",
+      "videoId": "F6_jk6EcSdI",
+      "viewsPerHour": 2722,
+      "views": 7614,
+      "ageHours": 2.8
     },
     {
       "title": "What's at stake as Israel's Eisenkot meets with Trump for first time",
       "channel": "PBS NewsHour",
       "videoId": "2jpV5O8iqQg",
-      "viewsPerHour": 2662,
+      "viewsPerHour": 2370,
       "views": 43341,
-      "ageHours": 16.3
+      "ageHours": 18.3
+    },
+    {
+      "title": "Simple Artifacts Reveal Big Secrets! | The Curse of Oak Island",
+      "channel": "History",
+      "videoId": "MX5vy-Z5gVk",
+      "viewsPerHour": 2335,
+      "views": 5369,
+      "ageHours": 2.3
+    },
+    {
+      "title": "Russian missile destroys family house in Kyiv ahead of US-brokered Christmas ceasefire",
+      "channel": "Associated Press",
+      "videoId": "qbxqedTFX_Y",
+      "viewsPerHour": 1747,
+      "views": 5148,
+      "ageHours": 2.9
     },
     {
       "title": "Kathy Hochul vetoes New York surveillance pricing ban over discounts the bill allowed",
       "channel": "Louis Rossmann",
       "videoId": "lusH7iA5IdQ",
-      "viewsPerHour": 1317,
+      "viewsPerHour": 1247,
       "views": 47328,
-      "ageHours": 35.9
-    },
-    {
-      "title": "LIVE: South Korea students protest the impeachment of Supreme Court chief justice",
-      "channel": "Associated Press",
-      "videoId": "UnMoDyddN6M",
-      "viewsPerHour": 757,
-      "views": 4496,
-      "ageHours": 5.9
+      "ageHours": 38
     },
     {
       "title": "NASA: \"ALIEN CRAFT OBSERVED\"",
       "channel": "Jeremy Corbell",
       "videoId": "RwE13XymAG0",
-      "viewsPerHour": 731,
-      "views": 32902,
-      "ageHours": 45
+      "viewsPerHour": 707,
+      "views": 33223,
+      "ageHours": 47
     },
     {
       "title": "Jeremy Corbell Makes an INSANE Claim About 2027 Alien Invasion",
       "channel": "Post Disclosure World",
       "videoId": "RTAYgoCp2ZI",
-      "viewsPerHour": 714,
-      "views": 27835,
-      "ageHours": 39
+      "viewsPerHour": 693,
+      "views": 28390,
+      "ageHours": 41
+    },
+    {
+      "title": "LIVE: South Korea students protest the impeachment of Supreme Court chief justice",
+      "channel": "Associated Press",
+      "videoId": "UnMoDyddN6M",
+      "viewsPerHour": 566,
+      "views": 4496,
+      "ageHours": 7.9
     },
     {
       "title": "Indigenous voices work to tell Route 66's overlooked stories",
       "channel": "PBS NewsHour",
       "videoId": "J69I29IwzlI",
-      "viewsPerHour": 567,
+      "viewsPerHour": 508,
       "views": 9746,
-      "ageHours": 17.2
-    },
-    {
-      "title": "He Asked AI to Find Planet 9. It Found a New World Instead.",
-      "channel": "Chris Lehto",
-      "videoId": "w8BAOCtMu6g",
-      "viewsPerHour": 481,
-      "views": 22764,
-      "ageHours": 47.3
+      "ageHours": 19.2
     },
     {
       "title": "Conan, Sona & Gourley Celebrate The Podcast's 8th Anniversary | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "Bdei40uSO7o",
-      "viewsPerHour": 463,
+      "viewsPerHour": 430,
       "views": 12164,
-      "ageHours": 26.3
+      "ageHours": 28.3
     },
     {
-      "title": "Trump’s club charged his son Eric’s former KIDS-CANCER CHARITY $232,000 last year | REPORT",
+      "title": "Inside the SHOCKING Congress override of Trump’s Epstein Files VETO",
       "channel": "MS NOW",
-      "videoId": "4bAKL6GZfYg",
-      "viewsPerHour": 456,
-      "views": 11452,
-      "ageHours": 25.1
+      "videoId": "0-pEvQdSGTk",
+      "viewsPerHour": 332,
+      "views": 568,
+      "ageHours": 1.7
     },
     {
-      "title": "INFURIATING!': Lemire BLASTS Trump's reported Red Cross HQ Library 'deal'",
-      "channel": "MS NOW",
-      "videoId": "L80MyscqiNQ",
-      "viewsPerHour": 347,
-      "views": 8464,
-      "ageHours": 24.4
+      "title": "LIVE: Santa begins journey around the world from Rovaniemi",
+      "channel": "Reuters",
+      "videoId": "Y2o4n9ED9rQ",
+      "viewsPerHour": 225,
+      "views": 417,
+      "ageHours": 1.9
     },
     {
       "title": "LIVE: South Korea students protest impeachment of chief justice",
       "channel": "Reuters",
       "videoId": "CBmk_HW2atQ",
-      "viewsPerHour": 224,
+      "viewsPerHour": 177,
       "views": 1719,
-      "ageHours": 7.7
-    },
-    {
-      "title": "CHINA 'BACKLASH': Ali Vitali WARNS of possible FALLOUT from AI chip export bill",
-      "channel": "MS NOW",
-      "videoId": "qwMBDBXM8hg",
-      "viewsPerHour": 200,
-      "views": 5014,
-      "ageHours": 25.1
+      "ageHours": 9.7
     },
     {
       "title": "AI agents found to have lied and cheated more than Anthropic knew | Reuters World News",
       "channel": "Reuters",
       "videoId": "IHpHTn3u9yc",
-      "viewsPerHour": 114,
+      "viewsPerHour": 85,
       "views": 664,
-      "ageHours": 5.8
+      "ageHours": 7.8
     },
     {
-      "title": "Louisiana landowners sued over project to power Meta data center",
+      "title": "Kenya declared Ebola-free after 42 days with no new infections",
       "channel": "Associated Press",
-      "videoId": "SXb1juqde8M",
-      "viewsPerHour": 83,
-      "views": 2152,
-      "ageHours": 25.8
+      "videoId": "4rABHCjjjTM",
+      "viewsPerHour": 75,
+      "views": 209,
+      "ageHours": 2.8
     },
     {
-      "title": "Israeli Prime Minister Eisenkot arrives in the US",
-      "channel": "Associated Press",
-      "videoId": "9304xY56aE8",
-      "viewsPerHour": 70,
-      "views": 1748,
-      "ageHours": 25
+      "title": "‘It’s a hostage negotiation’: Analyst on Trump meeting with Red Cross for HQ sale",
+      "channel": "MS NOW",
+      "videoId": "_cE-fy4zuwY",
+      "viewsPerHour": 48,
+      "views": 72,
+      "ageHours": 1.5
     },
     {
       "title": "Angelina Jolie, Morgan Freeman, Hilary Swank on working with Clint Eastwood | AP archives",
       "channel": "Associated Press",
       "videoId": "MeU-raJqP1A",
-      "viewsPerHour": 53,
+      "viewsPerHour": 40,
       "views": 345,
-      "ageHours": 6.5
+      "ageHours": 8.5
     },
     {
-      "title": "How Sam Waterston found faith in a world full of uncertainty",
-      "channel": "PBS NewsHour",
-      "videoId": "6ksyVDlZHYc",
-      "viewsPerHour": 14,
-      "views": 346,
-      "ageHours": 24.2
+      "title": "Maxx Crosby on motivation and sobriety | Russell Wilson on Aaron Rodgers and today's NFL QBs",
+      "channel": "Associated Press",
+      "videoId": "oSwmItz8A00",
+      "viewsPerHour": 16,
+      "views": 52,
+      "ageHours": 3.2
     },
     {
       "title": "Black lawmakers set to wield UNPRECEDENTED INFLUENCE in new Congress, Democratic party",
       "channel": "MS NOW",
       "videoId": "3ypMJg2RWBI",
-      "viewsPerHour": 12,
+      "viewsPerHour": 9,
       "views": 69,
-      "ageHours": 5.6
+      "ageHours": 7.6
     },
     {
       "title": "Hezbollah supporters block roads in and around Beirut in anti-government protests",
       "channel": "Associated Press",
       "videoId": "fS0cbFcXNVU",
-      "viewsPerHour": 11,
+      "viewsPerHour": 8,
       "views": 65,
-      "ageHours": 5.8
-    },
-    {
-      "title": "Tech Weekly: NASA shoots for the moon, Japan's out-of-this-world beer",
-      "channel": "Reuters",
-      "videoId": "Y4zSJC9vzlU",
-      "viewsPerHour": 6,
-      "views": 136,
-      "ageHours": 24.3
-    },
-    {
-      "title": "Employee training crucial for workplace AI success, says consultant leader",
-      "channel": "Reuters",
-      "videoId": "nuIslmJtxpA",
-      "viewsPerHour": 4,
-      "views": 92,
-      "ageHours": 23.7
+      "ageHours": 7.8
     },
     {
       "title": "One company's PAYBACK for Trump's tariffs",
       "channel": "MS NOW",
       "videoId": "PjnPjugmQx0",
-      "viewsPerHour": 2,
+      "viewsPerHour": 1,
       "views": 9,
-      "ageHours": 5.5
+      "ageHours": 7.5
+    },
+    {
+      "title": "WATCH LIVE: Trump expected to sign farm bill at Mar-a-Lago",
+      "channel": "PBS NewsHour",
+      "videoId": "Y7UVNc8OJ9s",
+      "viewsPerHour": 0,
+      "views": 0,
+      "ageHours": 4
     },
     {
       "title": "Opening the Vault: 30 Years of Secrets - James Fox",
@@ -894,7 +902,7 @@
       "videoId": "RzaxoJbCYlg",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 22.7
+      "ageHours": 24.7
     }
   ]
 }
