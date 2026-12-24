@@ -584,7 +584,7 @@
     },
     {
       "keyword": "Louis Rossmann",
-      "matches": 6
+      "matches": 5
     },
     {
       "keyword": "NOVA",
@@ -592,7 +592,7 @@
     },
     {
       "keyword": "Conan O'Brien",
-      "matches": 6
+      "matches": 5
     },
     {
       "keyword": "The Daily Show",
@@ -641,10 +641,6 @@
     {
       "keyword": "UFO, Corbell",
       "matches": 1
-    },
-    {
-      "keyword": "UFO, Grusch, UAP",
-      "matches": 1
     }
   ],
   "mostViral48h": [
@@ -652,281 +648,265 @@
       "title": "Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy",
       "channel": "Diary of a CEO",
       "videoId": "cZsGxbTu6cg",
-      "viewsPerHour": 31758,
-      "views": 168012,
-      "ageHours": 5.3
+      "viewsPerHour": 35988,
+      "views": 262065,
+      "ageHours": 7.3
     },
     {
       "title": "Andrew Weissmann on how a Trump prosecution would work",
       "channel": "MS NOW",
       "videoId": "_tOB3SU2yUc",
-      "viewsPerHour": 25405,
+      "viewsPerHour": 20484,
       "views": 210602,
-      "ageHours": 8.3
+      "ageHours": 10.3
     },
     {
       "title": "PBS News Hour full episode, Dec. 23, 2026",
       "channel": "PBS NewsHour",
       "videoId": "NUzvdIJYpX8",
-      "viewsPerHour": 12340,
+      "viewsPerHour": 10707,
       "views": 161174,
-      "ageHours": 13.1
+      "ageHours": 15.1
     },
     {
       "title": "Could You Ever Know What It’s Like to Be Someone Else?",
       "channel": "The Rest Is Science",
       "videoId": "icoi2u0wmVg",
-      "viewsPerHour": 10942,
-      "views": 144498,
-      "ageHours": 13.2
+      "viewsPerHour": 10457,
+      "views": 158918,
+      "ageHours": 15.2
     },
     {
       "title": "These Footprints Are Over 500 Million Years Old | NOVA | PBS",
       "channel": "NOVA",
       "videoId": "F6_jk6EcSdI",
-      "viewsPerHour": 9601,
-      "views": 199655,
-      "ageHours": 20.8
-    },
-    {
-      "title": "The Mysterious Pyramids Hidden in the Amazon | NOVA | PBS",
-      "channel": "NOVA",
-      "videoId": "YRiOnG0UGzc",
-      "viewsPerHour": 7936,
-      "views": 367415,
-      "ageHours": 46.3
+      "viewsPerHour": 9099,
+      "views": 207328,
+      "ageHours": 22.8
     },
     {
       "title": "The Best of Josh Johnson at the Desk in 2026 | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "UyEGfTLgkgE",
-      "viewsPerHour": 7471,
-      "views": 174053,
-      "ageHours": 23.3
+      "viewsPerHour": 7088,
+      "views": 179249,
+      "ageHours": 25.3
     },
     {
       "title": "Simple Artifacts Reveal Big Secrets! | The Curse of Oak Island",
       "channel": "History",
       "videoId": "MX5vy-Z5gVk",
-      "viewsPerHour": 3898,
-      "views": 79111,
-      "ageHours": 20.3
-    },
-    {
-      "title": "The Last Word with Lawrence O'Donnell - Dec. 23 | Audio Only",
-      "channel": "MS NOW",
-      "videoId": "3F_e5Sl_w9Q",
-      "viewsPerHour": 2869,
-      "views": 22665,
-      "ageHours": 7.9
+      "viewsPerHour": 3686,
+      "views": 82164,
+      "ageHours": 22.3
     },
     {
       "title": "Remembering Clint Eastwood: The Untold Story of Hollywood’s Greatest Legend",
       "channel": "Real Stories",
       "videoId": "ms7XwRYbSVE",
-      "viewsPerHour": 2674,
-      "views": 93026,
-      "ageHours": 34.8
+      "viewsPerHour": 2571,
+      "views": 94537,
+      "ageHours": 36.8
+    },
+    {
+      "title": "The Last Word with Lawrence O'Donnell - Dec. 23 | Audio Only",
+      "channel": "MS NOW",
+      "videoId": "3F_e5Sl_w9Q",
+      "viewsPerHour": 2291,
+      "views": 22665,
+      "ageHours": 9.9
     },
     {
       "title": "Trump signs farm bill, addresses China trade and AI competition",
       "channel": "The Hill",
       "videoId": "H-BuSwYqnnA",
-      "viewsPerHour": 1925,
+      "viewsPerHour": 1639,
       "views": 21915,
-      "ageHours": 11.4
+      "ageHours": 13.4
     },
     {
       "title": "Sticker shock: Democrats face a potential $100M+ price tag for 2028 primary runs",
       "channel": "MS NOW",
       "videoId": "9r1fbrFEeYo",
-      "viewsPerHour": 1104,
+      "viewsPerHour": 783,
       "views": 5358,
-      "ageHours": 4.9
+      "ageHours": 6.8
     },
     {
       "title": "PBS News Hour live episode, Dec. 23, 2026",
       "channel": "PBS NewsHour",
       "videoId": "IAZNuuaLTy4",
-      "viewsPerHour": 819,
+      "viewsPerHour": 731,
       "views": 13540,
-      "ageHours": 16.5
+      "ageHours": 18.5
     },
     {
       "title": "Become governor or lie tryin': how Hochul distracts from blatant corruption",
       "channel": "Louis Rossmann",
       "videoId": "SdOF3EZ0p78",
-      "viewsPerHour": 798,
+      "viewsPerHour": 715,
       "views": 13609,
-      "ageHours": 17
-    },
-    {
-      "title": "US-China trade truce extended as Beijing weighs rare earth ban | Reuters World News",
-      "channel": "Reuters",
-      "videoId": "00vhw4GBytc",
-      "viewsPerHour": 717,
-      "views": 1511,
-      "ageHours": 2.1
+      "ageHours": 19
     },
     {
       "title": "Conan's \"Late Night\" Desk Was Auctioned Off For $26,000 | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "YSgYiK-9YSw",
-      "viewsPerHour": 650,
+      "viewsPerHour": 597,
       "views": 14490,
-      "ageHours": 22.3
+      "ageHours": 24.3
     },
     {
-      "title": "LIVE: Latin Patriarch of Jerusalem arrives in Bethlehem's Manger Square",
+      "title": "US-China trade truce extended as Beijing weighs rare earth ban | Reuters World News",
       "channel": "Reuters",
-      "videoId": "SwcsQvdONYs",
-      "viewsPerHour": 327,
-      "views": 1419,
-      "ageHours": 4.3
+      "videoId": "00vhw4GBytc",
+      "viewsPerHour": 369,
+      "views": 1511,
+      "ageHours": 4.1
     },
     {
       "title": "DMCA reform is finally in Congress: we need your help to pass it. Please help: thank you!",
       "channel": "Louis Rossmann",
       "videoId": "FxVmU2B8RaU",
-      "viewsPerHour": 265,
+      "viewsPerHour": 233,
       "views": 3848,
-      "ageHours": 14.5
-    },
-    {
-      "title": "Conan, Sona & Gourley Celebrate The Podcast's 8th Anniversary | Conan O'Brien Needs A Friend",
-      "channel": "Conan O'Brien",
-      "videoId": "Bdei40uSO7o",
-      "viewsPerHour": 263,
-      "views": 12164,
-      "ageHours": 46.3
+      "ageHours": 16.5
     },
     {
       "title": "Russian missile destroys family house in Kyiv ahead of US-brokered Christmas ceasefire",
       "channel": "Associated Press",
       "videoId": "qbxqedTFX_Y",
-      "viewsPerHour": 246,
+      "viewsPerHour": 224,
       "views": 5148,
-      "ageHours": 20.9
+      "ageHours": 22.9
     },
     {
-      "title": "Mexican parents plead for deportation of second son after first dies in ICE custody",
-      "channel": "Associated Press",
-      "videoId": "8OZ9KSYsJ48",
-      "viewsPerHour": 230,
-      "views": 931,
-      "ageHours": 4
+      "title": "LIVE: Latin Patriarch of Jerusalem arrives in Bethlehem's Manger Square",
+      "channel": "Reuters",
+      "videoId": "SwcsQvdONYs",
+      "viewsPerHour": 224,
+      "views": 1419,
+      "ageHours": 6.3
     },
     {
       "title": "Russ Levenson and Sam Waterston join Amna Nawaz on ‘Settle In’",
       "channel": "PBS NewsHour",
       "videoId": "Sjs3tigkFv0",
-      "viewsPerHour": 203,
+      "viewsPerHour": 177,
       "views": 2690,
-      "ageHours": 13.2
+      "ageHours": 15.2
     },
     {
-      "title": "LIVE: NORAD tracks Santa Claus 🎅🛷",
-      "channel": "Reuters",
-      "videoId": "prlMmN_7aIo",
-      "viewsPerHour": 103,
-      "views": 220,
-      "ageHours": 2.1
+      "title": "Mexican parents plead for deportation of second son after first dies in ICE custody",
+      "channel": "Associated Press",
+      "videoId": "8OZ9KSYsJ48",
+      "viewsPerHour": 154,
+      "views": 931,
+      "ageHours": 6
     },
     {
       "title": "LIVE: Holiday travel at Atlanta airport",
       "channel": "Reuters",
       "videoId": "AOSY-eLpxP8",
-      "viewsPerHour": 66,
+      "viewsPerHour": 59,
       "views": 1038,
-      "ageHours": 15.7
+      "ageHours": 17.7
+    },
+    {
+      "title": "LIVE: NORAD tracks Santa Claus 🎅🛷",
+      "channel": "Reuters",
+      "videoId": "prlMmN_7aIo",
+      "viewsPerHour": 53,
+      "views": 220,
+      "ageHours": 4.1
     },
     {
       "title": "LIVE: UN General Assembly holds meeting on interim UN chief",
       "channel": "Reuters",
       "videoId": "2ZqWIsqdZo0",
-      "viewsPerHour": 57,
+      "viewsPerHour": 50,
       "views": 799,
-      "ageHours": 14
-    },
-    {
-      "title": "A suicide bomber kills at least 27 people at a funeral in Pakistan",
-      "channel": "Associated Press",
-      "videoId": "ZGiCFSlczLg",
-      "viewsPerHour": 43,
-      "views": 78,
-      "ageHours": 1.8
-    },
-    {
-      "title": "Watch as miners get out after nearly 2 days trapped inside a gold mine in Bolivia",
-      "channel": "Associated Press",
-      "videoId": "Mt4JO8pJa1c",
-      "viewsPerHour": 33,
-      "views": 88,
-      "ageHours": 2.6
+      "ageHours": 16
     },
     {
       "title": "Inside the SHOCKING Congress override of Trump’s Epstein Files VETO",
       "channel": "MS NOW",
       "videoId": "0-pEvQdSGTk",
-      "viewsPerHour": 29,
+      "viewsPerHour": 26,
       "views": 568,
-      "ageHours": 19.7
+      "ageHours": 21.7
+    },
+    {
+      "title": "A suicide bomber kills at least 27 people at a funeral in Pakistan",
+      "channel": "Associated Press",
+      "videoId": "ZGiCFSlczLg",
+      "viewsPerHour": 21,
+      "views": 78,
+      "ageHours": 3.8
     },
     {
       "title": "LIVE: Santa begins journey around the world from Rovaniemi",
       "channel": "Reuters",
       "videoId": "Y2o4n9ED9rQ",
-      "viewsPerHour": 21,
+      "viewsPerHour": 19,
       "views": 417,
-      "ageHours": 19.8
+      "ageHours": 21.8
+    },
+    {
+      "title": "Watch as miners get out after nearly 2 days trapped inside a gold mine in Bolivia",
+      "channel": "Associated Press",
+      "videoId": "Mt4JO8pJa1c",
+      "viewsPerHour": 19,
+      "views": 88,
+      "ageHours": 4.6
     },
     {
       "title": "‘Dear Santa, I want to go home’: Immigrant kids detained at Dilley ask for release for the holidays",
       "channel": "MS NOW",
       "videoId": "3EQXiyD1tf8",
-      "viewsPerHour": 15,
+      "viewsPerHour": 13,
       "views": 207,
-      "ageHours": 13.8
+      "ageHours": 15.8
     },
     {
       "title": "Kenya declared Ebola-free after 42 days with no new infections",
       "channel": "Associated Press",
       "videoId": "4rABHCjjjTM",
-      "viewsPerHour": 10,
+      "viewsPerHour": 9,
       "views": 209,
-      "ageHours": 20.8
+      "ageHours": 22.8
     },
     {
       "title": "AP film writer reflects on past interviews and the legacy of Clint Eastwood",
       "channel": "Associated Press",
       "videoId": "OZ4zgOua6F4",
-      "viewsPerHour": 8,
+      "viewsPerHour": 7,
       "views": 120,
-      "ageHours": 14.6
+      "ageHours": 16.6
     },
     {
       "title": "AP Top Stories December 23",
       "channel": "Associated Press",
       "videoId": "25JIyJfs-Zs",
-      "viewsPerHour": 7,
+      "viewsPerHour": 6,
       "views": 102,
-      "ageHours": 14.5
+      "ageHours": 16.5
     },
     {
       "title": "‘It’s a hostage negotiation’: Analyst on Trump meeting with Red Cross for HQ sale",
       "channel": "MS NOW",
       "videoId": "_cE-fy4zuwY",
-      "viewsPerHour": 4,
+      "viewsPerHour": 3,
       "views": 72,
-      "ageHours": 19.5
+      "ageHours": 21.5
     },
     {
       "title": "What a Christmas truce could bring Russia and Ukraine in 2027",
       "channel": "Reuters",
       "videoId": "XDA51viegV4",
-      "viewsPerHour": 4,
+      "viewsPerHour": 3,
       "views": 52,
-      "ageHours": 14.1
+      "ageHours": 16.1
     },
     {
       "title": "Maxx Crosby on motivation and sobriety | Russell Wilson on Aaron Rodgers and today's NFL QBs",
@@ -934,7 +914,7 @@
       "videoId": "oSwmItz8A00",
       "viewsPerHour": 2,
       "views": 52,
-      "ageHours": 21.2
+      "ageHours": 23.2
     },
     {
       "title": "Ho-ho-Who's this? The Grinch drives Argentine bus route for festive season",
@@ -942,7 +922,7 @@
       "videoId": "KLhsKxACEd4",
       "viewsPerHour": 2,
       "views": 29,
-      "ageHours": 13.7
+      "ageHours": 15.7
     },
     {
       "title": "The security challenges of Trump's 23-day stay at Mar-a-Lago",
@@ -950,7 +930,7 @@
       "videoId": "oSgJXwmhE5o",
       "viewsPerHour": 1,
       "views": 13,
-      "ageHours": 13.7
+      "ageHours": 15.7
     },
     {
       "title": "Rep.-elect calls on Trump to unfreeze Minnesota disaster aid",
@@ -958,7 +938,7 @@
       "videoId": "LK-2bDOiIqo",
       "viewsPerHour": 0,
       "views": 6,
-      "ageHours": 13.7
+      "ageHours": 15.7
     },
     {
       "title": "WATCH LIVE: Trump expected to sign farm bill at Mar-a-Lago",
@@ -966,7 +946,7 @@
       "videoId": "Y7UVNc8OJ9s",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 22
+      "ageHours": 24
     },
     {
       "title": "Opening the Vault: 30 Years of Secrets - James Fox",
@@ -974,7 +954,7 @@
       "videoId": "RzaxoJbCYlg",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 42.7
+      "ageHours": 44.7
     }
   ]
 }
