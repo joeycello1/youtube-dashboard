@@ -1,20 +1,32 @@
 {
   "videosPerChannel": [
     {
-      "channel": "PBS NewsHour",
-      "count": 4
-    },
-    {
       "channel": "Associated Press",
       "count": 9
     },
     {
-      "channel": "MS NOW",
-      "count": 5
+      "channel": "Reuters",
+      "count": 7
     },
     {
-      "channel": "Reuters",
+      "channel": "MS NOW",
       "count": 6
+    },
+    {
+      "channel": "Diary of a CEO",
+      "count": 4
+    },
+    {
+      "channel": "The Hill",
+      "count": 1
+    },
+    {
+      "channel": "PBS NewsHour",
+      "count": 6
+    },
+    {
+      "channel": "The Rest Is Science",
+      "count": 5
     },
     {
       "channel": "Louis Rossmann",
@@ -65,14 +77,6 @@
       "count": 4
     },
     {
-      "channel": "Diary of a CEO",
-      "count": 3
-    },
-    {
-      "channel": "The Rest Is Science",
-      "count": 4
-    },
-    {
       "channel": "The Interview",
       "count": 8
     },
@@ -99,19 +103,27 @@
   ],
   "keywordFrequency": [
     {
-      "keyword": "PBS NewsHour",
-      "count": 4
-    },
-    {
       "keyword": "Associated Press",
       "count": 9
     },
     {
-      "keyword": "MS NOW",
-      "count": 5
+      "keyword": "Reuters",
+      "count": 7
     },
     {
-      "keyword": "Reuters",
+      "keyword": "MS NOW",
+      "count": 6
+    },
+    {
+      "keyword": "AI",
+      "count": 20
+    },
+    {
+      "keyword": "PBS NewsHour",
+      "count": 6
+    },
+    {
+      "keyword": "The Rest Is Science",
       "count": 5
     },
     {
@@ -129,10 +141,6 @@
     {
       "keyword": "The Daily Show",
       "count": 3
-    },
-    {
-      "keyword": "Reuters, AI",
-      "count": 1
     },
     {
       "keyword": "Real Stories",
@@ -155,20 +163,12 @@
       "count": 4
     },
     {
-      "keyword": "AI",
-      "count": 18
-    },
-    {
       "keyword": "Corbell, Amazon Prime, George Knapp, UAP, UFO",
       "count": 1
     },
     {
       "keyword": "AI, anomalous",
       "count": 1
-    },
-    {
-      "keyword": "The Rest Is Science",
-      "count": 4
     },
     {
       "keyword": "UFO, Grusch",
@@ -317,8 +317,12 @@
   ],
   "dailySummary": [
     {
+      "date": "2026-12-24",
+      "videos": 14
+    },
+    {
       "date": "2026-12-23",
-      "videos": 31
+      "videos": 24
     },
     {
       "date": "2026-12-22",
@@ -555,20 +559,28 @@
   ],
   "topKeywordsWeek": [
     {
-      "keyword": "PBS NewsHour",
-      "matches": 4
-    },
-    {
       "keyword": "Associated Press",
       "matches": 9
     },
     {
-      "keyword": "MS NOW",
-      "matches": 5
+      "keyword": "Reuters",
+      "matches": 7
     },
     {
-      "keyword": "Reuters",
-      "matches": 5
+      "keyword": "MS NOW",
+      "matches": 6
+    },
+    {
+      "keyword": "AI",
+      "matches": 4
+    },
+    {
+      "keyword": "PBS NewsHour",
+      "matches": 6
+    },
+    {
+      "keyword": "The Rest Is Science",
+      "matches": 2
     },
     {
       "keyword": "Louis Rossmann",
@@ -585,10 +597,6 @@
     {
       "keyword": "The Daily Show",
       "matches": 3
-    },
-    {
-      "keyword": "Reuters, AI",
-      "matches": 1
     },
     {
       "keyword": "Real Stories",
@@ -611,19 +619,11 @@
       "matches": 1
     },
     {
-      "keyword": "AI",
-      "matches": 2
-    },
-    {
       "keyword": "Corbell, Amazon Prime, George Knapp, UAP, UFO",
       "matches": 1
     },
     {
       "keyword": "AI, anomalous",
-      "matches": 1
-    },
-    {
-      "keyword": "The Rest Is Science",
       "matches": 1
     },
     {
@@ -649,196 +649,268 @@
   ],
   "mostViral48h": [
     {
+      "title": "Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy",
+      "channel": "Diary of a CEO",
+      "videoId": "cZsGxbTu6cg",
+      "viewsPerHour": 31758,
+      "views": 168012,
+      "ageHours": 5.3
+    },
+    {
+      "title": "Andrew Weissmann on how a Trump prosecution would work",
+      "channel": "MS NOW",
+      "videoId": "_tOB3SU2yUc",
+      "viewsPerHour": 25405,
+      "views": 210602,
+      "ageHours": 8.3
+    },
+    {
+      "title": "PBS News Hour full episode, Dec. 23, 2026",
+      "channel": "PBS NewsHour",
+      "videoId": "NUzvdIJYpX8",
+      "viewsPerHour": 12340,
+      "views": 161174,
+      "ageHours": 13.1
+    },
+    {
+      "title": "Could You Ever Know What It’s Like to Be Someone Else?",
+      "channel": "The Rest Is Science",
+      "videoId": "icoi2u0wmVg",
+      "viewsPerHour": 10942,
+      "views": 144498,
+      "ageHours": 13.2
+    },
+    {
       "title": "These Footprints Are Over 500 Million Years Old | NOVA | PBS",
       "channel": "NOVA",
       "videoId": "F6_jk6EcSdI",
-      "viewsPerHour": 10271,
-      "views": 193078,
-      "ageHours": 18.8
+      "viewsPerHour": 9601,
+      "views": 199655,
+      "ageHours": 20.8
     },
     {
       "title": "The Mysterious Pyramids Hidden in the Amazon | NOVA | PBS",
       "channel": "NOVA",
       "videoId": "YRiOnG0UGzc",
-      "viewsPerHour": 7988,
-      "views": 353896,
-      "ageHours": 44.3
+      "viewsPerHour": 7936,
+      "views": 367415,
+      "ageHours": 46.3
     },
     {
       "title": "The Best of Josh Johnson at the Desk in 2026 | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "UyEGfTLgkgE",
-      "viewsPerHour": 7938,
-      "views": 169098,
-      "ageHours": 21.3
+      "viewsPerHour": 7471,
+      "views": 174053,
+      "ageHours": 23.3
     },
     {
       "title": "Simple Artifacts Reveal Big Secrets! | The Curse of Oak Island",
       "channel": "History",
       "videoId": "MX5vy-Z5gVk",
-      "viewsPerHour": 4171,
-      "views": 76337,
-      "ageHours": 18.3
+      "viewsPerHour": 3898,
+      "views": 79111,
+      "ageHours": 20.3
+    },
+    {
+      "title": "The Last Word with Lawrence O'Donnell - Dec. 23 | Audio Only",
+      "channel": "MS NOW",
+      "videoId": "3F_e5Sl_w9Q",
+      "viewsPerHour": 2869,
+      "views": 22665,
+      "ageHours": 7.9
     },
     {
       "title": "Remembering Clint Eastwood: The Untold Story of Hollywood’s Greatest Legend",
       "channel": "Real Stories",
       "videoId": "ms7XwRYbSVE",
-      "viewsPerHour": 2794,
-      "views": 91627,
-      "ageHours": 32.8
+      "viewsPerHour": 2674,
+      "views": 93026,
+      "ageHours": 34.8
+    },
+    {
+      "title": "Trump signs farm bill, addresses China trade and AI competition",
+      "channel": "The Hill",
+      "videoId": "H-BuSwYqnnA",
+      "viewsPerHour": 1925,
+      "views": 21915,
+      "ageHours": 11.4
+    },
+    {
+      "title": "Sticker shock: Democrats face a potential $100M+ price tag for 2028 primary runs",
+      "channel": "MS NOW",
+      "videoId": "9r1fbrFEeYo",
+      "viewsPerHour": 1104,
+      "views": 5358,
+      "ageHours": 4.9
     },
     {
       "title": "PBS News Hour live episode, Dec. 23, 2026",
       "channel": "PBS NewsHour",
       "videoId": "IAZNuuaLTy4",
-      "viewsPerHour": 932,
+      "viewsPerHour": 819,
       "views": 13540,
-      "ageHours": 14.5
+      "ageHours": 16.5
     },
     {
       "title": "Become governor or lie tryin': how Hochul distracts from blatant corruption",
       "channel": "Louis Rossmann",
       "videoId": "SdOF3EZ0p78",
-      "viewsPerHour": 904,
+      "viewsPerHour": 798,
       "views": 13609,
-      "ageHours": 15.1
+      "ageHours": 17
+    },
+    {
+      "title": "US-China trade truce extended as Beijing weighs rare earth ban | Reuters World News",
+      "channel": "Reuters",
+      "videoId": "00vhw4GBytc",
+      "viewsPerHour": 717,
+      "views": 1511,
+      "ageHours": 2.1
     },
     {
       "title": "Conan's \"Late Night\" Desk Was Auctioned Off For $26,000 | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "YSgYiK-9YSw",
-      "viewsPerHour": 714,
+      "viewsPerHour": 650,
       "views": 14490,
-      "ageHours": 20.3
+      "ageHours": 22.3
+    },
+    {
+      "title": "LIVE: Latin Patriarch of Jerusalem arrives in Bethlehem's Manger Square",
+      "channel": "Reuters",
+      "videoId": "SwcsQvdONYs",
+      "viewsPerHour": 327,
+      "views": 1419,
+      "ageHours": 4.3
     },
     {
       "title": "DMCA reform is finally in Congress: we need your help to pass it. Please help: thank you!",
       "channel": "Louis Rossmann",
       "videoId": "FxVmU2B8RaU",
-      "viewsPerHour": 307,
+      "viewsPerHour": 265,
       "views": 3848,
-      "ageHours": 12.5
+      "ageHours": 14.5
     },
     {
       "title": "Conan, Sona & Gourley Celebrate The Podcast's 8th Anniversary | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "Bdei40uSO7o",
-      "viewsPerHour": 275,
+      "viewsPerHour": 263,
       "views": 12164,
-      "ageHours": 44.3
+      "ageHours": 46.3
     },
     {
       "title": "Russian missile destroys family house in Kyiv ahead of US-brokered Christmas ceasefire",
       "channel": "Associated Press",
       "videoId": "qbxqedTFX_Y",
-      "viewsPerHour": 272,
+      "viewsPerHour": 246,
       "views": 5148,
-      "ageHours": 18.9
+      "ageHours": 20.9
     },
     {
-      "title": "LIVE: South Korea students protest the impeachment of Supreme Court chief justice",
+      "title": "Mexican parents plead for deportation of second son after first dies in ICE custody",
       "channel": "Associated Press",
-      "videoId": "UnMoDyddN6M",
-      "viewsPerHour": 188,
-      "views": 4496,
-      "ageHours": 24
+      "videoId": "8OZ9KSYsJ48",
+      "viewsPerHour": 230,
+      "views": 931,
+      "ageHours": 4
+    },
+    {
+      "title": "Russ Levenson and Sam Waterston join Amna Nawaz on ‘Settle In’",
+      "channel": "PBS NewsHour",
+      "videoId": "Sjs3tigkFv0",
+      "viewsPerHour": 203,
+      "views": 2690,
+      "ageHours": 13.2
+    },
+    {
+      "title": "LIVE: NORAD tracks Santa Claus 🎅🛷",
+      "channel": "Reuters",
+      "videoId": "prlMmN_7aIo",
+      "viewsPerHour": 103,
+      "views": 220,
+      "ageHours": 2.1
     },
     {
       "title": "LIVE: Holiday travel at Atlanta airport",
       "channel": "Reuters",
       "videoId": "AOSY-eLpxP8",
-      "viewsPerHour": 76,
+      "viewsPerHour": 66,
       "views": 1038,
-      "ageHours": 13.7
-    },
-    {
-      "title": "LIVE: South Korea students protest impeachment of chief justice",
-      "channel": "Reuters",
-      "videoId": "CBmk_HW2atQ",
-      "viewsPerHour": 67,
-      "views": 1719,
-      "ageHours": 25.7
+      "ageHours": 15.7
     },
     {
       "title": "LIVE: UN General Assembly holds meeting on interim UN chief",
       "channel": "Reuters",
       "videoId": "2ZqWIsqdZo0",
-      "viewsPerHour": 67,
+      "viewsPerHour": 57,
       "views": 799,
-      "ageHours": 12
+      "ageHours": 14
+    },
+    {
+      "title": "A suicide bomber kills at least 27 people at a funeral in Pakistan",
+      "channel": "Associated Press",
+      "videoId": "ZGiCFSlczLg",
+      "viewsPerHour": 43,
+      "views": 78,
+      "ageHours": 1.8
+    },
+    {
+      "title": "Watch as miners get out after nearly 2 days trapped inside a gold mine in Bolivia",
+      "channel": "Associated Press",
+      "videoId": "Mt4JO8pJa1c",
+      "viewsPerHour": 33,
+      "views": 88,
+      "ageHours": 2.6
     },
     {
       "title": "Inside the SHOCKING Congress override of Trump’s Epstein Files VETO",
       "channel": "MS NOW",
       "videoId": "0-pEvQdSGTk",
-      "viewsPerHour": 32,
+      "viewsPerHour": 29,
       "views": 568,
-      "ageHours": 17.7
-    },
-    {
-      "title": "AI agents found to have lied and cheated more than Anthropic knew | Reuters World News",
-      "channel": "Reuters",
-      "videoId": "IHpHTn3u9yc",
-      "viewsPerHour": 28,
-      "views": 664,
-      "ageHours": 23.8
+      "ageHours": 19.7
     },
     {
       "title": "LIVE: Santa begins journey around the world from Rovaniemi",
       "channel": "Reuters",
       "videoId": "Y2o4n9ED9rQ",
-      "viewsPerHour": 23,
+      "viewsPerHour": 21,
       "views": 417,
-      "ageHours": 17.9
+      "ageHours": 19.8
     },
     {
       "title": "‘Dear Santa, I want to go home’: Immigrant kids detained at Dilley ask for release for the holidays",
       "channel": "MS NOW",
       "videoId": "3EQXiyD1tf8",
-      "viewsPerHour": 18,
+      "viewsPerHour": 15,
       "views": 207,
-      "ageHours": 11.8
-    },
-    {
-      "title": "Angelina Jolie, Morgan Freeman, Hilary Swank on working with Clint Eastwood | AP archives",
-      "channel": "Associated Press",
-      "videoId": "MeU-raJqP1A",
-      "viewsPerHour": 14,
-      "views": 345,
-      "ageHours": 24.5
+      "ageHours": 13.8
     },
     {
       "title": "Kenya declared Ebola-free after 42 days with no new infections",
       "channel": "Associated Press",
       "videoId": "4rABHCjjjTM",
-      "viewsPerHour": 11,
+      "viewsPerHour": 10,
       "views": 209,
-      "ageHours": 18.8
+      "ageHours": 20.8
     },
     {
       "title": "AP film writer reflects on past interviews and the legacy of Clint Eastwood",
       "channel": "Associated Press",
       "videoId": "OZ4zgOua6F4",
-      "viewsPerHour": 9,
+      "viewsPerHour": 8,
       "views": 120,
-      "ageHours": 12.6
+      "ageHours": 14.6
     },
     {
       "title": "AP Top Stories December 23",
       "channel": "Associated Press",
       "videoId": "25JIyJfs-Zs",
-      "viewsPerHour": 8,
+      "viewsPerHour": 7,
       "views": 102,
-      "ageHours": 12.5
-    },
-    {
-      "title": "What a Christmas truce could bring Russia and Ukraine in 2027",
-      "channel": "Reuters",
-      "videoId": "XDA51viegV4",
-      "viewsPerHour": 4,
-      "views": 52,
-      "ageHours": 12.1
+      "ageHours": 14.5
     },
     {
       "title": "‘It’s a hostage negotiation’: Analyst on Trump meeting with Red Cross for HQ sale",
@@ -846,31 +918,23 @@
       "videoId": "_cE-fy4zuwY",
       "viewsPerHour": 4,
       "views": 72,
-      "ageHours": 17.5
+      "ageHours": 19.5
     },
     {
-      "title": "Black lawmakers set to wield UNPRECEDENTED INFLUENCE in new Congress, Democratic party",
-      "channel": "MS NOW",
-      "videoId": "3ypMJg2RWBI",
-      "viewsPerHour": 3,
-      "views": 69,
-      "ageHours": 23.6
-    },
-    {
-      "title": "Hezbollah supporters block roads in and around Beirut in anti-government protests",
-      "channel": "Associated Press",
-      "videoId": "fS0cbFcXNVU",
-      "viewsPerHour": 3,
-      "views": 65,
-      "ageHours": 23.8
+      "title": "What a Christmas truce could bring Russia and Ukraine in 2027",
+      "channel": "Reuters",
+      "videoId": "XDA51viegV4",
+      "viewsPerHour": 4,
+      "views": 52,
+      "ageHours": 14.1
     },
     {
       "title": "Maxx Crosby on motivation and sobriety | Russell Wilson on Aaron Rodgers and today's NFL QBs",
       "channel": "Associated Press",
       "videoId": "oSwmItz8A00",
-      "viewsPerHour": 3,
+      "viewsPerHour": 2,
       "views": 52,
-      "ageHours": 19.2
+      "ageHours": 21.2
     },
     {
       "title": "Ho-ho-Who's this? The Grinch drives Argentine bus route for festive season",
@@ -878,7 +942,7 @@
       "videoId": "KLhsKxACEd4",
       "viewsPerHour": 2,
       "views": 29,
-      "ageHours": 11.7
+      "ageHours": 13.7
     },
     {
       "title": "The security challenges of Trump's 23-day stay at Mar-a-Lago",
@@ -886,23 +950,15 @@
       "videoId": "oSgJXwmhE5o",
       "viewsPerHour": 1,
       "views": 13,
-      "ageHours": 11.7
+      "ageHours": 13.7
     },
     {
       "title": "Rep.-elect calls on Trump to unfreeze Minnesota disaster aid",
       "channel": "PBS NewsHour",
       "videoId": "LK-2bDOiIqo",
-      "viewsPerHour": 1,
-      "views": 6,
-      "ageHours": 11.7
-    },
-    {
-      "title": "One company's PAYBACK for Trump's tariffs",
-      "channel": "MS NOW",
-      "videoId": "PjnPjugmQx0",
       "viewsPerHour": 0,
-      "views": 9,
-      "ageHours": 23.5
+      "views": 6,
+      "ageHours": 13.7
     },
     {
       "title": "WATCH LIVE: Trump expected to sign farm bill at Mar-a-Lago",
@@ -910,7 +966,7 @@
       "videoId": "Y7UVNc8OJ9s",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 20
+      "ageHours": 22
     },
     {
       "title": "Opening the Vault: 30 Years of Secrets - James Fox",
@@ -918,7 +974,7 @@
       "videoId": "RzaxoJbCYlg",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 40.7
+      "ageHours": 42.7
     }
   ]
 }
