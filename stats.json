@@ -2,7 +2,7 @@
   "videosPerChannel": [
     {
       "channel": "PBS NewsHour",
-      "count": 5
+      "count": 6
     },
     {
       "channel": "Reuters",
@@ -10,7 +10,7 @@
     },
     {
       "channel": "MS NOW",
-      "count": 6
+      "count": 4
     },
     {
       "channel": "Associated Press",
@@ -33,12 +33,8 @@
       "count": 4
     },
     {
-      "channel": "The Hill",
-      "count": 1
-    },
-    {
       "channel": "The Rest Is Science",
-      "count": 5
+      "count": 4
     },
     {
       "channel": "Louis Rossmann",
@@ -104,7 +100,7 @@
   "keywordFrequency": [
     {
       "keyword": "PBS NewsHour",
-      "count": 5
+      "count": 6
     },
     {
       "keyword": "Reuters",
@@ -112,7 +108,7 @@
     },
     {
       "keyword": "MS NOW",
-      "count": 6
+      "count": 4
     },
     {
       "keyword": "Associated Press",
@@ -132,11 +128,11 @@
     },
     {
       "keyword": "AI",
-      "count": 20
+      "count": 19
     },
     {
       "keyword": "The Rest Is Science",
-      "count": 5
+      "count": 4
     },
     {
       "keyword": "Louis Rossmann",
@@ -313,8 +309,12 @@
   ],
   "dailySummary": [
     {
+      "date": "2026-12-25",
+      "videos": 3
+    },
+    {
       "date": "2026-12-24",
-      "videos": 30
+      "videos": 25
     },
     {
       "date": "2026-12-23",
@@ -370,7 +370,7 @@
     },
     {
       "date": "2026-12-10",
-      "videos": 7
+      "videos": 6
     },
     {
       "date": "2026-12-09",
@@ -556,7 +556,7 @@
   "topKeywordsWeek": [
     {
       "keyword": "PBS NewsHour",
-      "matches": 5
+      "matches": 6
     },
     {
       "keyword": "Reuters",
@@ -564,7 +564,7 @@
     },
     {
       "keyword": "MS NOW",
-      "matches": 6
+      "matches": 4
     },
     {
       "keyword": "Associated Press",
@@ -584,7 +584,7 @@
     },
     {
       "keyword": "AI",
-      "matches": 4
+      "matches": 3
     },
     {
       "keyword": "The Rest Is Science",
@@ -640,273 +640,257 @@
       "title": "Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy",
       "channel": "Diary of a CEO",
       "videoId": "cZsGxbTu6cg",
-      "viewsPerHour": 30432,
+      "viewsPerHour": 27826,
       "views": 647912,
-      "ageHours": 21.3
+      "ageHours": 23.3
     },
     {
-      "title": "Andrew Weissmann on how a Trump prosecution would work",
-      "channel": "MS NOW",
-      "videoId": "_tOB3SU2yUc",
-      "viewsPerHour": 8670,
-      "views": 210602,
-      "ageHours": 24.3
+      "title": "PBS News Hour full episode, Dec. 24, 2026",
+      "channel": "PBS NewsHour",
+      "videoId": "6nSNI0Ydeos",
+      "viewsPerHour": 8877,
+      "views": 62198,
+      "ageHours": 7
     },
     {
       "title": "These Footprints Are Over 500 Million Years Old | NOVA | PBS",
       "channel": "NOVA",
       "videoId": "F6_jk6EcSdI",
-      "viewsPerHour": 7473,
+      "viewsPerHour": 7089,
       "views": 274962,
-      "ageHours": 36.8
+      "ageHours": 38.8
     },
     {
       "title": "Could You Ever Know What It’s Like to Be Someone Else?",
       "channel": "The Rest Is Science",
       "videoId": "icoi2u0wmVg",
-      "viewsPerHour": 7211,
+      "viewsPerHour": 6750,
       "views": 210608,
-      "ageHours": 29.2
-    },
-    {
-      "title": "PBS News Hour full episode, Dec. 23, 2026",
-      "channel": "PBS NewsHour",
-      "videoId": "NUzvdIJYpX8",
-      "viewsPerHour": 5546,
-      "views": 161174,
-      "ageHours": 29.1
+      "ageHours": 31.2
     },
     {
       "title": "The Best of Josh Johnson at the Desk in 2026 | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "UyEGfTLgkgE",
-      "viewsPerHour": 5452,
+      "viewsPerHour": 5189,
       "views": 214260,
-      "ageHours": 39.3
+      "ageHours": 41.3
+    },
+    {
+      "title": "Spotted lanternfly honey stirs up strong reactions",
+      "channel": "PBS NewsHour",
+      "videoId": "s0ejm4BEuMY",
+      "viewsPerHour": 5073,
+      "views": 36093,
+      "ageHours": 7.1
     },
     {
       "title": "Simple Artifacts Reveal Big Secrets! | The Curse of Oak Island",
       "channel": "History",
       "videoId": "MX5vy-Z5gVk",
-      "viewsPerHour": 2712,
+      "viewsPerHour": 2571,
       "views": 98451,
-      "ageHours": 36.3
+      "ageHours": 38.3
+    },
+    {
+      "title": "WATCH: Trumps speak with members of the military on Christmas Eve call",
+      "channel": "PBS NewsHour",
+      "videoId": "dnUBp3i-Xrc",
+      "viewsPerHour": 1818,
+      "views": 7125,
+      "ageHours": 3.9
     },
     {
       "title": "Most Viewed of 2026: Going For The Gold! *Marathon* | The Curse of Oak Island",
       "channel": "History",
       "videoId": "Jz00FlJuEnQ",
-      "viewsPerHour": 1993,
+      "viewsPerHour": 1641,
       "views": 18516,
-      "ageHours": 9.3
+      "ageHours": 11.3
     },
     {
       "title": "PBS News Hour live episode, Dec. 24, 2026",
       "channel": "PBS NewsHour",
       "videoId": "C3if0MKw6S4",
-      "viewsPerHour": 1380,
+      "viewsPerHour": 1114,
       "views": 11496,
-      "ageHours": 8.3
+      "ageHours": 10.3
     },
     {
       "title": "Basic Cable Name That Tune: Holiday Songs | CONAN on TBS",
       "channel": "Conan O'Brien",
       "videoId": "2G2e6zs6QKs",
-      "viewsPerHour": 1201,
+      "viewsPerHour": 1021,
       "views": 13569,
-      "ageHours": 11.3
-    },
-    {
-      "title": "The Last Word with Lawrence O'Donnell - Dec. 23 | Audio Only",
-      "channel": "MS NOW",
-      "videoId": "3F_e5Sl_w9Q",
-      "viewsPerHour": 948,
-      "views": 22665,
-      "ageHours": 23.9
+      "ageHours": 13.3
     },
     {
       "title": "Conan Meets An Appalachian Fiddle-Maker | Conan O'Brien Needs A Fan",
       "channel": "Conan O'Brien",
       "videoId": "SXLIMbVuLaQ",
-      "viewsPerHour": 912,
+      "viewsPerHour": 800,
       "views": 13030,
-      "ageHours": 14.3
-    },
-    {
-      "title": "LIVE: Nativity Church and Manger Square in Bethlehem",
-      "channel": "Reuters",
-      "videoId": "XPxJBwSUrDk",
-      "viewsPerHour": 890,
-      "views": 7476,
-      "ageHours": 8.4
+      "ageHours": 16.3
     },
     {
       "title": "Iran war FALLOUT and 'pitiful effort by weak president': WATCH Peter Alexander’s 2026 Highlights",
       "channel": "MS NOW",
       "videoId": "EjV6VulVd5c",
-      "viewsPerHour": 827,
+      "viewsPerHour": 719,
       "views": 11001,
-      "ageHours": 13.3
+      "ageHours": 15.3
+    },
+    {
+      "title": "LIVE: Nativity Church and Manger Square in Bethlehem",
+      "channel": "Reuters",
+      "videoId": "XPxJBwSUrDk",
+      "viewsPerHour": 719,
+      "views": 7476,
+      "ageHours": 10.4
     },
     {
       "title": "Why EV sales are DROPPING",
       "channel": "MS NOW",
       "videoId": "IPm85AjBeYs",
-      "viewsPerHour": 809,
+      "viewsPerHour": 626,
       "views": 5497,
-      "ageHours": 6.8
-    },
-    {
-      "title": "Trump signs farm bill, addresses China trade and AI competition",
-      "channel": "The Hill",
-      "videoId": "H-BuSwYqnnA",
-      "viewsPerHour": 800,
-      "views": 21915,
-      "ageHours": 27.4
+      "ageHours": 8.8
     },
     {
       "title": "Obama’s thaw vs. Trump’s freeze: U.S.-Cuba relations strain AGAIN",
       "channel": "MS NOW",
       "videoId": "vRbN2uS3Uf8",
-      "viewsPerHour": 536,
+      "viewsPerHour": 407,
       "views": 3373,
-      "ageHours": 6.3
+      "ageHours": 8.3
     },
     {
       "title": "LIVE: Pope Leo celebrates Christmas Eve Mass",
       "channel": "Reuters",
       "videoId": "QVwvHW9H6Ew",
-      "viewsPerHour": 530,
+      "viewsPerHour": 396,
       "views": 3132,
-      "ageHours": 5.9
+      "ageHours": 7.9
     },
     {
       "title": "Become governor or lie tryin': how Hochul distracts from blatant corruption",
       "channel": "Louis Rossmann",
       "videoId": "SdOF3EZ0p78",
-      "viewsPerHour": 412,
+      "viewsPerHour": 388,
       "views": 13609,
-      "ageHours": 33
+      "ageHours": 35
     },
     {
       "title": "Conan's \"Late Night\" Desk Was Auctioned Off For $26,000 | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "YSgYiK-9YSw",
-      "viewsPerHour": 378,
+      "viewsPerHour": 360,
       "views": 14490,
-      "ageHours": 38.3
+      "ageHours": 40.3
     },
     {
       "title": "Victim Confronts The Home Invader Who Tried To Kill Him",
       "channel": "Real Stories",
       "videoId": "6NKDhALEt0Y",
-      "viewsPerHour": 326,
+      "viewsPerHour": 277,
       "views": 3685,
-      "ageHours": 11.3
+      "ageHours": 13.3
     },
     {
       "title": "Sticker shock: Democrats face a potential $100M+ price tag for 2028 primary runs",
       "channel": "MS NOW",
       "videoId": "9r1fbrFEeYo",
-      "viewsPerHour": 257,
+      "viewsPerHour": 235,
       "views": 5358,
-      "ageHours": 20.9
+      "ageHours": 22.8
     },
     {
       "title": "LIVE: Christmas Eve mass in Gaza",
       "channel": "Reuters",
       "videoId": "c33DfaTxBv4",
-      "viewsPerHour": 207,
+      "viewsPerHour": 183,
       "views": 3108,
-      "ageHours": 15
+      "ageHours": 17
     },
     {
       "title": "An Israeli strike is heard as faithful leave a Christmas Eve Mass in Gaza",
       "channel": "Associated Press",
       "videoId": "UofuAeBwaBg",
-      "viewsPerHour": 164,
+      "viewsPerHour": 127,
       "views": 1124,
-      "ageHours": 6.8
+      "ageHours": 8.8
     },
     {
       "title": "LIVE: Surfing Santas hit the beach on Christmas Eve",
       "channel": "Reuters",
       "videoId": "S1PHvB991sI",
-      "viewsPerHour": 136,
+      "viewsPerHour": 120,
       "views": 2049,
-      "ageHours": 15.1
+      "ageHours": 17
     },
     {
       "title": "DMCA reform is finally in Congress: we need your help to pass it. Please help: thank you!",
       "channel": "Louis Rossmann",
       "videoId": "FxVmU2B8RaU",
-      "viewsPerHour": 126,
+      "viewsPerHour": 118,
       "views": 3848,
-      "ageHours": 30.5
-    },
-    {
-      "title": "Russ Levenson and Sam Waterston join Amna Nawaz on ‘Settle In’",
-      "channel": "PBS NewsHour",
-      "videoId": "Sjs3tigkFv0",
-      "viewsPerHour": 92,
-      "views": 2690,
-      "ageHours": 29.2
+      "ageHours": 32.5
     },
     {
       "title": "US-China trade truce extended as Beijing weighs rare earth ban | Reuters World News",
       "channel": "Reuters",
       "videoId": "00vhw4GBytc",
-      "viewsPerHour": 83,
+      "viewsPerHour": 75,
       "views": 1511,
-      "ageHours": 18.1
+      "ageHours": 20.1
     },
     {
       "title": "LIVE: Latin Patriarch of Jerusalem arrives in Bethlehem's Manger Square",
       "channel": "Reuters",
       "videoId": "SwcsQvdONYs",
-      "viewsPerHour": 70,
+      "viewsPerHour": 64,
       "views": 1419,
-      "ageHours": 20.3
+      "ageHours": 22.3
     },
     {
       "title": "Mexican parents plead for deportation of second son after first dies in ICE custody",
       "channel": "Associated Press",
       "videoId": "8OZ9KSYsJ48",
-      "viewsPerHour": 46,
+      "viewsPerHour": 42,
       "views": 931,
-      "ageHours": 20
+      "ageHours": 22
     },
     {
       "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
       "channel": "PBS NewsHour",
       "videoId": "dZDz1dD-5yk",
-      "viewsPerHour": 25,
+      "viewsPerHour": 19,
       "views": 148,
-      "ageHours": 5.8
+      "ageHours": 7.8
     },
     {
       "title": "LIVE: NORAD tracks Santa Claus 🎅🛷",
       "channel": "Reuters",
       "videoId": "prlMmN_7aIo",
-      "viewsPerHour": 12,
+      "viewsPerHour": 11,
       "views": 220,
-      "ageHours": 18.1
+      "ageHours": 20.1
     },
     {
       "title": "Tripoli International Airport reopens after 12 years",
       "channel": "Reuters",
       "videoId": "qMCACSGyOME",
-      "viewsPerHour": 6,
+      "viewsPerHour": 5,
       "views": 36,
-      "ageHours": 6
+      "ageHours": 8
     },
     {
       "title": "Watch as miners get out after nearly 2 days trapped inside a gold mine in Bolivia",
       "channel": "Associated Press",
       "videoId": "Mt4JO8pJa1c",
-      "viewsPerHour": 5,
+      "viewsPerHour": 4,
       "views": 88,
-      "ageHours": 18.6
+      "ageHours": 20.6
     },
     {
       "title": "A suicide bomber kills at least 27 people at a funeral in Pakistan",
@@ -914,7 +898,7 @@
       "videoId": "ZGiCFSlczLg",
       "viewsPerHour": 4,
       "views": 78,
-      "ageHours": 17.8
+      "ageHours": 19.8
     },
     {
       "title": "Prominent Gaza doctor detained by Israel for 2 years as health deteriorates",
@@ -922,7 +906,7 @@
       "videoId": "0aSVqlLqNx8",
       "viewsPerHour": 1,
       "views": 4,
-      "ageHours": 5.7
+      "ageHours": 7.7
     }
   ]
 }
