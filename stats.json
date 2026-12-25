@@ -1,24 +1,36 @@
 {
   "videosPerChannel": [
     {
-      "channel": "Reuters",
-      "count": 8
-    },
-    {
       "channel": "Associated Press",
-      "count": 4
-    },
-    {
-      "channel": "Louis Rossmann",
-      "count": 19
+      "count": 7
     },
     {
       "channel": "MS NOW",
       "count": 6
     },
     {
+      "channel": "Area 52",
+      "count": 8
+    },
+    {
+      "channel": "The Hill",
+      "count": 1
+    },
+    {
       "channel": "PBS NewsHour",
-      "count": 6
+      "count": 7
+    },
+    {
+      "channel": "Conan O'Brien",
+      "count": 10
+    },
+    {
+      "channel": "Reuters",
+      "count": 8
+    },
+    {
+      "channel": "Louis Rossmann",
+      "count": 19
     },
     {
       "channel": "History",
@@ -27,10 +39,6 @@
     {
       "channel": "Real Stories",
       "count": 42
-    },
-    {
-      "channel": "Conan O'Brien",
-      "count": 10
     },
     {
       "channel": "Diary of a CEO",
@@ -46,7 +54,7 @@
     },
     {
       "channel": "The Daily Show",
-      "count": 3
+      "count": 2
     },
     {
       "channel": "Disclosure Team",
@@ -77,10 +85,6 @@
       "count": 8
     },
     {
-      "channel": "Area 52",
-      "count": 7
-    },
-    {
       "channel": "Inside The Black Vault",
       "count": 4
     },
@@ -99,24 +103,44 @@
   ],
   "keywordFrequency": [
     {
-      "keyword": "Reuters",
-      "count": 8
-    },
-    {
       "keyword": "Associated Press",
-      "count": 4
-    },
-    {
-      "keyword": "Louis Rossmann",
-      "count": 17
+      "count": 6
     },
     {
       "keyword": "MS NOW",
       "count": 6
     },
     {
+      "keyword": "AI, UFO, whistleblower",
+      "count": 2
+    },
+    {
+      "keyword": "AI",
+      "count": 20
+    },
+    {
       "keyword": "PBS NewsHour",
-      "count": 6
+      "count": 7
+    },
+    {
+      "keyword": "Conan O'Brien",
+      "count": 10
+    },
+    {
+      "keyword": "Reuters",
+      "count": 7
+    },
+    {
+      "keyword": "Reuters, AI, artificial intelligence",
+      "count": 1
+    },
+    {
+      "keyword": "Associated Press, AI",
+      "count": 1
+    },
+    {
+      "keyword": "Louis Rossmann",
+      "count": 17
     },
     {
       "keyword": "NOVA",
@@ -127,20 +151,12 @@
       "count": 41
     },
     {
-      "keyword": "Conan O'Brien",
-      "count": 10
-    },
-    {
-      "keyword": "AI",
-      "count": 19
-    },
-    {
       "keyword": "The Rest Is Science",
       "count": 4
     },
     {
       "keyword": "The Daily Show",
-      "count": 3
+      "count": 2
     },
     {
       "keyword": "UFO",
@@ -220,10 +236,6 @@
     },
     {
       "keyword": "UAP, UFO, whistleblower",
-      "count": 1
-    },
-    {
-      "keyword": "AI, UFO, whistleblower",
       "count": 1
     },
     {
@@ -310,11 +322,11 @@
   "dailySummary": [
     {
       "date": "2026-12-25",
-      "videos": 13
+      "videos": 23
     },
     {
       "date": "2026-12-24",
-      "videos": 18
+      "videos": 15
     },
     {
       "date": "2026-12-23",
@@ -338,7 +350,7 @@
     },
     {
       "date": "2026-12-18",
-      "videos": 7
+      "videos": 6
     },
     {
       "date": "2026-12-17",
@@ -350,7 +362,7 @@
     },
     {
       "date": "2026-12-15",
-      "videos": 7
+      "videos": 6
     },
     {
       "date": "2026-12-14",
@@ -555,15 +567,7 @@
   ],
   "topKeywordsWeek": [
     {
-      "keyword": "Reuters",
-      "matches": 8
-    },
-    {
       "keyword": "Associated Press",
-      "matches": 4
-    },
-    {
-      "keyword": "Louis Rossmann",
       "matches": 6
     },
     {
@@ -571,24 +575,44 @@
       "matches": 6
     },
     {
+      "keyword": "AI, UFO, whistleblower",
+      "matches": 1
+    },
+    {
+      "keyword": "AI",
+      "matches": 4
+    },
+    {
       "keyword": "PBS NewsHour",
+      "matches": 7
+    },
+    {
+      "keyword": "Conan O'Brien",
+      "matches": 6
+    },
+    {
+      "keyword": "Reuters",
+      "matches": 7
+    },
+    {
+      "keyword": "Reuters, AI, artificial intelligence",
+      "matches": 1
+    },
+    {
+      "keyword": "Associated Press, AI",
+      "matches": 1
+    },
+    {
+      "keyword": "Louis Rossmann",
       "matches": 6
     },
     {
       "keyword": "NOVA",
-      "matches": 5
+      "matches": 4
     },
     {
       "keyword": "Real Stories",
       "matches": 4
-    },
-    {
-      "keyword": "Conan O'Brien",
-      "matches": 5
-    },
-    {
-      "keyword": "AI",
-      "matches": 3
     },
     {
       "keyword": "The Rest Is Science",
@@ -608,7 +632,7 @@
     },
     {
       "keyword": "More Perfect Union",
-      "matches": 2
+      "matches": 1
     },
     {
       "keyword": "Corbell, anomalous, George Knapp, UAP, whistleblower",
@@ -636,249 +660,305 @@
       "title": "Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy",
       "channel": "Diary of a CEO",
       "videoId": "cZsGxbTu6cg",
-      "viewsPerHour": 28629,
-      "views": 953708,
-      "ageHours": 33.3
+      "viewsPerHour": 28115,
+      "views": 992471,
+      "ageHours": 35.3
     },
     {
       "title": "GOP forced to abandon Trump as corruption probes set new tone",
       "channel": "MS NOW",
       "videoId": "irdCGe4OJbA",
-      "viewsPerHour": 22905,
+      "viewsPerHour": 20113,
       "views": 327897,
-      "ageHours": 14.3
+      "ageHours": 16.3
+    },
+    {
+      "title": "The STRANGEST Nordic Encounters - Richard Dolan | ep. 112",
+      "channel": "Area 52",
+      "videoId": "ePdnFIGYTgk",
+      "viewsPerHour": 9919,
+      "views": 22854,
+      "ageHours": 2.3
     },
     {
       "title": "LIVE: Pope Leo XIV presides over Christmas Day Mass and delivers Urbi et Orbi blessing",
       "channel": "Associated Press",
       "videoId": "BUjWq63U01Y",
-      "viewsPerHour": 9844,
+      "viewsPerHour": 7308,
       "views": 56356,
-      "ageHours": 5.7
+      "ageHours": 7.7
     },
     {
       "title": "Rockstar files DMCA takedown for playing your own GTA VI copy on PC: DMCA fails again",
       "channel": "Louis Rossmann",
       "videoId": "4oDvvS3Yjcs",
-      "viewsPerHour": 7517,
+      "viewsPerHour": 6354,
       "views": 81629,
-      "ageHours": 10.9
+      "ageHours": 12.8
     },
     {
       "title": "Could You Ever Know What It’s Like to Be Someone Else?",
       "channel": "The Rest Is Science",
       "videoId": "icoi2u0wmVg",
-      "viewsPerHour": 6064,
-      "views": 250008,
-      "ageHours": 41.2
+      "viewsPerHour": 5877,
+      "views": 253969,
+      "ageHours": 43.2
+    },
+    {
+      "title": "Maddow makes some 'important' predictions for the next two years",
+      "channel": "MS NOW",
+      "videoId": "shcnPwYPtYM",
+      "viewsPerHour": 4713,
+      "views": 10834,
+      "ageHours": 2.3
     },
     {
       "title": "PBS News Hour full episode, Dec. 24, 2026",
       "channel": "PBS NewsHour",
       "videoId": "6nSNI0Ydeos",
-      "viewsPerHour": 3651,
+      "viewsPerHour": 3270,
       "views": 62198,
-      "ageHours": 17
+      "ageHours": 19
     },
     {
       "title": "Spotted lanternfly honey stirs up strong reactions",
       "channel": "PBS NewsHour",
       "videoId": "s0ejm4BEuMY",
-      "viewsPerHour": 2105,
+      "viewsPerHour": 1887,
       "views": 36093,
-      "ageHours": 17.1
+      "ageHours": 19.1
     },
     {
       "title": "Most Viewed of 2026: Going For The Gold! *Marathon* | The Curse of Oak Island",
       "channel": "History",
       "videoId": "Jz00FlJuEnQ",
-      "viewsPerHour": 1896,
-      "views": 40406,
-      "ageHours": 21.3
+      "viewsPerHour": 1804,
+      "views": 42034,
+      "ageHours": 23.3
     },
     {
       "title": "The blue tsunami was no accident: Key state flippers talk strategy going forward",
       "channel": "MS NOW",
       "videoId": "zQBDtnZG_NM",
-      "viewsPerHour": 1486,
+      "viewsPerHour": 1293,
       "views": 19792,
-      "ageHours": 13.3
+      "ageHours": 15.3
     },
     {
-      "title": "LIVE: Pope delivers Christmas Day message from Vatican",
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "channel": "Associated Press",
+      "videoId": "je5Y6TWrE4s",
+      "viewsPerHour": 1076,
+      "views": 4598,
+      "ageHours": 4.3
+    },
+    {
+      "title": "WATCH: In Christmas Eve calls to service members, Trump says U.S. on cusp of ‘victory’ in Iran",
+      "channel": "PBS NewsHour",
+      "videoId": "Cw6lD__IJHM",
+      "viewsPerHour": 1022,
+      "views": 3027,
+      "ageHours": 3
+    },
+    {
+      "title": "Pope Leo XIV highlights wars, injustices, violence, challenges of AI in Christmas mass",
+      "channel": "Associated Press",
+      "videoId": "kaEWuPvEQw8",
+      "viewsPerHour": 1014,
+      "views": 5129,
+      "ageHours": 5.1
+    },
+    {
+      "title": "The Best of 2026 | Bley's Arcade",
+      "channel": "Conan O'Brien",
+      "videoId": "ZXvLmIzduJ8",
+      "viewsPerHour": 1001,
+      "views": 4314,
+      "ageHours": 4.3
+    },
+    {
+      "title": "Pope Leo is so worried about AI it's even in his Christmas sermon",
       "channel": "Reuters",
-      "videoId": "ObvaGVi4lZA",
-      "viewsPerHour": 596,
-      "views": 3370,
-      "ageHours": 5.7
+      "videoId": "v7f4-oneeGU",
+      "viewsPerHour": 616,
+      "views": 2787,
+      "ageHours": 4.5
     },
     {
       "title": "Basic Cable Name That Tune: Holiday Songs | CONAN on TBS",
       "channel": "Conan O'Brien",
       "videoId": "2G2e6zs6QKs",
-      "viewsPerHour": 582,
+      "viewsPerHour": 536,
       "views": 13569,
-      "ageHours": 23.3
-    },
-    {
-      "title": "U.S., China extend trade truce amid Nvidia scandal",
-      "channel": "MS NOW",
-      "videoId": "ZjHIThJeYro",
-      "viewsPerHour": 569,
-      "views": 8150,
-      "ageHours": 14.3
+      "ageHours": 25.3
     },
     {
       "title": "PBS News Hour live episode, Dec. 24, 2026",
       "channel": "PBS NewsHour",
       "videoId": "C3if0MKw6S4",
-      "viewsPerHour": 565,
+      "viewsPerHour": 515,
       "views": 11496,
-      "ageHours": 20.4
+      "ageHours": 22.3
     },
     {
-      "title": "WATCH: Trumps speak with members of the military on Christmas Eve call",
-      "channel": "PBS NewsHour",
-      "videoId": "dnUBp3i-Xrc",
-      "viewsPerHour": 511,
-      "views": 7125,
-      "ageHours": 13.9
+      "title": "U.S., China extend trade truce amid Nvidia scandal",
+      "channel": "MS NOW",
+      "videoId": "ZjHIThJeYro",
+      "viewsPerHour": 500,
+      "views": 8150,
+      "ageHours": 16.3
     },
     {
       "title": "Conan Meets An Appalachian Fiddle-Maker | Conan O'Brien Needs A Fan",
       "channel": "Conan O'Brien",
       "videoId": "SXLIMbVuLaQ",
-      "viewsPerHour": 495,
+      "viewsPerHour": 460,
       "views": 13030,
-      "ageHours": 26.3
+      "ageHours": 28.3
     },
     {
-      "title": "Iran war FALLOUT and 'pitiful effort by weak president': WATCH Peter Alexander’s 2026 Highlights",
-      "channel": "MS NOW",
-      "videoId": "EjV6VulVd5c",
-      "viewsPerHour": 434,
-      "views": 11001,
-      "ageHours": 25.3
+      "title": "WATCH: Trumps speak with members of the military on Christmas Eve call",
+      "channel": "PBS NewsHour",
+      "videoId": "dnUBp3i-Xrc",
+      "viewsPerHour": 447,
+      "views": 7125,
+      "ageHours": 15.9
+    },
+    {
+      "title": "LIVE: Pope delivers Christmas Day message from Vatican",
+      "channel": "Reuters",
+      "videoId": "ObvaGVi4lZA",
+      "viewsPerHour": 441,
+      "views": 3370,
+      "ageHours": 7.6
     },
     {
       "title": "LIVE: Nativity Church and Manger Square in Bethlehem",
       "channel": "Reuters",
       "videoId": "XPxJBwSUrDk",
-      "viewsPerHour": 366,
+      "viewsPerHour": 334,
       "views": 7476,
-      "ageHours": 20.4
+      "ageHours": 22.4
     },
     {
       "title": "Become governor or lie tryin': how Hochul distracts from blatant corruption",
       "channel": "Louis Rossmann",
       "videoId": "SdOF3EZ0p78",
-      "viewsPerHour": 302,
+      "viewsPerHour": 289,
       "views": 13609,
-      "ageHours": 45.1
+      "ageHours": 47.1
+    },
+    {
+      "title": "My house is under water': Super El Nino rains flood Paraguay",
+      "channel": "Reuters",
+      "videoId": "yZAYQgGRh_I",
+      "viewsPerHour": 289,
+      "views": 1276,
+      "ageHours": 4.4
     },
     {
       "title": "Why EV sales are DROPPING",
       "channel": "MS NOW",
       "videoId": "IPm85AjBeYs",
-      "viewsPerHour": 292,
+      "viewsPerHour": 264,
       "views": 5497,
-      "ageHours": 18.8
+      "ageHours": 20.8
     },
     {
       "title": "Victim Confronts The Home Invader Who Tried To Kill Him",
       "channel": "Real Stories",
       "videoId": "6NKDhALEt0Y",
-      "viewsPerHour": 218,
-      "views": 5082,
-      "ageHours": 23.3
+      "viewsPerHour": 204,
+      "views": 5159,
+      "ageHours": 25.3
     },
     {
       "title": "Obama’s thaw vs. Trump’s freeze: U.S.-Cuba relations strain AGAIN",
       "channel": "MS NOW",
       "videoId": "vRbN2uS3Uf8",
-      "viewsPerHour": 184,
+      "viewsPerHour": 166,
       "views": 3373,
-      "ageHours": 18.3
+      "ageHours": 20.3
     },
     {
       "title": "LIVE: Pope Leo celebrates Christmas Eve Mass",
       "channel": "Reuters",
       "videoId": "QVwvHW9H6Ew",
-      "viewsPerHour": 175,
+      "viewsPerHour": 157,
       "views": 3132,
-      "ageHours": 17.9
+      "ageHours": 19.9
     },
     {
       "title": "Serbia prepares for Sunday’s presidential election",
       "channel": "Associated Press",
       "videoId": "PrXEk2Svvf0",
-      "viewsPerHour": 119,
+      "viewsPerHour": 96,
       "views": 1016,
-      "ageHours": 8.6
-    },
-    {
-      "title": "LIVE: Christmas Eve mass in Gaza",
-      "channel": "Reuters",
-      "videoId": "c33DfaTxBv4",
-      "viewsPerHour": 115,
-      "views": 3108,
-      "ageHours": 27
-    },
-    {
-      "title": "LIVE: Nativity Church and Manger Square in Bethlehem",
-      "channel": "Reuters",
-      "videoId": "1ebG5KOXXPI",
-      "viewsPerHour": 101,
-      "views": 770,
-      "ageHours": 7.6
+      "ageHours": 10.6
     },
     {
       "title": "DMCA reform is finally in Congress: we need your help to pass it. Please help: thank you!",
       "channel": "Louis Rossmann",
       "videoId": "FxVmU2B8RaU",
-      "viewsPerHour": 90,
+      "viewsPerHour": 86,
       "views": 3848,
-      "ageHours": 42.6
+      "ageHours": 44.5
     },
     {
-      "title": "LIVE: Surfing Santas hit the beach on Christmas Eve",
+      "title": "LIVE: Nativity Church and Manger Square in Bethlehem",
       "channel": "Reuters",
-      "videoId": "S1PHvB991sI",
-      "viewsPerHour": 76,
-      "views": 2049,
-      "ageHours": 27.1
+      "videoId": "1ebG5KOXXPI",
+      "viewsPerHour": 80,
+      "views": 770,
+      "ageHours": 9.6
+    },
+    {
+      "title": "Apple Watch, Meta glasses features sparking PRIVACY CONCERNS | RISING",
+      "channel": "The Hill",
+      "videoId": "aQfrS3o2Oho",
+      "viewsPerHour": 58,
+      "views": 162,
+      "ageHours": 2.8
+    },
+    {
+      "title": "Bangladesh guards patrol Indian border as ousted leader Hasina plans to end exile and return home",
+      "channel": "Associated Press",
+      "videoId": "tSH0OgFHBPM",
+      "viewsPerHour": 54,
+      "views": 105,
+      "ageHours": 1.9
     },
     {
       "title": "An Israeli strike is heard as faithful leave a Christmas Eve Mass in Gaza",
       "channel": "Associated Press",
       "videoId": "UofuAeBwaBg",
-      "viewsPerHour": 60,
+      "viewsPerHour": 54,
       "views": 1124,
-      "ageHours": 18.9
+      "ageHours": 20.8
     },
     {
       "title": "North Korean defectors pursue careers they'd never heard of before their escape",
       "channel": "Associated Press",
       "videoId": "yYkhITOmUFs",
-      "viewsPerHour": 34,
+      "viewsPerHour": 26,
       "views": 216,
-      "ageHours": 6.3
+      "ageHours": 8.3
     },
     {
       "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
       "channel": "PBS NewsHour",
       "videoId": "dZDz1dD-5yk",
-      "viewsPerHour": 8,
+      "viewsPerHour": 7,
       "views": 148,
-      "ageHours": 17.9
+      "ageHours": 19.9
     },
     {
       "title": "Israeli police disperse anti-government protest in Jerusalem",
       "channel": "Reuters",
       "videoId": "t5w7fp8YTCc",
-      "viewsPerHour": 5,
+      "viewsPerHour": 4,
       "views": 28,
-      "ageHours": 5.8
+      "ageHours": 7.8
     },
     {
       "title": "Tripoli International Airport reopens after 12 years",
@@ -886,7 +966,7 @@
       "videoId": "qMCACSGyOME",
       "viewsPerHour": 2,
       "views": 36,
-      "ageHours": 18
+      "ageHours": 20
     },
     {
       "title": "Prominent Gaza doctor detained by Israel for 2 years as health deteriorates",
@@ -894,7 +974,7 @@
       "videoId": "0aSVqlLqNx8",
       "viewsPerHour": 0,
       "views": 4,
-      "ageHours": 17.8
+      "ageHours": 19.7
     }
   ]
 }
