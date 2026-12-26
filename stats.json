@@ -1,24 +1,28 @@
 {
   "videosPerChannel": [
     {
-      "channel": "Jeremy Corbell",
-      "count": 8
-    },
-    {
       "channel": "Reuters",
-      "count": 4
-    },
-    {
-      "channel": "MS NOW",
-      "count": 3
-    },
-    {
-      "channel": "PBS NewsHour",
-      "count": 6
+      "count": 5
     },
     {
       "channel": "Associated Press",
       "count": 4
+    },
+    {
+      "channel": "MS NOW",
+      "count": 5
+    },
+    {
+      "channel": "The Daily Show",
+      "count": 3
+    },
+    {
+      "channel": "Jeremy Corbell",
+      "count": 8
+    },
+    {
+      "channel": "PBS NewsHour",
+      "count": 5
     },
     {
       "channel": "History",
@@ -29,12 +33,8 @@
       "count": 8
     },
     {
-      "channel": "The Hill",
-      "count": 1
-    },
-    {
       "channel": "Conan O'Brien",
-      "count": 10
+      "count": 9
     },
     {
       "channel": "Louis Rossmann",
@@ -55,10 +55,6 @@
     {
       "channel": "NOVA",
       "count": 23
-    },
-    {
-      "channel": "The Daily Show",
-      "count": 2
     },
     {
       "channel": "Disclosure Team",
@@ -103,28 +99,36 @@
   ],
   "keywordFrequency": [
     {
+      "keyword": "Reuters",
+      "count": 5
+    },
+    {
+      "keyword": "Associated Press",
+      "count": 4
+    },
+    {
+      "keyword": "MS NOW",
+      "count": 4
+    },
+    {
+      "keyword": "MS NOW, AI",
+      "count": 1
+    },
+    {
+      "keyword": "The Daily Show, AI",
+      "count": 1
+    },
+    {
       "keyword": "Corbell",
       "count": 2
     },
     {
-      "keyword": "Reuters",
-      "count": 3
-    },
-    {
-      "keyword": "MS NOW",
-      "count": 3
-    },
-    {
       "keyword": "PBS NewsHour",
-      "count": 5
+      "count": 4
     },
     {
       "keyword": "PBS NewsHour, AI, MS NOW",
       "count": 1
-    },
-    {
-      "keyword": "Associated Press",
-      "count": 3
     },
     {
       "keyword": "NOVA",
@@ -135,20 +139,8 @@
       "count": 2
     },
     {
-      "keyword": "AI",
-      "count": 20
-    },
-    {
       "keyword": "Conan O'Brien",
-      "count": 10
-    },
-    {
-      "keyword": "Reuters, AI, artificial intelligence",
-      "count": 1
-    },
-    {
-      "keyword": "Associated Press, AI",
-      "count": 1
+      "count": 9
     },
     {
       "keyword": "Louis Rossmann",
@@ -157,6 +149,10 @@
     {
       "keyword": "Real Stories",
       "count": 40
+    },
+    {
+      "keyword": "AI",
+      "count": 19
     },
     {
       "keyword": "The Rest Is Science",
@@ -326,11 +322,11 @@
   "dailySummary": [
     {
       "date": "2026-12-26",
-      "videos": 5
+      "videos": 15
     },
     {
       "date": "2026-12-25",
-      "videos": 18
+      "videos": 10
     },
     {
       "date": "2026-12-24",
@@ -366,7 +362,7 @@
     },
     {
       "date": "2026-12-16",
-      "videos": 8
+      "videos": 7
     },
     {
       "date": "2026-12-15",
@@ -571,28 +567,36 @@
   ],
   "topKeywordsWeek": [
     {
+      "keyword": "Reuters",
+      "matches": 5
+    },
+    {
+      "keyword": "Associated Press",
+      "matches": 4
+    },
+    {
+      "keyword": "MS NOW",
+      "matches": 4
+    },
+    {
+      "keyword": "MS NOW, AI",
+      "matches": 1
+    },
+    {
+      "keyword": "The Daily Show, AI",
+      "matches": 1
+    },
+    {
       "keyword": "Corbell",
       "matches": 1
     },
     {
-      "keyword": "Reuters",
-      "matches": 3
-    },
-    {
-      "keyword": "MS NOW",
-      "matches": 3
-    },
-    {
       "keyword": "PBS NewsHour",
-      "matches": 5
+      "matches": 4
     },
     {
       "keyword": "PBS NewsHour, AI, MS NOW",
       "matches": 1
-    },
-    {
-      "keyword": "Associated Press",
-      "matches": 3
     },
     {
       "keyword": "NOVA",
@@ -603,20 +607,8 @@
       "matches": 1
     },
     {
-      "keyword": "AI",
-      "matches": 4
-    },
-    {
       "keyword": "Conan O'Brien",
       "matches": 6
-    },
-    {
-      "keyword": "Reuters, AI, artificial intelligence",
-      "matches": 1
-    },
-    {
-      "keyword": "Associated Press, AI",
-      "matches": 1
     },
     {
       "keyword": "Louis Rossmann",
@@ -624,7 +616,11 @@
     },
     {
       "keyword": "Real Stories",
-      "matches": 4
+      "matches": 3
+    },
+    {
+      "keyword": "AI",
+      "matches": 3
     },
     {
       "keyword": "The Rest Is Science",
@@ -665,212 +661,212 @@
   ],
   "mostViral48h": [
     {
+      "title": "The Best of Jon Stewart in 2026 | The Daily Show",
+      "channel": "The Daily Show",
+      "videoId": "Q1_J4FkRUaU",
+      "viewsPerHour": 29060,
+      "views": 153649,
+      "ageHours": 5.3
+    },
+    {
       "title": "The STRANGEST Nordic Encounters - Richard Dolan | ep. 112",
       "channel": "Area 52",
       "videoId": "ePdnFIGYTgk",
-      "viewsPerHour": 16202,
-      "views": 393600,
-      "ageHours": 24.3
+      "viewsPerHour": 15876,
+      "views": 417363,
+      "ageHours": 26.3
     },
     {
       "title": "‘World bribery financial’: WATCH Trump family's $500M crypto deal UNFOLD",
       "channel": "MS NOW",
       "videoId": "7iFhG-MgpVQ",
-      "viewsPerHour": 11566,
+      "viewsPerHour": 10338,
       "views": 194233,
-      "ageHours": 16.8
+      "ageHours": 18.8
     },
     {
       "title": "China's lab-grown diamond boom shakes global industry",
       "channel": "Reuters",
       "videoId": "zXQs1Qo6xU4",
-      "viewsPerHour": 5918,
+      "viewsPerHour": 5256,
       "views": 93729,
-      "ageHours": 15.8
+      "ageHours": 17.8
     },
     {
       "title": "Chemical Analysis Reveals New Clues | The Curse of Oak Island",
       "channel": "History",
       "videoId": "g1MeoQk7vPw",
-      "viewsPerHour": 4724,
-      "views": 105346,
-      "ageHours": 22.3
+      "viewsPerHour": 4583,
+      "views": 111351,
+      "ageHours": 24.3
+    },
+    {
+      "title": "‘We have to take it SERIOUSLY’: Anxiety grows amid rising tensions with Cuba as U.S. warship spotted",
+      "channel": "MS NOW",
+      "videoId": "76-8lMUCFcw",
+      "viewsPerHour": 4245,
+      "views": 10987,
+      "ageHours": 2.6
     },
     {
       "title": "(EXCLUSIVE) AFTER HOURS | JOIN NOW!",
       "channel": "Jeremy Corbell",
       "videoId": "BO-1uGI_Mic",
-      "viewsPerHour": 2706,
-      "views": 31773,
-      "ageHours": 11.7
+      "viewsPerHour": 2628,
+      "views": 36103,
+      "ageHours": 13.7
+    },
+    {
+      "title": "‘DEAD MEN WALKING’: 2028 GOP presidential hopefuls with ties to Trump could have a hard time running",
+      "channel": "MS NOW",
+      "videoId": "m8DE1dYYvi0",
+      "viewsPerHour": 2314,
+      "views": 6082,
+      "ageHours": 2.6
     },
     {
       "title": "Rockstar files DMCA takedown for playing your own GTA VI copy on PC: DMCA fails again",
       "channel": "Louis Rossmann",
       "videoId": "4oDvvS3Yjcs",
-      "viewsPerHour": 2343,
+      "viewsPerHour": 2216,
       "views": 81629,
-      "ageHours": 34.8
+      "ageHours": 36.8
     },
     {
       "title": "Most Viewed of 2026: Going For The Gold! *Marathon* | The Curse of Oak Island",
       "channel": "History",
       "videoId": "Jz00FlJuEnQ",
-      "viewsPerHour": 1177,
-      "views": 53324,
-      "ageHours": 45.3
+      "viewsPerHour": 1144,
+      "views": 54088,
+      "ageHours": 47.3
+    },
+    {
+      "title": "Aftermath of Russian attack on Ukraine after Christmas truce ends",
+      "channel": "Associated Press",
+      "videoId": "0JSZ_tKt_6Q",
+      "viewsPerHour": 1089,
+      "views": 2814,
+      "ageHours": 2.6
+    },
+    {
+      "title": "World leaders SOUND THE ALARM on AI risks, advanced tech in Christmas messages",
+      "channel": "MS NOW",
+      "videoId": "7yIysPkjbo8",
+      "viewsPerHour": 589,
+      "views": 1533,
+      "ageHours": 2.6
+    },
+    {
+      "title": "How the older generation are embracing Hyrox races in Hong Kong",
+      "channel": "Associated Press",
+      "videoId": "PsrIBJoYaDI",
+      "viewsPerHour": 580,
+      "views": 2542,
+      "ageHours": 4.4
+    },
+    {
+      "title": "Ukraine truce ends, US warship off Cuba and couriers in Russia’s coldest city",
+      "channel": "Reuters",
+      "videoId": "sApBflDwXk8",
+      "viewsPerHour": 544,
+      "views": 1781,
+      "ageHours": 3.3
     },
     {
       "title": "PBS News Hour live episode, Dec. 25, 2026",
       "channel": "PBS NewsHour",
       "videoId": "al_m4YeKrvk",
-      "viewsPerHour": 571,
+      "viewsPerHour": 518,
       "views": 11140,
-      "ageHours": 19.5
+      "ageHours": 21.5
+    },
+    {
+      "title": "Russia attacks leave Kyiv apartments damaged after ceasefire",
+      "channel": "Reuters",
+      "videoId": "N4oYA6DbTXw",
+      "viewsPerHour": 492,
+      "views": 1547,
+      "ageHours": 3.1
     },
     {
       "title": "The pilot prepared to sacrifice everything on 9/11",
       "channel": "PBS NewsHour",
       "videoId": "RMViH75PhCI",
-      "viewsPerHour": 486,
+      "viewsPerHour": 435,
       "views": 8185,
-      "ageHours": 16.8
-    },
-    {
-      "title": "Maddow makes some 'important' predictions for the next two years",
-      "channel": "MS NOW",
-      "videoId": "shcnPwYPtYM",
-      "viewsPerHour": 446,
-      "views": 10834,
-      "ageHours": 24.3
+      "ageHours": 18.8
     },
     {
       "title": "Trump 'THUMPED everywhere' and America 250th co-opt | WATCH Nicolle's Best Takes of 2026: Part 2",
       "channel": "MS NOW",
       "videoId": "BxqRzQaGfew",
-      "viewsPerHour": 352,
+      "viewsPerHour": 322,
       "views": 7330,
-      "ageHours": 20.8
-    },
-    {
-      "title": "Basic Cable Name That Tune: Holiday Songs | CONAN on TBS",
-      "channel": "Conan O'Brien",
-      "videoId": "2G2e6zs6QKs",
-      "viewsPerHour": 287,
-      "views": 13569,
-      "ageHours": 47.3
-    },
-    {
-      "title": "Pope Leo XIV highlights wars, injustices, violence, challenges of AI in Christmas mass",
-      "channel": "Associated Press",
-      "videoId": "kaEWuPvEQw8",
-      "viewsPerHour": 190,
-      "views": 5129,
-      "ageHours": 27
-    },
-    {
-      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-      "channel": "Associated Press",
-      "videoId": "je5Y6TWrE4s",
-      "viewsPerHour": 175,
-      "views": 4598,
-      "ageHours": 26.3
+      "ageHours": 22.8
     },
     {
       "title": "The Best of 2026 | Bley's Arcade",
       "channel": "Conan O'Brien",
       "videoId": "ZXvLmIzduJ8",
-      "viewsPerHour": 164,
+      "viewsPerHour": 152,
       "views": 4314,
-      "ageHours": 26.3
+      "ageHours": 28.3
     },
     {
-      "title": "Victim Confronts The Home Invader Who Tried To Kill Him",
-      "channel": "Real Stories",
-      "videoId": "6NKDhALEt0Y",
-      "viewsPerHour": 139,
-      "views": 6594,
-      "ageHours": 47.3
-    },
-    {
-      "title": "WATCH: In Christmas Eve calls to service members, Trump says U.S. on cusp of ‘victory’ in Iran",
-      "channel": "PBS NewsHour",
-      "videoId": "Cw6lD__IJHM",
-      "viewsPerHour": 121,
-      "views": 3027,
-      "ageHours": 25
-    },
-    {
-      "title": "Pope Leo is so worried about AI it's even in his Christmas sermon",
-      "channel": "Reuters",
-      "videoId": "v7f4-oneeGU",
-      "viewsPerHour": 105,
-      "views": 2787,
-      "ageHours": 26.5
+      "title": "Hezbollah supporters block Beirut airport road a day after Christmas pause",
+      "channel": "Associated Press",
+      "videoId": "65Er5Sv9m7w",
+      "viewsPerHour": 77,
+      "views": 156,
+      "ageHours": 2
     },
     {
       "title": "A bit of healing': Lebanon's new politics give blast victims hope",
       "channel": "Reuters",
       "videoId": "bQYoN4lqh9U",
-      "viewsPerHour": 77,
+      "viewsPerHour": 70,
       "views": 1594,
-      "ageHours": 20.7
+      "ageHours": 22.7
     },
     {
       "title": "How a Christmas tree sale connects firefighters with their community",
       "channel": "PBS NewsHour",
       "videoId": "7XNzy2TdvJg",
-      "viewsPerHour": 77,
+      "viewsPerHour": 69,
       "views": 1310,
-      "ageHours": 17.1
-    },
-    {
-      "title": "My house is under water': Super El Nino rains flood Paraguay",
-      "channel": "Reuters",
-      "videoId": "yZAYQgGRh_I",
-      "viewsPerHour": 48,
-      "views": 1276,
-      "ageHours": 26.4
+      "ageHours": 19.1
     },
     {
       "title": "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027",
       "channel": "PBS NewsHour",
       "videoId": "h1BIYXo_KGw",
-      "viewsPerHour": 36,
+      "viewsPerHour": 32,
       "views": 634,
-      "ageHours": 17.5
+      "ageHours": 19.5
     },
     {
       "title": "West Bank Christians celebrate Christmas amid attacks on homes and churches",
       "channel": "PBS NewsHour",
       "videoId": "P9StiJilS_I",
-      "viewsPerHour": 35,
+      "viewsPerHour": 31,
       "views": 615,
-      "ageHours": 17.8
+      "ageHours": 19.8
+    },
+    {
+      "title": "Supporters await Hasina's return to Bangladesh, cars torched",
+      "channel": "Reuters",
+      "videoId": "C0VVWhNSxGY",
+      "viewsPerHour": 28,
+      "views": 52,
+      "ageHours": 1.8
     },
     {
       "title": "WATCH: How people around the world celebrated Christmas",
       "channel": "Associated Press",
       "videoId": "_4GHON2hbiI",
-      "viewsPerHour": 19,
+      "viewsPerHour": 18,
       "views": 368,
-      "ageHours": 18.9
-    },
-    {
-      "title": "Apple Watch, Meta glasses features sparking PRIVACY CONCERNS | RISING",
-      "channel": "The Hill",
-      "videoId": "aQfrS3o2Oho",
-      "viewsPerHour": 7,
-      "views": 162,
-      "ageHours": 24.8
-    },
-    {
-      "title": "Bangladesh guards patrol Indian border as ousted leader Hasina plans to end exile and return home",
-      "channel": "Associated Press",
-      "videoId": "tSH0OgFHBPM",
-      "viewsPerHour": 4,
-      "views": 105,
-      "ageHours": 23.9
+      "ageHours": 20.9
     }
   ]
 }
