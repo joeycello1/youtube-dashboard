@@ -1,20 +1,20 @@
 {
   "videosPerChannel": [
     {
-      "channel": "Louis Rossmann",
-      "count": 16
-    },
-    {
-      "channel": "Associated Press",
-      "count": 8
-    },
-    {
       "channel": "MS NOW",
-      "count": 4
+      "count": 3
     },
     {
       "channel": "Reuters",
       "count": 6
+    },
+    {
+      "channel": "Associated Press",
+      "count": 7
+    },
+    {
+      "channel": "Louis Rossmann",
+      "count": 16
     },
     {
       "channel": "Real Stories",
@@ -42,7 +42,7 @@
     },
     {
       "channel": "Conan O'Brien",
-      "count": 9
+      "count": 7
     },
     {
       "channel": "Diary of a CEO",
@@ -66,7 +66,7 @@
     },
     {
       "channel": "More Perfect Union",
-      "count": 17
+      "count": 16
     },
     {
       "channel": "Theories of Everything",
@@ -95,20 +95,24 @@
   ],
   "keywordFrequency": [
     {
-      "keyword": "Louis Rossmann, AI",
-      "count": 2
-    },
-    {
-      "keyword": "Associated Press",
-      "count": 8
-    },
-    {
       "keyword": "MS NOW",
       "count": 3
     },
     {
+      "keyword": "Reuters, AI",
+      "count": 1
+    },
+    {
       "keyword": "Reuters",
-      "count": 6
+      "count": 5
+    },
+    {
+      "keyword": "Associated Press",
+      "count": 7
+    },
+    {
+      "keyword": "Louis Rossmann, AI",
+      "count": 2
     },
     {
       "keyword": "Real Stories",
@@ -116,10 +120,6 @@
     },
     {
       "keyword": "UFO, UAP",
-      "count": 1
-    },
-    {
-      "keyword": "MS NOW, AI",
       "count": 1
     },
     {
@@ -140,7 +140,7 @@
     },
     {
       "keyword": "Conan O'Brien",
-      "count": 9
+      "count": 7
     },
     {
       "keyword": "Louis Rossmann",
@@ -168,7 +168,7 @@
     },
     {
       "keyword": "More Perfect Union",
-      "count": 16
+      "count": 15
     },
     {
       "keyword": "Corbell, anomalous, George Knapp, UAP, whistleblower",
@@ -314,11 +314,11 @@
   "dailySummary": [
     {
       "date": "2026-12-27",
-      "videos": 3
+      "videos": 10
     },
     {
       "date": "2026-12-26",
-      "videos": 20
+      "videos": 11
     },
     {
       "date": "2026-12-25",
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-17",
-      "videos": 12
+      "videos": 10
     },
     {
       "date": "2026-12-16",
@@ -549,41 +549,37 @@
       "videos": 5
     },
     {
-      "date": "2026-10-28",
-      "videos": 1
-    },
-    {
       "date": "2026-10-25",
       "videos": 1
     }
   ],
   "topKeywordsWeek": [
     {
-      "keyword": "Louis Rossmann, AI",
-      "matches": 1
-    },
-    {
-      "keyword": "Associated Press",
-      "matches": 8
-    },
-    {
       "keyword": "MS NOW",
       "matches": 3
     },
     {
-      "keyword": "Reuters",
-      "matches": 6
-    },
-    {
-      "keyword": "Real Stories",
-      "matches": 4
-    },
-    {
-      "keyword": "UFO, UAP",
+      "keyword": "Reuters, AI",
       "matches": 1
     },
     {
-      "keyword": "MS NOW, AI",
+      "keyword": "Reuters",
+      "matches": 5
+    },
+    {
+      "keyword": "Associated Press",
+      "matches": 7
+    },
+    {
+      "keyword": "Louis Rossmann, AI",
+      "matches": 1
+    },
+    {
+      "keyword": "Real Stories",
+      "matches": 3
+    },
+    {
+      "keyword": "UFO, UAP",
       "matches": 1
     },
     {
@@ -652,193 +648,169 @@
       "title": "The Best of Jon Stewart in 2026 | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "Q1_J4FkRUaU",
-      "viewsPerHour": 24806,
-      "views": 676861,
-      "ageHours": 27.3
+      "viewsPerHour": 24445,
+      "views": 716051,
+      "ageHours": 29.3
     },
     {
       "title": "PlayStation's new policy allows AI training on players' data and lists no opt out",
       "channel": "Louis Rossmann",
       "videoId": "ILOnf8ZRgcY",
-      "viewsPerHour": 4996,
+      "viewsPerHour": 4140,
       "views": 48438,
-      "ageHours": 9.7
+      "ageHours": 11.7
     },
     {
-      "title": "Chemical Analysis Reveals New Clues | The Curse of Oak Island",
-      "channel": "History",
-      "videoId": "g1MeoQk7vPw",
-      "viewsPerHour": 3195,
-      "views": 147928,
-      "ageHours": 46.3
+      "title": "Police fire water cannon at pro-Netanyahu protesters",
+      "channel": "Reuters",
+      "videoId": "0TLqyf8UXtw",
+      "viewsPerHour": 2519,
+      "views": 12648,
+      "ageHours": 5
+    },
+    {
+      "title": "AI data centers, Greenland's economy and Israel's Lebanon strikes | Reuters World News",
+      "channel": "Reuters",
+      "videoId": "PG0I-aBqJ8o",
+      "viewsPerHour": 2193,
+      "views": 9128,
+      "ageHours": 4.2
     },
     {
       "title": "(EXCLUSIVE) AFTER HOURS | JOIN NOW!",
       "channel": "Jeremy Corbell",
       "videoId": "BO-1uGI_Mic",
-      "viewsPerHour": 1460,
-      "views": 52165,
-      "ageHours": 35.7
+      "viewsPerHour": 1402,
+      "views": 52908,
+      "ageHours": 37.7
     },
     {
       "title": "Rubio's UFO Answer Sounds Like a Contradiction. Is It?",
       "channel": "Chris Lehto",
       "videoId": "Z9hjUTKjnRo",
-      "viewsPerHour": 1219,
-      "views": 28396,
-      "ageHours": 23.3
+      "viewsPerHour": 1174,
+      "views": 29707,
+      "ageHours": 25.3
     },
     {
       "title": "Kim Jong Un opens a new ski resort as his daughter is shown skiing",
       "channel": "Associated Press",
       "videoId": "GA2s2FF6ccY",
-      "viewsPerHour": 1199,
+      "viewsPerHour": 1072,
       "views": 20337,
-      "ageHours": 17
+      "ageHours": 19
     },
     {
       "title": "CCTV footage shows Christmas Day landslide in Indonesia",
       "channel": "Reuters",
       "videoId": "Uy2zZ-jYsEA",
-      "viewsPerHour": 938,
+      "viewsPerHour": 860,
       "views": 20833,
-      "ageHours": 22.2
+      "ageHours": 24.2
     },
     {
       "title": "Alaska's Heroin Epidemic: Mother Faces The Man Responsible For Her Son's Death",
       "channel": "Real Stories",
       "videoId": "go5OOKmDhL0",
-      "viewsPerHour": 768,
-      "views": 17888,
-      "ageHours": 23.3
+      "viewsPerHour": 776,
+      "views": 19634,
+      "ageHours": 25.3
+    },
+    {
+      "title": "Outgoing Rep. Nancy Mace on the STRESSES of life in Congress: 'I have no friends. I have a dog.'",
+      "channel": "MS NOW",
+      "videoId": "qggz895kdvU",
+      "viewsPerHour": 760,
+      "views": 1744,
+      "ageHours": 2.3
+    },
+    {
+      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "channel": "Associated Press",
+      "videoId": "ZUxTp5-UdKc",
+      "viewsPerHour": 749,
+      "views": 4485,
+      "ageHours": 6
+    },
+    {
+      "title": "Women cycle through streets of Pakistani city in event promoting female empowerment",
+      "channel": "Associated Press",
+      "videoId": "xfuKCu-crow",
+      "viewsPerHour": 744,
+      "views": 5473,
+      "ageHours": 7.4
     },
     {
       "title": "Mamdani attends Kwanzaa celebration in New York City",
       "channel": "Associated Press",
       "videoId": "RAeVDYzjnFw",
-      "viewsPerHour": 695,
+      "viewsPerHour": 623,
       "views": 12006,
-      "ageHours": 17.3
-    },
-    {
-      "title": "‘We have to take it SERIOUSLY’: Anxiety grows amid rising tensions with Cuba as U.S. warship spotted",
-      "channel": "MS NOW",
-      "videoId": "76-8lMUCFcw",
-      "viewsPerHour": 447,
-      "views": 10987,
-      "ageHours": 24.6
-    },
-    {
-      "title": "‘DEAD MEN WALKING’: 2028 GOP presidential hopefuls with ties to Trump could have a hard time running",
-      "channel": "MS NOW",
-      "videoId": "m8DE1dYYvi0",
-      "viewsPerHour": 247,
-      "views": 6082,
-      "ageHours": 24.6
+      "ageHours": 19.3
     },
     {
       "title": "Watch Maddow's best 2026 TAKES on Trump, ICE, Iran war | Part 2",
       "channel": "MS NOW",
       "videoId": "C9sWqiM92co",
-      "viewsPerHour": 160,
+      "viewsPerHour": 144,
       "views": 2924,
-      "ageHours": 18.3
+      "ageHours": 20.3
+    },
+    {
+      "title": "‘DAILY HARASSMENT’:  Doc shines a light on Palestinians living under settler threats",
+      "channel": "MS NOW",
+      "videoId": "KvWUNQ4g6U0",
+      "viewsPerHour": 141,
+      "views": 272,
+      "ageHours": 1.9
     },
     {
       "title": "Clashes erupt between protesters and police during anti-government protest in Israel",
       "channel": "Associated Press",
       "videoId": "UWhF3mvFKQA",
-      "viewsPerHour": 142,
+      "viewsPerHour": 128,
       "views": 2610,
-      "ageHours": 18.4
+      "ageHours": 20.4
     },
     {
-      "title": "Aftermath of Russian attack on Ukraine after Christmas truce ends",
-      "channel": "Associated Press",
-      "videoId": "0JSZ_tKt_6Q",
-      "viewsPerHour": 114,
-      "views": 2814,
-      "ageHours": 24.6
+      "title": "Hezbollah supporters block airport as protests resume",
+      "channel": "Reuters",
+      "videoId": "ibzUtHuXr6U",
+      "viewsPerHour": 111,
+      "views": 739,
+      "ageHours": 6.7
     },
     {
       "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
       "channel": "Associated Press",
       "videoId": "xPdUCxU-Pn4",
-      "viewsPerHour": 104,
+      "viewsPerHour": 94,
       "views": 1929,
-      "ageHours": 18.5
-    },
-    {
-      "title": "How the older generation are embracing Hyrox races in Hong Kong",
-      "channel": "Associated Press",
-      "videoId": "PsrIBJoYaDI",
-      "viewsPerHour": 96,
-      "views": 2542,
-      "ageHours": 26.4
+      "ageHours": 20.5
     },
     {
       "title": "Ecuador clears mud as El Niño rains leave at least 17 dead",
       "channel": "Reuters",
       "videoId": "6vFobno41Yo",
-      "viewsPerHour": 88,
+      "viewsPerHour": 81,
       "views": 1922,
-      "ageHours": 21.9
+      "ageHours": 23.9
     },
     {
       "title": "Families grieve five children killed in Kinshasa's floods",
       "channel": "Reuters",
       "videoId": "ATZLiAGkYrY",
-      "viewsPerHour": 74,
+      "viewsPerHour": 68,
       "views": 1590,
-      "ageHours": 21.5
-    },
-    {
-      "title": "Ukraine truce ends, US warship off Cuba and couriers in Russia’s coldest city",
-      "channel": "Reuters",
-      "videoId": "sApBflDwXk8",
-      "viewsPerHour": 70,
-      "views": 1781,
-      "ageHours": 25.3
-    },
-    {
-      "title": "World leaders SOUND THE ALARM on AI risks, advanced tech in Christmas messages",
-      "channel": "MS NOW",
-      "videoId": "7yIysPkjbo8",
-      "viewsPerHour": 62,
-      "views": 1533,
-      "ageHours": 24.6
-    },
-    {
-      "title": "Russia attacks leave Kyiv apartments damaged after ceasefire",
-      "channel": "Reuters",
-      "videoId": "N4oYA6DbTXw",
-      "viewsPerHour": 62,
-      "views": 1547,
-      "ageHours": 25.1
+      "ageHours": 23.5
     },
     {
       "title": "AP Top Stories December 26",
       "channel": "Associated Press",
       "videoId": "QJnpmbihJns",
-      "viewsPerHour": 19,
+      "viewsPerHour": 17,
       "views": 350,
-      "ageHours": 18.7
-    },
-    {
-      "title": "Hezbollah supporters block Beirut airport road a day after Christmas pause",
-      "channel": "Associated Press",
-      "videoId": "65Er5Sv9m7w",
-      "viewsPerHour": 6,
-      "views": 156,
-      "ageHours": 24
-    },
-    {
-      "title": "Supporters await Hasina's return to Bangladesh, cars torched",
-      "channel": "Reuters",
-      "videoId": "C0VVWhNSxGY",
-      "viewsPerHour": 2,
-      "views": 52,
-      "ageHours": 23.8
+      "ageHours": 20.7
     }
   ]
 }
