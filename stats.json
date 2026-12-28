@@ -2,7 +2,7 @@
   "videosPerChannel": [
     {
       "channel": "Associated Press",
-      "count": 5
+      "count": 3
     },
     {
       "channel": "MS NOW",
@@ -30,7 +30,7 @@
     },
     {
       "channel": "Louis Rossmann",
-      "count": 16
+      "count": 15
     },
     {
       "channel": "Chris Lehto",
@@ -96,7 +96,7 @@
   "keywordFrequency": [
     {
       "keyword": "Associated Press",
-      "count": 5
+      "count": 3
     },
     {
       "keyword": "MS NOW",
@@ -152,7 +152,7 @@
     },
     {
       "keyword": "Louis Rossmann",
-      "count": 14
+      "count": 13
     },
     {
       "keyword": "AI",
@@ -314,7 +314,7 @@
   "dailySummary": [
     {
       "date": "2026-12-27",
-      "videos": 20
+      "videos": 18
     },
     {
       "date": "2026-12-26",
@@ -374,7 +374,7 @@
     },
     {
       "date": "2026-12-12",
-      "videos": 9
+      "videos": 8
     },
     {
       "date": "2026-12-11",
@@ -556,7 +556,7 @@
   "topKeywordsWeek": [
     {
       "keyword": "Associated Press",
-      "matches": 5
+      "matches": 3
     },
     {
       "keyword": "MS NOW",
@@ -648,193 +648,169 @@
       "title": "The Best of Jon Stewart in 2026 | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "Q1_J4FkRUaU",
-      "viewsPerHour": 21641,
-      "views": 850419,
-      "ageHours": 39.3
+      "viewsPerHour": 21333,
+      "views": 880681,
+      "ageHours": 41.3
     },
     {
       "title": "Infinity: The Complete Story, From Hilbert’s Hotel to Cantor",
       "channel": "The Rest Is Science",
       "videoId": "iEIaAjwWChM",
-      "viewsPerHour": 3034,
+      "viewsPerHour": 2385,
       "views": 22150,
-      "ageHours": 7.3
+      "ageHours": 9.3
     },
     {
       "title": "PlayStation's new policy allows AI training on players' data and lists no opt out",
       "channel": "Louis Rossmann",
       "videoId": "ILOnf8ZRgcY",
-      "viewsPerHour": 2232,
+      "viewsPerHour": 2045,
       "views": 48438,
-      "ageHours": 21.7
+      "ageHours": 23.7
     },
     {
       "title": "‘TRUMP is a LOSER:’ Dem Sen SCORCHES Trump’s threats to attack Cuba",
       "channel": "MS NOW",
       "videoId": "JzJSEtsbOSY",
-      "viewsPerHour": 1698,
+      "viewsPerHour": 1291,
       "views": 10689,
-      "ageHours": 6.3
+      "ageHours": 8.3
     },
     {
       "title": "2027 Is Going to Be INSANE for UFO Disclosure",
       "channel": "Post Disclosure World",
       "videoId": "xKX5GqwrOoc",
-      "viewsPerHour": 1226,
+      "viewsPerHour": 1034,
       "views": 13093,
-      "ageHours": 10.7
-    },
-    {
-      "title": "(EXCLUSIVE) AFTER HOURS | JOIN NOW!",
-      "channel": "Jeremy Corbell",
-      "videoId": "BO-1uGI_Mic",
-      "viewsPerHour": 1150,
-      "views": 54925,
-      "ageHours": 47.7
+      "ageHours": 12.7
     },
     {
       "title": "Rubio's UFO Answer Sounds Like a Contradiction. Is It?",
       "channel": "Chris Lehto",
       "videoId": "Z9hjUTKjnRo",
-      "viewsPerHour": 946,
+      "viewsPerHour": 895,
       "views": 33390,
-      "ageHours": 35.3
+      "ageHours": 37.3
     },
     {
       "title": "Police fire water cannon at pro-Netanyahu protesters",
       "channel": "Reuters",
       "videoId": "0TLqyf8UXtw",
-      "viewsPerHour": 842,
+      "viewsPerHour": 744,
       "views": 12648,
-      "ageHours": 15
+      "ageHours": 17
     },
     {
       "title": "Alaska's Heroin Epidemic: Mother Faces The Man Responsible For Her Son's Death",
       "channel": "Real Stories",
       "videoId": "go5OOKmDhL0",
-      "viewsPerHour": 721,
+      "viewsPerHour": 682,
       "views": 25446,
-      "ageHours": 35.3
-    },
-    {
-      "title": "Kim Jong Un opens a new ski resort as his daughter is shown skiing",
-      "channel": "Associated Press",
-      "videoId": "GA2s2FF6ccY",
-      "viewsPerHour": 702,
-      "views": 20337,
-      "ageHours": 29
-    },
-    {
-      "title": "What Happens After Alien Contact? | Alien Intent | Special",
-      "channel": "History",
-      "videoId": "vsR6JZWZPk4",
-      "viewsPerHour": 701,
-      "views": 4413,
-      "ageHours": 6.3
+      "ageHours": 37.3
     },
     {
       "title": "AI data centers, Greenland's economy and Israel's Lebanon strikes | Reuters World News",
       "channel": "Reuters",
       "videoId": "PG0I-aBqJ8o",
-      "viewsPerHour": 644,
+      "viewsPerHour": 565,
       "views": 9128,
-      "ageHours": 14.2
+      "ageHours": 16.2
+    },
+    {
+      "title": "What Happens After Alien Contact? | Alien Intent | Special",
+      "channel": "History",
+      "videoId": "vsR6JZWZPk4",
+      "viewsPerHour": 533,
+      "views": 4413,
+      "ageHours": 8.3
     },
     {
       "title": "Can This Vaccine Cure Cancer?",
       "channel": "Real Stories",
       "videoId": "zCbGipx7xMQ",
-      "viewsPerHour": 592,
+      "viewsPerHour": 504,
       "views": 6688,
-      "ageHours": 11.3
+      "ageHours": 13.3
     },
     {
       "title": "‘THEY BASICALLY DISAPPEAR’: Congressman shares CHILLING truth about families released from ICE",
       "channel": "MS NOW",
       "videoId": "gnoQ4b7Zhxg",
-      "viewsPerHour": 456,
+      "viewsPerHour": 344,
       "views": 2783,
-      "ageHours": 6.1
-    },
-    {
-      "title": "Mamdani attends Kwanzaa celebration in New York City",
-      "channel": "Associated Press",
-      "videoId": "RAeVDYzjnFw",
-      "viewsPerHour": 410,
-      "views": 12006,
-      "ageHours": 29.3
+      "ageHours": 8.1
     },
     {
       "title": "Women cycle through streets of Pakistani city in event promoting female empowerment",
       "channel": "Associated Press",
       "videoId": "xfuKCu-crow",
-      "viewsPerHour": 315,
+      "viewsPerHour": 283,
       "views": 5473,
-      "ageHours": 17.4
+      "ageHours": 19.3
     },
     {
       "title": "Radomir Saičić says too soon to blame Russia for Serbia blast",
       "channel": "Reuters",
       "videoId": "kZaiJ-AQ5_w",
-      "viewsPerHour": 308,
+      "viewsPerHour": 258,
       "views": 3183,
-      "ageHours": 10.3
+      "ageHours": 12.3
     },
     {
       "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
       "channel": "Associated Press",
       "videoId": "ZUxTp5-UdKc",
-      "viewsPerHour": 280,
+      "viewsPerHour": 249,
       "views": 4485,
-      "ageHours": 16
+      "ageHours": 18
     },
     {
       "title": "Severe floods, landslides hit South America",
       "channel": "Reuters",
       "videoId": "ESujTVJ9ijg",
-      "viewsPerHour": 252,
+      "viewsPerHour": 213,
       "views": 2714,
-      "ageHours": 10.8
+      "ageHours": 12.7
     },
     {
       "title": "Snoopy, McDull take over Hong Kong in giant-balloon parade",
       "channel": "Reuters",
       "videoId": "6e1Z19FNTs8",
-      "viewsPerHour": 198,
+      "viewsPerHour": 167,
       "views": 2148,
-      "ageHours": 10.8
+      "ageHours": 12.8
     },
     {
       "title": "Outgoing Rep. Nancy Mace on the STRESSES of life in Congress: 'I have no friends. I have a dog.'",
       "channel": "MS NOW",
       "videoId": "qggz895kdvU",
-      "viewsPerHour": 142,
+      "viewsPerHour": 122,
       "views": 1744,
-      "ageHours": 12.3
+      "ageHours": 14.3
     },
     {
       "title": "Hezbollah supporters block airport as protests resume",
       "channel": "Reuters",
       "videoId": "ibzUtHuXr6U",
-      "viewsPerHour": 44,
+      "viewsPerHour": 40,
       "views": 739,
-      "ageHours": 16.7
+      "ageHours": 18.6
     },
     {
       "title": "Hezbollah holds funeral of top commander killed by Israel",
       "channel": "Associated Press",
       "videoId": "VY6mM1K_Edg",
-      "viewsPerHour": 39,
+      "viewsPerHour": 29,
       "views": 224,
-      "ageHours": 5.7
+      "ageHours": 7.7
     },
     {
       "title": "‘DAILY HARASSMENT’:  Doc shines a light on Palestinians living under settler threats",
       "channel": "MS NOW",
       "videoId": "KvWUNQ4g6U0",
-      "viewsPerHour": 23,
+      "viewsPerHour": 20,
       "views": 272,
-      "ageHours": 11.9
+      "ageHours": 13.9
     }
   ]
 }
