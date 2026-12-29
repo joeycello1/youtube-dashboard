@@ -2,19 +2,19 @@
   "videosPerChannel": [
     {
       "channel": "Reuters",
-      "count": 9
-    },
-    {
-      "channel": "MS NOW",
-      "count": 6
+      "count": 8
     },
     {
       "channel": "PBS NewsHour",
-      "count": 2
+      "count": 5
+    },
+    {
+      "channel": "MS NOW",
+      "count": 5
     },
     {
       "channel": "Associated Press",
-      "count": 6
+      "count": 7
     },
     {
       "channel": "Conan O'Brien",
@@ -22,7 +22,7 @@
     },
     {
       "channel": "Louis Rossmann",
-      "count": 16
+      "count": 15
     },
     {
       "channel": "Theories of Everything",
@@ -38,7 +38,7 @@
     },
     {
       "channel": "The Rest Is Science",
-      "count": 5
+      "count": 4
     },
     {
       "channel": "Post Disclosure World",
@@ -46,11 +46,11 @@
     },
     {
       "channel": "Real Stories",
-      "count": 42
+      "count": 41
     },
     {
       "channel": "Chris Lehto",
-      "count": 16
+      "count": 15
     },
     {
       "channel": "The Daily Show",
@@ -66,7 +66,7 @@
     },
     {
       "channel": "NOVA",
-      "count": 22
+      "count": 21
     },
     {
       "channel": "Disclosure Team",
@@ -74,7 +74,7 @@
     },
     {
       "channel": "More Perfect Union",
-      "count": 16
+      "count": 15
     },
     {
       "channel": "The Interview",
@@ -100,19 +100,19 @@
   "keywordFrequency": [
     {
       "keyword": "Reuters",
-      "count": 9
-    },
-    {
-      "keyword": "MS NOW",
-      "count": 6
+      "count": 8
     },
     {
       "keyword": "PBS NewsHour",
-      "count": 2
+      "count": 5
+    },
+    {
+      "keyword": "MS NOW",
+      "count": 5
     },
     {
       "keyword": "Associated Press",
-      "count": 6
+      "count": 7
     },
     {
       "keyword": "Conan O'Brien",
@@ -120,7 +120,7 @@
     },
     {
       "keyword": "Louis Rossmann",
-      "count": 14
+      "count": 13
     },
     {
       "keyword": "AI",
@@ -132,11 +132,11 @@
     },
     {
       "keyword": "The Rest Is Science",
-      "count": 5
+      "count": 4
     },
     {
       "keyword": "Real Stories",
-      "count": 41
+      "count": 40
     },
     {
       "keyword": "Louis Rossmann, AI",
@@ -156,7 +156,7 @@
     },
     {
       "keyword": "NOVA",
-      "count": 41
+      "count": 40
     },
     {
       "keyword": "AI, UFO, whistleblower",
@@ -172,7 +172,7 @@
     },
     {
       "keyword": "More Perfect Union",
-      "count": 15
+      "count": 14
     },
     {
       "keyword": "Corbell, anomalous, George Knapp, UAP, whistleblower",
@@ -309,20 +309,16 @@
     {
       "keyword": "UFO, UAP, whistleblower",
       "count": 1
-    },
-    {
-      "keyword": "AI, Grusch",
-      "count": 1
     }
   ],
   "dailySummary": [
     {
       "date": "2026-12-28",
-      "videos": 21
+      "videos": 29
     },
     {
       "date": "2026-12-27",
-      "videos": 11
+      "videos": 5
     },
     {
       "date": "2026-12-26",
@@ -378,7 +374,7 @@
     },
     {
       "date": "2026-12-13",
-      "videos": 4
+      "videos": 2
     },
     {
       "date": "2026-12-12",
@@ -553,10 +549,6 @@
       "videos": 3
     },
     {
-      "date": "2026-10-29",
-      "videos": 4
-    },
-    {
       "date": "2026-10-25",
       "videos": 1
     }
@@ -564,19 +556,19 @@
   "topKeywordsWeek": [
     {
       "keyword": "Reuters",
-      "matches": 9
-    },
-    {
-      "keyword": "MS NOW",
-      "matches": 6
+      "matches": 8
     },
     {
       "keyword": "PBS NewsHour",
-      "matches": 2
+      "matches": 5
+    },
+    {
+      "keyword": "MS NOW",
+      "matches": 5
     },
     {
       "keyword": "Associated Press",
-      "matches": 6
+      "matches": 7
     },
     {
       "keyword": "Conan O'Brien",
@@ -640,257 +632,273 @@
       "title": "There's A Hidden Switch Inside You That Ignites Right Before Death! | Dr Anna Lembke",
       "channel": "Diary of a CEO",
       "videoId": "IxI3B_XdulQ",
-      "viewsPerHour": 38190,
-      "views": 584959,
-      "ageHours": 15.3
-    },
-    {
-      "title": "BREAKING: U.S. military launches military strike against Cuba, Trump says",
-      "channel": "MS NOW",
-      "videoId": "VvUVF3TZ8z4",
-      "viewsPerHour": 8014,
-      "views": 113409,
-      "ageHours": 14.2
-    },
-    {
-      "title": "LIVE: View from Havana after US launches strikes on Cuba",
-      "channel": "Associated Press",
-      "videoId": "F0_tOiQD7t0",
-      "viewsPerHour": 7404,
-      "views": 102277,
-      "ageHours": 13.8
+      "viewsPerHour": 38999,
+      "views": 674765,
+      "ageHours": 17.3
     },
     {
       "title": "The Case for Human Mathematics",
       "channel": "Theories of Everything",
       "videoId": "y4BHwvBvItE",
-      "viewsPerHour": 7071,
-      "views": 73204,
-      "ageHours": 10.4
+      "viewsPerHour": 7433,
+      "views": 91704,
+      "ageHours": 12.3
+    },
+    {
+      "title": "BREAKING: U.S. military launches military strike against Cuba, Trump says",
+      "channel": "MS NOW",
+      "videoId": "VvUVF3TZ8z4",
+      "viewsPerHour": 7028,
+      "views": 113409,
+      "ageHours": 16.1
+    },
+    {
+      "title": "LIVE: View from Havana after US launches strikes on Cuba",
+      "channel": "Associated Press",
+      "videoId": "F0_tOiQD7t0",
+      "viewsPerHour": 6474,
+      "views": 102277,
+      "ageHours": 15.8
+    },
+    {
+      "title": "PBS News Hour live episode, Dec. 28, 2026",
+      "channel": "PBS NewsHour",
+      "videoId": "ButcqJdjO9U",
+      "viewsPerHour": 6430,
+      "views": 21706,
+      "ageHours": 3.4
     },
     {
       "title": "Infinity: The Complete Story, From Hilbert’s Hotel to Cantor",
       "channel": "The Rest Is Science",
       "videoId": "iEIaAjwWChM",
-      "viewsPerHour": 5500,
-      "views": 139232,
-      "ageHours": 25.3
+      "viewsPerHour": 5328,
+      "views": 145452,
+      "ageHours": 27.3
+    },
+    {
+      "title": "‘ILLEGAL… RECKLESS’: Amb. Susan Rice WARNS of global CHAOS after Trump strikes Cuba",
+      "channel": "MS NOW",
+      "videoId": "MjcPGvtb2kE",
+      "viewsPerHour": 4774,
+      "views": 10609,
+      "ageHours": 2.2
     },
     {
       "title": "BREAKING: Trump announces U.S. STRIKES on Cuba's drone and missile program",
       "channel": "MS NOW",
       "videoId": "78c4aFsaTM8",
-      "viewsPerHour": 2465,
+      "viewsPerHour": 2129,
       "views": 30989,
-      "ageHours": 12.6
+      "ageHours": 14.6
     },
     {
-      "title": "Willem Dafoe (Full Episode) | Conan O'Brien Needs A Friend",
-      "channel": "Conan O'Brien",
-      "videoId": "TXrGuxGTo5M",
-      "viewsPerHour": 1826,
-      "views": 15173,
-      "ageHours": 8.3
+      "title": "Trump says Cuba poses a 'threat' to the US, but didn’t provide evidence",
+      "channel": "Associated Press",
+      "videoId": "03VQQ7ACYx0",
+      "viewsPerHour": 1893,
+      "views": 4840,
+      "ageHours": 2.6
     },
     {
       "title": "LIVE: Cuban airspace after US launches strikes on Cuba",
       "channel": "Associated Press",
       "videoId": "ts3oTDULoOE",
-      "viewsPerHour": 1754,
+      "viewsPerHour": 1525,
       "views": 23188,
-      "ageHours": 13.2
+      "ageHours": 15.2
+    },
+    {
+      "title": "Willem Dafoe (Full Episode) | Conan O'Brien Needs A Friend",
+      "channel": "Conan O'Brien",
+      "videoId": "TXrGuxGTo5M",
+      "viewsPerHour": 1474,
+      "views": 15173,
+      "ageHours": 10.3
     },
     {
       "title": "Clinton goes to the vet; fun times with Clinton the cat",
       "channel": "Louis Rossmann",
       "videoId": "OTJSjLMqAww",
-      "viewsPerHour": 1561,
+      "viewsPerHour": 1279,
       "views": 14042,
-      "ageHours": 9
+      "ageHours": 11
     },
     {
       "title": "Trump strikes Cuba because 'THEY DIDN’T GET THEIR ACT TOGETHER': WSJ",
       "channel": "MS NOW",
       "videoId": "uNupGzf94-o",
-      "viewsPerHour": 1452,
+      "viewsPerHour": 1247,
       "views": 17550,
-      "ageHours": 12.1
+      "ageHours": 14.1
     },
     {
       "title": "What Happens After Alien Contact? | Alien Intent | Special",
       "channel": "History",
       "videoId": "vsR6JZWZPk4",
-      "viewsPerHour": 1238,
-      "views": 30100,
-      "ageHours": 24.3
+      "viewsPerHour": 1178,
+      "views": 30974,
+      "ageHours": 26.3
     },
     {
       "title": "PlayStation's new policy allows AI training on players' data and lists no opt out",
       "channel": "Louis Rossmann",
       "videoId": "ILOnf8ZRgcY",
-      "viewsPerHour": 1219,
+      "viewsPerHour": 1161,
       "views": 48438,
-      "ageHours": 39.7
+      "ageHours": 41.7
+    },
+    {
+      "title": "Hundreds of people in Miami celebrate after US strikes on Cuba",
+      "channel": "Associated Press",
+      "videoId": "Jbhlt3DD8GI",
+      "viewsPerHour": 1087,
+      "views": 3882,
+      "ageHours": 3.6
     },
     {
       "title": "2027 Is Going to Be INSANE for UFO Disclosure",
       "channel": "Post Disclosure World",
       "videoId": "xKX5GqwrOoc",
-      "viewsPerHour": 800,
-      "views": 22951,
-      "ageHours": 28.7
+      "viewsPerHour": 767,
+      "views": 23535,
+      "ageHours": 30.7
+    },
+    {
+      "title": "LIVE: Artemis III moon rocket fueling test at Cape Canaveral",
+      "channel": "Reuters",
+      "videoId": "3GXTo0r0gc0",
+      "viewsPerHour": 503,
+      "views": 2068,
+      "ageHours": 4.1
     },
     {
       "title": "NOT SURE' Cuba was an imminent enough threat to strike: Ret. Lt General",
       "channel": "MS NOW",
       "videoId": "g4WvKdQ4V8E",
-      "viewsPerHour": 672,
+      "viewsPerHour": 498,
       "views": 3824,
-      "ageHours": 5.7
+      "ageHours": 7.7
     },
     {
       "title": "LIVE: Cuba ambassador to the United Nations speaks at UN",
       "channel": "Reuters",
       "videoId": "8ug9tVEb9xw",
-      "viewsPerHour": 594,
+      "viewsPerHour": 439,
       "views": 3356,
-      "ageHours": 5.7
-    },
-    {
-      "title": "UN secretary general condemns US strikes on Cuba",
-      "channel": "Associated Press",
-      "videoId": "tCd1Q2k2ldE",
-      "viewsPerHour": 452,
-      "views": 3212,
-      "ageHours": 7.1
-    },
-    {
-      "title": "‘TRUMP is a LOSER:’ Dem Sen SCORCHES Trump’s threats to attack Cuba",
-      "channel": "MS NOW",
-      "videoId": "JzJSEtsbOSY",
-      "viewsPerHour": 440,
-      "views": 10689,
-      "ageHours": 24.3
+      "ageHours": 7.6
     },
     {
       "title": "Can This Vaccine Cure Cancer?",
       "channel": "Real Stories",
       "videoId": "zCbGipx7xMQ",
-      "viewsPerHour": 423,
-      "views": 12389,
-      "ageHours": 29.3
+      "viewsPerHour": 405,
+      "views": 12663,
+      "ageHours": 31.3
+    },
+    {
+      "title": "UN secretary general condemns US strikes on Cuba",
+      "channel": "Associated Press",
+      "videoId": "tCd1Q2k2ldE",
+      "viewsPerHour": 353,
+      "views": 3212,
+      "ageHours": 9.1
     },
     {
       "title": "LIVE: Crowds gather in Miami's Little Havana after US strikes on Cuba",
       "channel": "Reuters",
       "videoId": "zv2BCLJB7R8",
-      "viewsPerHour": 381,
+      "viewsPerHour": 331,
       "views": 5007,
-      "ageHours": 13.1
+      "ageHours": 15.1
+    },
+    {
+      "title": "LIVE: People in Mexico City protest US attacks on Cuba",
+      "channel": "Reuters",
+      "videoId": "WsVz4-U9S84",
+      "viewsPerHour": 321,
+      "views": 470,
+      "ageHours": 1.5
     },
     {
       "title": "LIVE: Havana port after US military strike",
       "channel": "Reuters",
       "videoId": "dW3lesPY9Wk",
-      "viewsPerHour": 276,
+      "viewsPerHour": 238,
       "views": 3365,
-      "ageHours": 12.2
+      "ageHours": 14.2
     },
     {
       "title": "Here's what to know about the US military strikes on Cuba",
       "channel": "Associated Press",
       "videoId": "opxH5teAtaU",
-      "viewsPerHour": 224,
+      "viewsPerHour": 174,
       "views": 1534,
-      "ageHours": 6.8
+      "ageHours": 8.8
     },
     {
       "title": "WATCH LIVE: Trump holds a bill signing ceremony",
       "channel": "PBS NewsHour",
       "videoId": "fOVhMd2dOsM",
-      "viewsPerHour": 138,
+      "viewsPerHour": 106,
       "views": 892,
-      "ageHours": 6.4
-    },
-    {
-      "title": "‘THEY BASICALLY DISAPPEAR’: Congressman shares CHILLING truth about families released from ICE",
-      "channel": "MS NOW",
-      "videoId": "gnoQ4b7Zhxg",
-      "viewsPerHour": 115,
-      "views": 2783,
-      "ageHours": 24.1
-    },
-    {
-      "title": "Radomir Saičić says too soon to blame Russia for Serbia blast",
-      "channel": "Reuters",
-      "videoId": "kZaiJ-AQ5_w",
-      "viewsPerHour": 112,
-      "views": 3183,
-      "ageHours": 28.4
-    },
-    {
-      "title": "Severe floods, landslides hit South America",
-      "channel": "Reuters",
-      "videoId": "ESujTVJ9ijg",
-      "viewsPerHour": 94,
-      "views": 2714,
-      "ageHours": 28.8
-    },
-    {
-      "title": "Snoopy, McDull take over Hong Kong in giant-balloon parade",
-      "channel": "Reuters",
-      "videoId": "6e1Z19FNTs8",
-      "viewsPerHour": 74,
-      "views": 2148,
-      "ageHours": 28.9
+      "ageHours": 8.4
     },
     {
       "title": "LIVE: Groups in Berlin protest US attacks on Cuba",
       "channel": "Reuters",
       "videoId": "g9E5ZUZMUA4",
-      "viewsPerHour": 70,
+      "viewsPerHour": 53,
       "views": 429,
-      "ageHours": 6.1
-    },
-    {
-      "title": "WATCH: Trump claims U.S. hasn’t fought Iran in months. ‘We’re just hanging around.’",
-      "channel": "PBS NewsHour",
-      "videoId": "bfJaNCQEXpY",
-      "viewsPerHour": 56,
-      "views": 360,
-      "ageHours": 6.4
+      "ageHours": 8.1
     },
     {
       "title": "Trump says US has launched strikes on Cuba in a major escalation",
       "channel": "Associated Press",
       "videoId": "2pCPEse5v-M",
-      "viewsPerHour": 54,
+      "viewsPerHour": 46,
       "views": 653,
-      "ageHours": 12.2
+      "ageHours": 14.2
+    },
+    {
+      "title": "WATCH: Trump claims U.S. hasn’t fought Iran in months. ‘We’re just hanging around.’",
+      "channel": "PBS NewsHour",
+      "videoId": "bfJaNCQEXpY",
+      "viewsPerHour": 43,
+      "views": 360,
+      "ageHours": 8.4
     },
     {
       "title": "US launches strikes on Cuba days after warship spotted",
       "channel": "Reuters",
       "videoId": "VKWrOyRzCYs",
-      "viewsPerHour": 44,
+      "viewsPerHour": 38,
       "views": 526,
-      "ageHours": 12
+      "ageHours": 14
+    },
+    {
+      "title": "Two years after Assad's fall, the push to rebuild Syria and bring people home",
+      "channel": "PBS NewsHour",
+      "videoId": "ELUhnF1ANoQ",
+      "viewsPerHour": 30,
+      "views": 52,
+      "ageHours": 1.7
     },
     {
       "title": "LIVE: People in Rome protest US attacks on Cuba",
       "channel": "Reuters",
       "videoId": "LyiE2IacU6s",
-      "viewsPerHour": 34,
+      "viewsPerHour": 26,
       "views": 211,
-      "ageHours": 6.1
+      "ageHours": 8.1
     },
     {
-      "title": "Hezbollah holds funeral of top commander killed by Israel",
-      "channel": "Associated Press",
-      "videoId": "VY6mM1K_Edg",
-      "viewsPerHour": 9,
-      "views": 224,
-      "ageHours": 23.8
+      "title": "Meet the new class of military veterans bringing their experience to Congress",
+      "channel": "PBS NewsHour",
+      "videoId": "Ag_zTcOSlb0",
+      "viewsPerHour": 10,
+      "views": 16,
+      "ageHours": 1.6
     }
   ]
 }
