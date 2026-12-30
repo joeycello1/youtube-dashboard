@@ -2,51 +2,51 @@
   "videosPerChannel": [
     {
       "channel": "MS NOW",
-      "count": 6
+      "count": 7
     },
     {
       "channel": "Reuters",
       "count": 7
     },
     {
-      "channel": "Associated Press",
-      "count": 6
+      "channel": "History",
+      "count": 48
     },
     {
-      "channel": "The Hill",
-      "count": 1
+      "channel": "Associated Press",
+      "count": 7
     },
     {
       "channel": "PBS NewsHour",
-      "count": 9
+      "count": 8
     },
     {
-      "channel": "History",
-      "count": 47
+      "channel": "The Hill",
+      "count": 2
+    },
+    {
+      "channel": "Conan O'Brien",
+      "count": 10
+    },
+    {
+      "channel": "NOVA",
+      "count": 22
     },
     {
       "channel": "Jeremy Corbell",
       "count": 9
     },
     {
-      "channel": "NOVA",
-      "count": 21
-    },
-    {
       "channel": "Real Stories",
       "count": 42
     },
     {
-      "channel": "Conan O'Brien",
-      "count": 9
-    },
-    {
       "channel": "More Perfect Union",
-      "count": 16
+      "count": 15
     },
     {
       "channel": "The Daily Show",
-      "count": 3
+      "count": 2
     },
     {
       "channel": "Louis Rossmann",
@@ -82,7 +82,7 @@
     },
     {
       "channel": "The Interview",
-      "count": 8
+      "count": 7
     },
     {
       "channel": "Inside The Black Vault",
@@ -107,52 +107,60 @@
       "count": 6
     },
     {
-      "keyword": "Reuters",
-      "count": 7
+      "keyword": "MS NOW, AI, artificial intelligence",
+      "count": 1
+    },
+    {
+      "keyword": "Reuters, AI",
+      "count": 1
+    },
+    {
+      "keyword": "NOVA",
+      "count": 41
     },
     {
       "keyword": "Associated Press",
+      "count": 7
+    },
+    {
+      "keyword": "Reuters",
       "count": 6
+    },
+    {
+      "keyword": "PBS NewsHour",
+      "count": 8
+    },
+    {
+      "keyword": "UFO",
+      "count": 54
+    },
+    {
+      "keyword": "Conan O'Brien",
+      "count": 10
     },
     {
       "keyword": "AI",
       "count": 21
     },
     {
-      "keyword": "PBS NewsHour",
-      "count": 9
-    },
-    {
       "keyword": "UAP, UFO",
       "count": 5
-    },
-    {
-      "keyword": "UFO",
-      "count": 53
     },
     {
       "keyword": "Corbell",
       "count": 3
     },
     {
-      "keyword": "NOVA",
-      "count": 39
-    },
-    {
       "keyword": "Real Stories",
       "count": 41
     },
     {
-      "keyword": "Conan O'Brien",
-      "count": 9
-    },
-    {
       "keyword": "More Perfect Union, AI",
-      "count": 2
+      "count": 1
     },
     {
       "keyword": "The Daily Show",
-      "count": 2
+      "count": 1
     },
     {
       "keyword": "Louis Rossmann",
@@ -204,7 +212,7 @@
     },
     {
       "keyword": "The Interview",
-      "count": 8
+      "count": 7
     },
     {
       "keyword": "testimony, UAP, whistleblower",
@@ -314,11 +322,11 @@
   "dailySummary": [
     {
       "date": "2026-12-30",
-      "videos": 8
+      "videos": 23
     },
     {
       "date": "2026-12-29",
-      "videos": 30
+      "videos": 20
     },
     {
       "date": "2026-12-28",
@@ -342,7 +350,7 @@
     },
     {
       "date": "2026-12-23",
-      "videos": 7
+      "videos": 6
     },
     {
       "date": "2026-12-22",
@@ -550,7 +558,7 @@
     },
     {
       "date": "2026-10-31",
-      "videos": 4
+      "videos": 2
     },
     {
       "date": "2026-10-25",
@@ -563,44 +571,52 @@
       "matches": 6
     },
     {
-      "keyword": "Reuters",
-      "matches": 7
+      "keyword": "MS NOW, AI, artificial intelligence",
+      "matches": 1
+    },
+    {
+      "keyword": "Reuters, AI",
+      "matches": 1
+    },
+    {
+      "keyword": "NOVA",
+      "matches": 5
     },
     {
       "keyword": "Associated Press",
+      "matches": 7
+    },
+    {
+      "keyword": "Reuters",
       "matches": 6
+    },
+    {
+      "keyword": "PBS NewsHour",
+      "matches": 8
+    },
+    {
+      "keyword": "UFO",
+      "matches": 4
+    },
+    {
+      "keyword": "Conan O'Brien",
+      "matches": 7
     },
     {
       "keyword": "AI",
       "matches": 4
     },
     {
-      "keyword": "PBS NewsHour",
-      "matches": 9
-    },
-    {
       "keyword": "UAP, UFO",
       "matches": 1
-    },
-    {
-      "keyword": "UFO",
-      "matches": 3
     },
     {
       "keyword": "Corbell",
       "matches": 2
     },
     {
-      "keyword": "NOVA",
-      "matches": 3
-    },
-    {
       "keyword": "Real Stories",
       "matches": 4
-    },
-    {
-      "keyword": "Conan O'Brien",
-      "matches": 6
     },
     {
       "keyword": "More Perfect Union, AI",
@@ -640,273 +656,321 @@
       "title": "How Peter Thiel Quietly Got Silicon Valley To Start Building Killer Robots",
       "channel": "More Perfect Union",
       "videoId": "Jan5e6b-whc",
-      "viewsPerHour": 14719,
-      "views": 401714,
-      "ageHours": 27.3
+      "viewsPerHour": 14404,
+      "views": 422137,
+      "ageHours": 29.3
     },
     {
       "title": "The Best of Jordan Klepper at the Desk in 2026 | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "yZkC22r-6N0",
-      "viewsPerHour": 11222,
-      "views": 306340,
-      "ageHours": 27.3
+      "viewsPerHour": 10834,
+      "views": 317559,
+      "ageHours": 29.3
     },
     {
       "title": "PBS News Hour full episode, Dec. 29, 2026",
       "channel": "PBS NewsHour",
       "videoId": "3QEt_pWOyzQ",
-      "viewsPerHour": 7507,
+      "viewsPerHour": 6717,
       "views": 128585,
-      "ageHours": 17.1
+      "ageHours": 19.1
     },
     {
       "title": "Helicopter Experiments Reveal SHOCKING Anomalies | The Secret of Skinwalker Ranch",
       "channel": "History",
       "videoId": "LSZ8MwM247w",
-      "viewsPerHour": 5917,
-      "views": 131929,
-      "ageHours": 22.3
+      "viewsPerHour": 5682,
+      "views": 138134,
+      "ageHours": 24.3
     },
     {
       "title": "WATCH LIVE: Trump hosts Shield of the Americas meeting at Mar-a-Lago following Cuba strikes",
       "channel": "PBS NewsHour",
       "videoId": "Ycf778bz3_0",
-      "viewsPerHour": 4394,
+      "viewsPerHour": 3889,
       "views": 68243,
-      "ageHours": 15.5
+      "ageHours": 17.5
+    },
+    {
+      "title": "Conan's Lawyer Weighs In On Matt Gourley's Game Show Dispute | Conan O'Brien Needs A Friend",
+      "channel": "Conan O'Brien",
+      "videoId": "BghgOHFHiME",
+      "viewsPerHour": 3713,
+      "views": 16012,
+      "ageHours": 4.3
+    },
+    {
+      "title": "EXTREME Excavations Reveal Hidden Structure | The Curse of Oak Island",
+      "channel": "History",
+      "videoId": "__TzUq5fa7I",
+      "viewsPerHour": 3217,
+      "views": 7420,
+      "ageHours": 2.3
     },
     {
       "title": "What Is Causing Strange Radiation? | The Secret of Skinwalker Ranch (S3, E3) | Full Episode",
       "channel": "History",
       "videoId": "gTqNtO-Rgqg",
-      "viewsPerHour": 2660,
-      "views": 48681,
-      "ageHours": 18.3
+      "viewsPerHour": 2407,
+      "views": 48898,
+      "ageHours": 20.3
+    },
+    {
+      "title": "WATCH LIVE: Lindsay Clancy returns to court as judge considers livestream ban for March retrial",
+      "channel": "PBS NewsHour",
+      "videoId": "aAeIP_NJeZ0",
+      "viewsPerHour": 2074,
+      "views": 6688,
+      "ageHours": 3.2
+    },
+    {
+      "title": "NEVER has a president in his final two years CARED LESS’ about his own party: GOP’s 2028 bind",
+      "channel": "MS NOW",
+      "videoId": "V4eokmHFarU",
+      "viewsPerHour": 1765,
+      "views": 3900,
+      "ageHours": 2.2
     },
     {
       "title": "‘ALONE’: Nicolle reacts as allies and adversaries PROTEST and CONDEMN Trump’s Cuba strike",
       "channel": "MS NOW",
       "videoId": "fJbcukXszF4",
-      "viewsPerHour": 1789,
+      "viewsPerHour": 1609,
       "views": 32155,
-      "ageHours": 18
+      "ageHours": 20
     },
     {
-      "title": "LIVE: View from Havana after US strikes on Cuba",
-      "channel": "Associated Press",
-      "videoId": "EvaANx7ok1w",
-      "viewsPerHour": 1660,
-      "views": 44520,
-      "ageHours": 26.8
+      "title": "How Ancient Worms Sparked All Vertebrate Life",
+      "channel": "NOVA",
+      "videoId": "xFvDWLxhPnE",
+      "viewsPerHour": 1184,
+      "views": 5110,
+      "ageHours": 4.3
     },
     {
       "title": "What Happens if You Live in Magnet? | Particles of Thought | Dennis Whyte",
       "channel": "NOVA",
       "videoId": "NSFLw8qvtGA",
-      "viewsPerHour": 1160,
-      "views": 26740,
-      "ageHours": 23.1
-    },
-    {
-      "title": "WATCH LIVE: United Nations Security Council holds emergency meeting on U.S. strike in Cuba",
-      "channel": "PBS NewsHour",
-      "videoId": "h8cRzDp_0r4",
-      "viewsPerHour": 977,
-      "views": 25937,
-      "ageHours": 26.5
+      "viewsPerHour": 1102,
+      "views": 27619,
+      "ageHours": 25.1
     },
     {
       "title": "PBS News Hour live episode, Dec. 29, 2026",
       "channel": "PBS NewsHour",
       "videoId": "tBApDckpOrQ",
-      "viewsPerHour": 943,
+      "viewsPerHour": 854,
       "views": 18221,
-      "ageHours": 19.3
+      "ageHours": 21.3
     },
     {
       "title": "Willem Dafoe Remembers His \"Platoon\" Death Scene | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "sBXgQFL2xbc",
-      "viewsPerHour": 829,
+      "viewsPerHour": 763,
       "views": 19310,
-      "ageHours": 23.3
+      "ageHours": 25.3
     },
     {
       "title": "How the US strikes on Cuba unfolded",
       "channel": "Reuters",
       "videoId": "v-qOEBDIbVk",
-      "viewsPerHour": 807,
+      "viewsPerHour": 734,
       "views": 16283,
-      "ageHours": 20.2
+      "ageHours": 22.2
     },
     {
       "title": "AFTER HOURS: UFOs and Nazi Germany | JOIN NOW!",
       "channel": "Jeremy Corbell",
       "videoId": "-V-LAMr8jmY",
-      "viewsPerHour": 614,
-      "views": 14053,
-      "ageHours": 22.9
+      "viewsPerHour": 581,
+      "views": 14483,
+      "ageHours": 24.9
     },
     {
       "title": "What is the  'Fake Homeless' Epidemic?",
       "channel": "Real Stories",
       "videoId": "P6AbI5p5Yw0",
-      "viewsPerHour": 472,
-      "views": 10995,
-      "ageHours": 23.3
+      "viewsPerHour": 444,
+      "views": 11239,
+      "ageHours": 25.3
     },
     {
       "title": "REVEALED: TOP SECRET Trump push to SEIZE billions in Cuban assets before U.S. strike",
       "channel": "MS NOW",
       "videoId": "6D5fgfOzqwc",
-      "viewsPerHour": 397,
+      "viewsPerHour": 357,
       "views": 7042,
-      "ageHours": 17.7
+      "ageHours": 19.7
     },
     {
       "title": "Conan Was Disgusted By Will Arnett & Jason Bateman's Snow Machine | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "8O0aYSZWhuo",
-      "viewsPerHour": 367,
+      "viewsPerHour": 341,
       "views": 9644,
-      "ageHours": 26.3
+      "ageHours": 28.3
     },
     {
       "title": "LIVE: Astronauts spacewalk outside the ISS",
       "channel": "Reuters",
       "videoId": "ZbrY3QWMi40",
-      "viewsPerHour": 351,
+      "viewsPerHour": 320,
       "views": 7380,
-      "ageHours": 21
+      "ageHours": 23
     },
     {
-      "title": "YOU CAN'T UNSTRIKE THE STRIKES': How Democrats plan to respond Trump's Cuba attack",
-      "channel": "MS NOW",
-      "videoId": "8AsSY-jEPnk",
-      "viewsPerHour": 316,
-      "views": 7642,
-      "ageHours": 24.2
+      "title": "WATCH LIVE: Los Angeles officials give update on New Year’s Eve weather as powerful storm rolls in",
+      "channel": "PBS NewsHour",
+      "videoId": "1KkZwOw2DOc",
+      "viewsPerHour": 315,
+      "views": 1292,
+      "ageHours": 4.1
+    },
+    {
+      "title": "Protest in South Africa condemns US attacks on Cuba and calls for end of Cuban blockade",
+      "channel": "Associated Press",
+      "videoId": "pZtFM361_yw",
+      "viewsPerHour": 264,
+      "views": 784,
+      "ageHours": 3
+    },
+    {
+      "title": "LIVE: Netanyahu speaks at Israel's Knesset",
+      "channel": "Reuters",
+      "videoId": "GCwSYilB7aE",
+      "viewsPerHour": 213,
+      "views": 750,
+      "ageHours": 3.5
+    },
+    {
+      "title": "IDF video shows Israeli strike on bus allegedly carrying Hezbollah weapons in Lebanon",
+      "channel": "Associated Press",
+      "videoId": "3aE9v93Zojw",
+      "viewsPerHour": 209,
+      "views": 570,
+      "ageHours": 2.7
     },
     {
       "title": "Trump hosts Latin American leaders, Waltz defends Cuba strikes at UN - The Hill | NEWSNATION",
       "channel": "The Hill",
       "videoId": "N8FPH6gC5ug",
-      "viewsPerHour": 225,
+      "viewsPerHour": 176,
       "views": 1639,
-      "ageHours": 7.3
+      "ageHours": 9.3
     },
     {
       "title": "Satellite images show a destroyed warehouse in Cuba after US strikes",
       "channel": "Associated Press",
       "videoId": "l90Eun3TWAQ",
-      "viewsPerHour": 196,
+      "viewsPerHour": 176,
       "views": 3500,
-      "ageHours": 17.9
+      "ageHours": 19.9
     },
     {
       "title": "Hannah Lillith Assadi on exploring Palestinian displacement and exile in ‘Paradiso 17’",
       "channel": "PBS NewsHour",
       "videoId": "4_8ocLAi0sU",
-      "viewsPerHour": 152,
+      "viewsPerHour": 136,
       "views": 2622,
-      "ageHours": 17.2
+      "ageHours": 19.2
     },
     {
-      "title": "LIVE: UN Security Council discusses US strikes on Cuba",
-      "channel": "Reuters",
-      "videoId": "BF6u0RRNG-4",
-      "viewsPerHour": 139,
-      "views": 3593,
-      "ageHours": 25.9
+      "title": "How could a nation that can barely feed itself launch attacks on the U.S.?': Amb. Story",
+      "channel": "MS NOW",
+      "videoId": "yosEe_N3Adw",
+      "viewsPerHour": 107,
+      "views": 166,
+      "ageHours": 1.6
+    },
+    {
+      "title": "An EXISTENTIAL THREAT!': Fmr. NYC mayor calls for guardrails on 'OUT OF CONTROL' AI",
+      "channel": "MS NOW",
+      "videoId": "kkRChGbQoBE",
+      "viewsPerHour": 106,
+      "views": 172,
+      "ageHours": 1.6
+    },
+    {
+      "title": "Top UFO Files RELEASED, questions opened | RISING",
+      "channel": "The Hill",
+      "videoId": "0quDtwzlN58",
+      "viewsPerHour": 91,
+      "views": 300,
+      "ageHours": 3.3
     },
     {
       "title": "Trump IMPEACHMENT talk SPLITS Democrats ahead of new Congress",
       "channel": "MS NOW",
       "videoId": "yf30fgwqqMI",
-      "viewsPerHour": 112,
+      "viewsPerHour": 82,
       "views": 629,
-      "ageHours": 5.6
+      "ageHours": 7.6
     },
     {
       "title": "LIVE: Billy Evans speaks after Elizabeth Holmes hearing",
       "channel": "Reuters",
       "videoId": "0d9Uu1QlohM",
-      "viewsPerHour": 90,
+      "viewsPerHour": 82,
       "views": 1919,
-      "ageHours": 21.4
+      "ageHours": 23.4
+    },
+    {
+      "title": "Hezbollah supporters close several major Beirut roads in anti-government protest",
+      "channel": "Associated Press",
+      "videoId": "OvOXpx107g8",
+      "viewsPerHour": 74,
+      "views": 208,
+      "ageHours": 2.8
     },
     {
       "title": "DESPERATE: Trump’s media allies cite UFOs as reason to attack Cuba",
       "channel": "MS NOW",
       "videoId": "ymP7xmjU2NU",
-      "viewsPerHour": 82,
+      "viewsPerHour": 73,
       "views": 1437,
-      "ageHours": 17.6
+      "ageHours": 19.6
     },
     {
-      "title": "The power of making peace with your parents",
-      "channel": "PBS NewsHour",
-      "videoId": "ZIOq6ULeOjc",
-      "viewsPerHour": 32,
-      "views": 774,
-      "ageHours": 24.5
-    },
-    {
-      "title": "WATCH: U.S. cannot allow Cuba to become ‘Houthis of the Caribbean,’ says U.S. ambassador to UN",
-      "channel": "PBS NewsHour",
-      "videoId": "tgVLmy6nSA0",
-      "viewsPerHour": 22,
-      "views": 543,
-      "ageHours": 24.2
-    },
-    {
-      "title": "LIVE: Confetti test in Times Square ahead of New Year's Eve",
+      "title": "LIVE: New York City Mayor Mamdani on New Year's Eve security",
       "channel": "Reuters",
-      "videoId": "xArprZMCKwc",
-      "viewsPerHour": 17,
-      "views": 426,
-      "ageHours": 25.5
+      "videoId": "n_m9vf0INqA",
+      "viewsPerHour": 48,
+      "views": 154,
+      "ageHours": 3.2
+    },
+    {
+      "title": "LIVE: View of New York Stock Exchange ahead of Fed minutes",
+      "channel": "Reuters",
+      "videoId": "AKweuvLRj4g",
+      "viewsPerHour": 41,
+      "views": 69,
+      "ageHours": 1.7
     },
     {
       "title": "Greece offers city dwellers cash to move to emptying villages",
       "channel": "Reuters",
       "videoId": "DOasACQoNHg",
-      "viewsPerHour": 14,
+      "viewsPerHour": 10,
       "views": 81,
-      "ageHours": 5.7
+      "ageHours": 7.8
     },
     {
       "title": "Cubans in Spain say they support US strikes against Cuba",
       "channel": "Associated Press",
       "videoId": "II7132M5GS4",
-      "viewsPerHour": 11,
+      "viewsPerHour": 10,
       "views": 212,
-      "ageHours": 18.5
-    },
-    {
-      "title": "The UK 'can't support' the US strikes on Cuba, foreign secretary says",
-      "channel": "Associated Press",
-      "videoId": "shIsLxxHtFs",
-      "viewsPerHour": 11,
-      "views": 279,
-      "ageHours": 24.4
+      "ageHours": 20.5
     },
     {
       "title": "Michigan's Ranjeev Puri to make history as South Asians take elected offices across the US",
       "channel": "Associated Press",
       "videoId": "etIJv2ZJA5I",
-      "viewsPerHour": 7,
-      "views": 38,
-      "ageHours": 5.8
-    },
-    {
-      "title": "Ronaldo urges world leaders to end wars in 2027",
-      "channel": "Reuters",
-      "videoId": "OTpg4F11B_8",
       "viewsPerHour": 5,
-      "views": 129,
-      "ageHours": 24.2
+      "views": 38,
+      "ageHours": 7.8
     },
     {
       "title": "How deportees from U.S. overpowered guards and escaped plane in Ecuador",
@@ -914,7 +978,7 @@
       "videoId": "J8_lPxFf-XU",
       "viewsPerHour": 4,
       "views": 73,
-      "ageHours": 17.6
+      "ageHours": 19.6
     },
     {
       "title": "News Wrap: Russia intensifies attacks on Ukraine ahead of 2nd holiday ceasefire",
@@ -922,15 +986,7 @@
       "videoId": "hYrc6HRUe9o",
       "viewsPerHour": 4,
       "views": 70,
-      "ageHours": 17.8
-    },
-    {
-      "title": "Lemire on why Biden's legacy needs a 'RECONSIDERATION'",
-      "channel": "MS NOW",
-      "videoId": "L8cdXNrNKOQ",
-      "viewsPerHour": 1,
-      "views": 12,
-      "ageHours": 23.5
+      "ageHours": 19.8
     },
     {
       "title": "LIVE: Status conference ahead of Lindsay Clancy’s second murder trial",
@@ -938,7 +994,7 @@
       "videoId": "Rr-8NaRetZs",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 7.5
+      "ageHours": 9.5
     }
   ]
 }
