@@ -334,11 +334,11 @@
   "dailySummary": [
     {
       "date": "2027-01-02",
-      "videos": 7
+      "videos": 13
     },
     {
       "date": "2027-01-01",
-      "videos": 26
+      "videos": 20
     },
     {
       "date": "2026-12-31",
@@ -676,273 +676,289 @@
       "title": "BREAKING: Rep. Ro Khanna to introduce articles of impeachment against Trump",
       "channel": "MS NOW",
       "videoId": "k1vF_dbI0wY",
-      "viewsPerHour": 85439,
+      "viewsPerHour": 67293,
       "views": 632745,
-      "ageHours": 7.4
+      "ageHours": 9.4
     },
     {
       "title": "He Accidentally Filmed a GIANT at Area 51 - Anders Otteson | ep. 113",
       "channel": "Area 52",
       "videoId": "FU3E6FD32zw",
-      "viewsPerHour": 40098,
-      "views": 733943,
-      "ageHours": 18.3
+      "viewsPerHour": 37874,
+      "views": 768856,
+      "ageHours": 20.3
     },
     {
       "title": "LIVE: New Year’s Day 2027 parade in London",
       "channel": "Associated Press",
       "videoId": "zUIwFHoFd3M",
-      "viewsPerHour": 30751,
+      "viewsPerHour": 27764,
       "views": 570712,
-      "ageHours": 18.6
+      "ageHours": 20.6
     },
     {
       "title": "LIVE: New Year’s Day 2027 parade in Rome",
       "channel": "Associated Press",
       "videoId": "1YBzTv2dIto",
-      "viewsPerHour": 11809,
+      "viewsPerHour": 10629,
       "views": 212486,
-      "ageHours": 18
+      "ageHours": 20
+    },
+    {
+      "title": "Israel’s defense minister says its ‘campaign’ against Iran is being operated ‘with responsibility’",
+      "channel": "Associated Press",
+      "videoId": "c6WRJMk9_20",
+      "viewsPerHour": 7302,
+      "views": 18735,
+      "ageHours": 2.6
     },
     {
       "title": "The Best of Michael Kosta at the Desk in 2026 | The Daily Show",
       "channel": "The Daily Show",
       "videoId": "JQAycGUROdE",
-      "viewsPerHour": 6982,
-      "views": 316297,
-      "ageHours": 45.3
+      "viewsPerHour": 6756,
+      "views": 319564,
+      "ageHours": 47.3
     },
     {
       "title": "US releases video showing fighter jets launching from an aircraft carrier",
       "channel": "Associated Press",
       "videoId": "iq7CRc9QDO4",
-      "viewsPerHour": 6843,
+      "viewsPerHour": 4298,
       "views": 23075,
-      "ageHours": 3.4
+      "ageHours": 5.4
     },
     {
       "title": "Searching 170 FEET Underground! | The Curse of Oak Island",
       "channel": "History",
       "videoId": "1ayG1_oxrTA",
-      "viewsPerHour": 4602,
-      "views": 75048,
-      "ageHours": 16.3
+      "viewsPerHour": 4254,
+      "views": 77873,
+      "ageHours": 18.3
     },
     {
       "title": "An Update on My Lawsuit",
       "channel": "Cyber Waffle",
       "videoId": "-gfxsfNsxU8",
-      "viewsPerHour": 2806,
-      "views": 125984,
-      "ageHours": 44.9
+      "viewsPerHour": 2786,
+      "views": 130653,
+      "ageHours": 46.9
     },
     {
       "title": "Projectiles seen over Jordan, Israel and the West Bank after strikes on Iran",
       "channel": "Associated Press",
       "videoId": "3IQxkU3aRnc",
-      "viewsPerHour": 2199,
+      "viewsPerHour": 1606,
       "views": 11879,
-      "ageHours": 5.4
-    },
-    {
-      "title": "LIVE: Pope Leo XIV celebrates the New Year’s Day 2027 Mass",
-      "channel": "Associated Press",
-      "videoId": "dh2XUrKCLEo",
-      "viewsPerHour": 1990,
-      "views": 49094,
-      "ageHours": 24.7
-    },
-    {
-      "title": "LIVE: Airspace over Iran after US, Israel airstrikes",
-      "channel": "Reuters",
-      "videoId": "otAPDJ92PIU",
-      "viewsPerHour": 1880,
-      "views": 8165,
-      "ageHours": 4.3
+      "ageHours": 7.4
     },
     {
       "title": "Massive winter storm floods roads in California",
       "channel": "Associated Press",
       "videoId": "le7z6oKwYmE",
-      "viewsPerHour": 1773,
+      "viewsPerHour": 1562,
       "views": 26153,
-      "ageHours": 14.7
+      "ageHours": 16.7
+    },
+    {
+      "title": "US drops 'Mother of All Bombs' on Iran | Reuters World News",
+      "channel": "Reuters",
+      "videoId": "t_IYu7QOS1E",
+      "viewsPerHour": 1516,
+      "views": 2581,
+      "ageHours": 1.7
+    },
+    {
+      "title": "LIVE: Airspace over Iran after US, Israel airstrikes",
+      "channel": "Reuters",
+      "videoId": "otAPDJ92PIU",
+      "viewsPerHour": 1288,
+      "views": 8165,
+      "ageHours": 6.3
     },
     {
       "title": "PBS News Hour live episode, Jan. 1, 2027",
       "channel": "PBS NewsHour",
       "videoId": "CYwfQQx4ewE",
-      "viewsPerHour": 1484,
+      "viewsPerHour": 1284,
       "views": 19018,
-      "ageHours": 12.8
+      "ageHours": 14.8
     },
     {
-      "title": "Iran releases video said to show missiles launching after US and Israel strikes",
+      "title": "Secretary of Supreme National Security Council say Iran has identified 'all the enemy’s weaknesses'",
       "channel": "Associated Press",
-      "videoId": "Wk3ffz_Fnkk",
-      "viewsPerHour": 1057,
-      "views": 5135,
-      "ageHours": 4.9
+      "videoId": "JbUJoEa_4yc",
+      "viewsPerHour": 1077,
+      "views": 2062,
+      "ageHours": 1.9
     },
     {
       "title": "Trump's Iran war enters 2027 with no clear end in sight",
       "channel": "MS NOW",
       "videoId": "bhQ30y1anPY",
-      "viewsPerHour": 975,
+      "viewsPerHour": 854,
       "views": 13702,
-      "ageHours": 14.1
+      "ageHours": 16.1
+    },
+    {
+      "title": "Iran releases video said to show missiles launching after US and Israel strikes",
+      "channel": "Associated Press",
+      "videoId": "Wk3ffz_Fnkk",
+      "viewsPerHour": 749,
+      "views": 5135,
+      "ageHours": 6.9
     },
     {
       "title": "Did the Anunnaki Come From Mars? I Checked the Whole Story",
       "channel": "Chris Lehto",
       "videoId": "V8fW363xbLM",
-      "viewsPerHour": 725,
-      "views": 32864,
-      "ageHours": 45.3
+      "viewsPerHour": 702,
+      "views": 33186,
+      "ageHours": 47.3
     },
     {
       "title": "Conan On Martin Short's \"Unhinged\" SCTV Sketch | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "1Px8VJZQj2k",
-      "viewsPerHour": 567,
+      "viewsPerHour": 516,
       "views": 11510,
-      "ageHours": 20.3
+      "ageHours": 22.3
     },
     {
-      "title": "LIVE: Thousands plunge into freezing North Sea for Dutch New Year tradition",
+      "title": "Strikes hit the holy city of Karbala in Iraq",
       "channel": "Associated Press",
-      "videoId": "bSesi4l03rM",
-      "viewsPerHour": 412,
-      "views": 9848,
-      "ageHours": 23.9
+      "videoId": "ELMSlgbXFH0",
+      "viewsPerHour": 356,
+      "views": 802,
+      "ageHours": 2.3
     },
     {
       "title": "Trump's allies approve CONTROVERSIAL plan to overhaul D.C. golf course",
       "channel": "MS NOW",
       "videoId": "xCBHdEirhxk",
-      "viewsPerHour": 343,
+      "viewsPerHour": 311,
       "views": 6558,
-      "ageHours": 19.1
+      "ageHours": 21.1
     },
     {
       "title": "Trump reignites U.S.-Canada trade war with 35% tariffs on cars and auto parts",
       "channel": "MS NOW",
       "videoId": "QdeK-0id-K8",
-      "viewsPerHour": 302,
+      "viewsPerHour": 273,
       "views": 5693,
-      "ageHours": 18.9
+      "ageHours": 20.9
     },
     {
       "title": "LIVE: London hosts New Year’s Day parade",
       "channel": "Reuters",
       "videoId": "eVYHVgqdLag",
-      "viewsPerHour": 182,
+      "viewsPerHour": 164,
       "views": 3324,
-      "ageHours": 18.3
-    },
-    {
-      "title": "Cuba says drones at bombed military site were for defense",
-      "channel": "Reuters",
-      "videoId": "ZuQzVM-jiQ4",
-      "viewsPerHour": 180,
-      "views": 2380,
-      "ageHours": 13.2
+      "ageHours": 20.3
     },
     {
       "title": "Sheriff's Deputy Meets The Offender Who Shot Him On Duty",
       "channel": "Real Stories",
       "videoId": "A_SH_taPGhA",
-      "viewsPerHour": 168,
-      "views": 6947,
-      "ageHours": 41.3
+      "viewsPerHour": 164,
+      "views": 7106,
+      "ageHours": 43.3
+    },
+    {
+      "title": "Cuba says drones at bombed military site were for defense",
+      "channel": "Reuters",
+      "videoId": "ZuQzVM-jiQ4",
+      "viewsPerHour": 156,
+      "views": 2380,
+      "ageHours": 15.2
+    },
+    {
+      "title": "Eyewitness footage captures smoke and explosion in northeastern Iran",
+      "channel": "Reuters",
+      "videoId": "-pe7kLC_Yvg",
+      "viewsPerHour": 137,
+      "views": 262,
+      "ageHours": 1.9
     },
     {
       "title": "Comedian Abby Howells From New Zealand (Full Episode) | Conan O'Brien Needs A Friend",
       "channel": "Conan O'Brien",
       "videoId": "E1jIkKXc434",
-      "viewsPerHour": 113,
+      "viewsPerHour": 108,
       "views": 4989,
-      "ageHours": 44.3
+      "ageHours": 46.3
     },
     {
-      "title": "LIVE: Vessel traffic in Strait of Hormuz after US, Israel attack Iran",
+      "title": "People take shelter in Tel Aviv as missiles are intercepted overhead",
       "channel": "Reuters",
-      "videoId": "bxrk9khPetY",
-      "viewsPerHour": 109,
-      "views": 280,
-      "ageHours": 2.6
+      "videoId": "YYVdzNbFa6E",
+      "viewsPerHour": 79,
+      "views": 136,
+      "ageHours": 1.7
     },
     {
       "title": "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
       "channel": "PBS NewsHour",
       "videoId": "YTTzbTej3Xk",
-      "viewsPerHour": 87,
+      "viewsPerHour": 74,
       "views": 999,
-      "ageHours": 11.5
+      "ageHours": 13.5
     },
     {
-      "title": "LIVE: Pope Leo leads Mass on World Day of Peace",
+      "title": "LIVE: Vessel traffic in Strait of Hormuz after US, Israel attack Iran",
       "channel": "Reuters",
-      "videoId": "RBGVy7F2AhA",
-      "viewsPerHour": 82,
-      "views": 2004,
-      "ageHours": 24.3
+      "videoId": "bxrk9khPetY",
+      "viewsPerHour": 61,
+      "views": 280,
+      "ageHours": 4.6
     },
     {
       "title": "Strikes across Gaza on New Year's day kill at least 18 Palestinians",
       "channel": "Associated Press",
       "videoId": "8Gqyfh7HUQE",
-      "viewsPerHour": 67,
+      "viewsPerHour": 58,
       "views": 864,
-      "ageHours": 12.9
+      "ageHours": 14.9
     },
     {
       "title": "AOC wants Dems to go FARTHER LEFT in 2028 (Plus: GOP looking for affordability message) | RISING",
       "channel": "The Hill",
       "videoId": "ndqrnqiEe34",
-      "viewsPerHour": 66,
+      "viewsPerHour": 57,
       "views": 904,
-      "ageHours": 13.8
+      "ageHours": 15.8
     },
     {
       "title": "Trump-backed panel approves DC golf course redevelopment",
       "channel": "Reuters",
       "videoId": "EatNRQShcVc",
-      "viewsPerHour": 39,
+      "viewsPerHour": 36,
       "views": 725,
-      "ageHours": 18.4
-    },
-    {
-      "title": "Trump signs bill banning Chinese autos from US for at least 15 years",
-      "channel": "Associated Press",
-      "videoId": "HvFEsfS2veo",
-      "viewsPerHour": 34,
-      "views": 817,
-      "ageHours": 24.3
+      "ageHours": 20.4
     },
     {
       "title": "Cuba reveals warehouses bombed by the US",
       "channel": "Associated Press",
       "videoId": "8AxpQVIIvtI",
-      "viewsPerHour": 19,
+      "viewsPerHour": 16,
       "views": 220,
-      "ageHours": 11.7
+      "ageHours": 13.7
     },
     {
       "title": "Eugene Mirman’s Sage Advice | CONAN on TBS",
       "channel": "Conan O'Brien",
       "videoId": "GBuTtICyV_I",
-      "viewsPerHour": 13,
+      "viewsPerHour": 12,
       "views": 566,
-      "ageHours": 43.3
+      "ageHours": 45.3
     },
     {
       "title": "TIME magazine names Dario Amodei 2026 Person of the Year | RISING",
       "channel": "The Hill",
       "videoId": "BI3tALyTeRo",
-      "viewsPerHour": 9,
+      "viewsPerHour": 8,
       "views": 176,
-      "ageHours": 18.8
+      "ageHours": 20.8
     },
     {
       "title": "People in Kyiv share reactions to the 48 hour ceasefire coming to an end",
@@ -950,31 +966,15 @@
       "videoId": "EycYGjdXoxU",
       "viewsPerHour": 7,
       "views": 134,
-      "ageHours": 18.1
+      "ageHours": 20.1
     },
     {
       "title": "Congress gets generational makeover as new members take office",
       "channel": "PBS NewsHour",
       "videoId": "ixQ1ojVshLA",
-      "viewsPerHour": 7,
+      "viewsPerHour": 6,
       "views": 79,
-      "ageHours": 11.6
-    },
-    {
-      "title": "North Korea marks 2027 with fireworks and Kim's speech",
-      "channel": "Reuters",
-      "videoId": "aWD0kWQOwUQ",
-      "viewsPerHour": 7,
-      "views": 163,
-      "ageHours": 24.2
-    },
-    {
-      "title": "South Africa and Nigeria usher in New Year with fireworks",
-      "channel": "Reuters",
-      "videoId": "albSqeHS8dM",
-      "viewsPerHour": 3,
-      "views": 63,
-      "ageHours": 24.2
+      "ageHours": 13.6
     },
     {
       "title": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran",
@@ -982,7 +982,7 @@
       "videoId": "IoTF7X_VI_Y",
       "viewsPerHour": 0,
       "views": 0,
-      "ageHours": 9
+      "ageHours": 11
     }
   ]
 }
